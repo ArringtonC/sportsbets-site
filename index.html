@@ -193,6 +193,7 @@
   .wrap.todaywrap { grid-template-columns: 300px minmax(0, 760px); justify-content: center; }
   @media (max-width: 900px) { .wrap.todaywrap { grid-template-columns: 1fr; } }
   .tpick { margin: 0 6px 0 0; vertical-align: middle; cursor: pointer; }
+  .tprow { cursor: pointer; }
   nav .tab em { font-style: normal; background: var(--red); color: #fff; border-radius: 9px;
                 padding: 1px 6px; font-size: 10px; margin-left: 5px; }
 
@@ -233,12 +234,12 @@
   .tally b.red { color: var(--red); }
   .warn { margin: 11px 0 0; font-size: 12px; color: var(--red); font-weight: 700; }
   .warn.soft { color: var(--mute); font-weight: 400; line-height: 1.6; }
-  .clear {
+  .clear, .tslipClear {
     width: 100%; padding: 9px; border: 1px solid var(--line); background: #fff;
     border-radius: 5px; font: 700 12px inherit; font-family: inherit;
     color: var(--mute); cursor: pointer;
   }
-  .clear:hover { border-color: var(--red); color: var(--red); }
+  .clear:hover, .tslipClear:hover { border-color: var(--red); color: var(--red); }
 
   /* ---- history ---- */
   .verdict { border-top: 3px solid var(--red); }
@@ -420,6 +421,46 @@
   @media (max-width: 700px) {
     .ladder.bt { font-size: 11px; }
     .ladder.bt th, .ladder.bt td { padding: 7px 8px; }
+  }
+
+  /* ---- phones ---- */
+  @media (max-width: 700px) {
+    body { font-size: 15px; }
+    nav { gap: 4px; padding: 0 8px; overflow-x: auto; scrollbar-width: none; }
+    nav::-webkit-scrollbar { display: none; }
+    .brand { font-size: 0; gap: 0; margin-right: 6px; }   /* keep the SB mark, drop the name */
+    nav .tab { flex: 0 0 auto; padding: 0 10px; }
+    .weekbar button { min-width: 84px; }
+    .wrap { padding: 12px 8px 96px; gap: 12px; }
+    .panel > h3, .day > h2 { flex-wrap: wrap; row-gap: 4px; }
+    .panel > h3 .sub, .panel.fut > h3 .sub { white-space: normal; text-align: left; }
+    .wrap, .wrap.todaywrap, .wrap.solo { grid-template-columns: minmax(0, 1fr); }
+    .ladder.bt td { white-space: normal; }
+    .ladder.bt td:not(.l) .dim { display: none; }   /* the "(21.5 pts)" asides: the rating is enough on a phone */
+    .panel { overflow-x: auto; }
+    .pbody ul { list-style: none; padding-left: 0; }
+    .pbody li { margin-bottom: 4px; padding: 6px 0; line-height: 1.5; }
+    .ladder.bt td.l .dim { white-space: nowrap; }
+    .tpick { width: 22px; height: 22px; margin-right: 8px; vertical-align: -5px; }
+    .pick { min-height: 40px; min-width: 64px; }
+    .sizes button, .clear, .tslipClear, .more { min-height: 44px; }
+    input, select { font-size: 16px !important; }   /* under 16px, iPhone zooms in on tap */
+    .mrow { grid-template-columns: 1fr 76px 1fr; gap: 6px; padding: 10px 8px; }
+    .mbar .v { min-width: 40px; font-size: 12px; }
+    .spark, .sparkgap { display: none; }
+    .matchpick select { min-width: 0; }
+
+    /* The parlay slip: a bar pinned to the bottom of the screen. Tap it to open. */
+    .tslip { position: fixed; left: 0; right: 0; bottom: 0; top: auto; z-index: 30;
+             max-height: 78vh; overflow-y: auto; }
+    .tslip:not(.has) { display: none; }
+    .tslip .panel { margin: 0; border-radius: 12px 12px 0 0; border-bottom: 0;
+                    box-shadow: 0 -6px 20px rgba(20, 22, 30, .18); }
+    .tslip h3 { cursor: pointer; min-height: 52px; }
+    .tslip h3::after { content: "Tap to open"; flex-basis: 100%; font-size: 11px; font-weight: 600;
+                       color: var(--blue); text-transform: none; letter-spacing: 0; }
+    .tslip.open h3::after { content: "Tap to close"; }
+    .tslip:not(.open) .pbody { display: none; }
   }
 </style>
 </head>
@@ -800,6 +841,11 @@ function tpick(key, label, dec, prob, gid) {
 const decToAm = (d) => Math.round(d >= 2 ? (d - 1) * 100 : -100 / (d - 1));
 
 function wirePicks(root) {
+  // Tapping anywhere on the row ticks the box: a 22px box alone is too small for a thumb.
+  root.querySelectorAll('.tpick').forEach((c) => {
+    const row = c.closest('li, p');
+    if (row) { row.classList.add('tprow'); row.onclick = (e) => { if (e.target !== c) c.click(); }; }
+  });
   root.querySelectorAll('.tpick').forEach((c) => c.addEventListener('change', () => {
     c.checked ? todayPicked.add(c.dataset.k) : todayPicked.delete(c.dataset.k);
     renderTodaySlip();
@@ -814,6 +860,7 @@ function renderTodaySlip() {
 function renderSlipInto(box) {
   const stake = state.view === 'college' ? collegeStake : todayStake;
   const legs = [...todayPicked].map((k) => todaySel[k]).filter(Boolean);
+  box.classList.toggle('has', legs.length > 0);   // phones: the slip is a bottom bar, shown only with legs
   if (!legs.length) {
     box.innerHTML = `<div class="panel"><h3>My Parlay</h3>
       <div class="msg">Tick any pick or Kalshi prop to add it.</div></div>`;
@@ -830,6 +877,7 @@ function renderSlipInto(box) {
       ${sameGame ? '<p class="warn soft">Some legs are from the same game. Those tend to hit or miss together, so the real chance is a bit higher and a book will pay less.</p>' : ''}
       <button type="button" class="tslipClear">Clear all</button>
     </div></div>`;
+  box.querySelector('h3').onclick = () => box.classList.toggle('open');
   box.querySelector('.tslipClear').onclick = () => {
     todayPicked.clear();
     document.querySelectorAll('.tpick').forEach((c) => { c.checked = false; });
@@ -2774,6 +2822,8 @@ function setView(name) {
   if (name === 'stats') renderStats();
   if (name === 'matchup') renderMatchup();
   if (name === 'today') renderToday();
+  history.replaceState(null, '', '#' + name);   // a phone bookmark or reload keeps the tab
+  document.querySelector('nav .tab.on')?.scrollIntoView({ block: 'nearest', inline: 'center' });
 }
 
 document.querySelector('nav').addEventListener('click', (e) => {
@@ -2786,8 +2836,11 @@ document.querySelector('nav').addEventListener('click', (e) => {
   const idx = await (await fetch('data/index.json')).json();
   state.weeks = idx.weeks;
   document.title = `Spoerts Bet — ${idx.season} NFL`;
-  show(state.weeks[0]?.week ?? 1);
-  setView('today');
+  // Open on this week, not week 1: the week today.json was built for.
+  todayData = await fetch('data/today.json').then((r) => r.json()).catch(() => null);
+  const cur = state.weeks.find((w) => w.week === todayData?.week);
+  show(cur?.week ?? state.weeks[0]?.week ?? 1);
+  setView(VIEWS.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'today');
 })();
 </script>
 </body>
