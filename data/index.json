@@ -1,0 +1,113 @@
+{
+ "season": 2026,
+ "weeks": [
+  {
+   "week": 1,
+   "label": "Week 1",
+   "detail": "Sep 6-15",
+   "games": 16
+  },
+  {
+   "week": 2,
+   "label": "Week 2",
+   "detail": "Sep 16-22",
+   "games": 16
+  },
+  {
+   "week": 3,
+   "label": "Week 3",
+   "detail": "Sep 23-29",
+   "games": 16
+  },
+  {
+   "week": 4,
+   "label": "Week 4",
+   "detail": "Sep 30-Oct 6",
+   "games": 16
+  },
+  {
+   "week": 5,
+   "label": "Week 5",
+   "detail": "Oct 7-13",
+   "games": 15
+  },
+  {
+   "week": 6,
+   "label": "Week 6",
+   "detail": "Oct 14-20",
+   "games": 14
+  },
+  {
+   "week": 7,
+   "label": "Week 7",
+   "detail": "Oct 21-27",
+   "games": 14
+  },
+  {
+   "week": 8,
+   "label": "Week 8",
+   "detail": "Oct 28-Nov 3",
+   "games": 14
+  },
+  {
+   "week": 9,
+   "label": "Week 9",
+   "detail": "Nov 4-10",
+   "games": 15
+  },
+  {
+   "week": 10,
+   "label": "Week 10",
+   "detail": "Nov 11-17",
+   "games": 14
+  },
+  {
+   "week": 11,
+   "label": "Week 11",
+   "detail": "Nov 18-24",
+   "games": 13
+  },
+  {
+   "week": 12,
+   "label": "Week 12",
+   "detail": "Nov 25-Dec 1",
+   "games": 16
+  },
+  {
+   "week": 13,
+   "label": "Week 13",
+   "detail": "Dec 2-8",
+   "games": 14
+  },
+  {
+   "week": 14,
+   "label": "Week 14",
+   "detail": "Dec 9-15",
+   "games": 15
+  },
+  {
+   "week": 15,
+   "label": "Week 15",
+   "detail": "Dec 16-22",
+   "games": 16
+  },
+  {
+   "week": 16,
+   "label": "Week 16",
+   "detail": "Dec 23-29",
+   "games": 16
+  },
+  {
+   "week": 17,
+   "label": "Week 17",
+   "detail": "Dec 30-Jan 5",
+   "games": 16
+  },
+  {
+   "week": 18,
+   "label": "Week 18",
+   "detail": "Jan 6-12",
+   "games": 16
+  }
+ ]
+}

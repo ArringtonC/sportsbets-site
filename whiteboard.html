@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>College football betting system</title>
+<style>
+  body { margin: 0; background: #f4f4f1; color: #1d1d1f; font: 16px/1.5 -apple-system, system-ui, sans-serif; }
+  .board { max-width: 760px; margin: 28px auto; background: #fff; border: 1px solid #ddd; border-radius: 12px;
+           padding: 32px 36px 40px; box-shadow: 0 2px 12px rgba(0,0,0,.05); }
+  h1 { margin: 0 0 4px; font-size: 26px; }
+  .sub { color: #666; margin: 0 0 28px; }
+  .step { border: 2px solid #1d1d1f; border-radius: 10px; padding: 16px 20px; }
+  .step h2 { margin: 0 0 6px; font-size: 19px; display: flex; gap: 12px; align-items: center; }
+  .num { flex: 0 0 32px; height: 32px; border-radius: 50%; background: #1d1d1f; color: #fff;
+         display: inline-flex; align-items: center; justify-content: center; font-size: 16px; }
+  .step p { margin: 4px 0 0 44px; color: #333; }
+  .step ul { margin: 8px 0 0 44px; padding-left: 18px; color: #333; }
+  .auto { border-style: dashed; border-color: #999; color: #555; }
+  .auto .num { background: #999; }
+  .strategy { border-color: #1f5fbf; } .strategy .num { background: #1f5fbf; }
+  .learn { border-color: #2e7d32; } .learn .num { background: #2e7d32; }
+  .down { text-align: center; font-size: 26px; color: #999; line-height: 1; margin: 6px 0; }
+  .blocks { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 0 44px; }
+  .block { border: 1px solid #c8d6ee; background: #f5f8fd; border-radius: 8px; padding: 10px 12px; font-size: 14px; }
+  .block b { display: block; font-size: 15px; }
+  .rules { margin: 12px 0 0 44px; padding: 10px 14px; background: #fff8e6; border-radius: 8px; font-size: 14px; }
+  .rules b { display: block; margin-bottom: 2px; }
+  .back { margin-top: 10px; text-align: center; color: #2e7d32; font-size: 14px; }
+  @media (max-width: 600px) { .blocks { grid-template-columns: 1fr; } .board { padding: 22px; } }
+  @media print { body { background: #fff; } .board { box-shadow: none; border: 0; margin: 0; } a { display: none; } }
+</style>
+</head>
+<body>
+<div class="board">
+  <h1>College football betting system</h1>
+  <p class="sub">What it does each week, start to finish. <a href="index.html">Open the app &rarr;</a></p>
+
+  <div class="step auto">
+    <h2><span class="num">1</span>The app updates itself</h2>
+    <p>Every week it pulls the new games, the odds, team stats and market prices, then checks that everything is working.</p>
+  </div>
+  <div class="down">&darr;</div>
+
+  <div class="step">
+    <h2><span class="num">2</span>Check the games</h2>
+    <p>One card per game:</p>
+    <ul>
+      <li>Who is likely to win, and how likely (from the odds, with the house cut removed)</li>
+      <li>Each team's offense and defense rating, 0 to 100</li>
+      <li>The best pick and the best extra bets (spread and total points)</li>
+    </ul>
+  </div>
+  <div class="down">&darr;</div>
+
+  <div class="step strategy">
+    <h2><span class="num">3</span>Make the bets: the strategy in blocks</h2>
+    <p>Split the weekly budget across four blocks:</p>
+    <div class="blocks">
+      <div class="block"><b>Block A &middot; Safe</b>Favorites with an 85%+ chance to win. Win often, pay little.</div>
+      <div class="block"><b>Block B &middot; Sweet spot</b>Favorites at &minus;150 to &minus;240. Win about 6 or 7 times in 10.</div>
+      <div class="block"><b>Block C &middot; Extra bets</b>Spread and total-points bets priced at 80&ndash;92% on Kalshi.</div>
+      <div class="block"><b>Block D &middot; Small parlay</b>2 or 3 legs from blocks A&ndash;C. One leg per game. Bigger payout, lower chance.</div>
+    </div>
+    <div class="rules">
+      <b>Rules</b>
+      Same amount on every bet. Set the budget before the week starts. Never roll winnings into the next bet.
+    </div>
+  </div>
+  <div class="down">&darr;</div>
+
+  <div class="step learn">
+    <h2><span class="num">4</span>Grade the results</h2>
+    <p>After the games, every pick is graded against the odds it was placed at. A block stays only if it holds up over many weeks and past seasons.</p>
+  </div>
+  <div class="back">&uarr; feeds back into step 3 the next week</div>
+</div>
+</body>
+</html>

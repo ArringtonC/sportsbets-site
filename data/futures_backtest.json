@@ -1,0 +1,926 @@
+{
+ "seasons": [
+  2016,
+  2025
+ ],
+ "cleanSeasons": [
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "plans": [
+  {
+   "kind": "Conference",
+   "plan": "favorite",
+   "n": 9,
+   "hits": 6,
+   "hitRate": 0.6666666666666666,
+   "marketExpected": 0.24812610229276894,
+   "roi": 1.7833333333333334,
+   "se": 0.7220726340811491,
+   "t": 2.469742307299401,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 2,
+     "hits": 2,
+     "roi": 3.425
+    },
+    {
+     "season": 2021,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2022,
+     "n": 2,
+     "hits": 1,
+     "roi": 1.25
+    },
+    {
+     "season": 2023,
+     "n": 2,
+     "hits": 2,
+     "roi": 2.85
+    },
+    {
+     "season": 2024,
+     "n": 2,
+     "hits": 1,
+     "roi": 1.0
+    }
+   ],
+   "seasonT": 1.9356612993100275,
+   "signal": false
+  },
+  {
+   "kind": "Conference",
+   "plan": "longest shot",
+   "n": 9,
+   "hits": 0,
+   "hitRate": 0.0,
+   "marketExpected": 0.011580999242526466,
+   "roi": -1.0,
+   "se": 0.0,
+   "t": 0.0,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 2,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2021,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2022,
+     "n": 2,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2023,
+     "n": 2,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2024,
+     "n": 2,
+     "hits": 0,
+     "roi": -1.0
+    }
+   ],
+   "seasonT": 0.0,
+   "signal": false
+  },
+  {
+   "kind": "Conference",
+   "plan": "second choice",
+   "n": 9,
+   "hits": 1,
+   "hitRate": 0.1111111111111111,
+   "marketExpected": 0.17441075555018581,
+   "roi": -0.4444444444444444,
+   "se": 0.5555555555555556,
+   "t": -0.7999999999999999,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 2,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2021,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2022,
+     "n": 2,
+     "hits": 1,
+     "roi": 1.5
+    },
+    {
+     "season": 2023,
+     "n": 2,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2024,
+     "n": 2,
+     "hits": 0,
+     "roi": -1.0
+    }
+   ],
+   "seasonT": -1.0,
+   "signal": false
+  },
+  {
+   "kind": "Division",
+   "plan": "favorite",
+   "n": 35,
+   "hits": 25,
+   "hitRate": 0.7142857142857143,
+   "marketExpected": 0.5154974070581422,
+   "roi": 0.4236637977475534,
+   "se": 0.1667708251496021,
+   "t": 2.540395164247134,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 8,
+     "hits": 3,
+     "roi": -0.4733565897292891
+    },
+    {
+     "season": 2021,
+     "n": 8,
+     "hits": 8,
+     "roi": 1.034469696969697
+    },
+    {
+     "season": 2022,
+     "n": 7,
+     "hits": 5,
+     "roi": 0.40692640692640697
+    },
+    {
+     "season": 2023,
+     "n": 4,
+     "hits": 4,
+     "roi": 1.1640151515151516
+    },
+    {
+     "season": 2024,
+     "n": 8,
+     "hits": 5,
+     "roi": 0.3543478260869566
+    }
+   ],
+   "seasonT": 1.7037362546787969,
+   "signal": false
+  },
+  {
+   "kind": "Division",
+   "plan": "longest shot",
+   "n": 35,
+   "hits": 0,
+   "hitRate": 0.0,
+   "marketExpected": 0.09649232456670753,
+   "roi": -1.0,
+   "se": 0.0,
+   "t": 0.0,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 8,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2021,
+     "n": 8,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2022,
+     "n": 7,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2023,
+     "n": 4,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2024,
+     "n": 8,
+     "hits": 0,
+     "roi": -1.0
+    }
+   ],
+   "seasonT": 0.0,
+   "signal": false
+  },
+  {
+   "kind": "Division",
+   "plan": "second choice",
+   "n": 35,
+   "hits": 7,
+   "hitRate": 0.2,
+   "marketExpected": 0.2995004016509948,
+   "roi": -0.31,
+   "se": 0.24582052618208466,
+   "t": -1.2610826476320216,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 8,
+     "hits": 3,
+     "roi": 0.23750000000000004
+    },
+    {
+     "season": 2021,
+     "n": 8,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2022,
+     "n": 7,
+     "hits": 1,
+     "roi": -0.4714285714285714
+    },
+    {
+     "season": 2023,
+     "n": 4,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2024,
+     "n": 8,
+     "hits": 3,
+     "roi": 0.31875
+    }
+   ],
+   "seasonT": -1.334906536313669,
+   "signal": false
+  },
+  {
+   "kind": "Super Bowl",
+   "plan": "favorite",
+   "n": 5,
+   "hits": 0,
+   "hitRate": 0.0,
+   "marketExpected": 0.1493076923076923,
+   "roi": -1.0,
+   "se": 0.0,
+   "t": 0.0,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2021,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2022,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2023,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2024,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    }
+   ],
+   "seasonT": 0.0,
+   "signal": false
+  },
+  {
+   "kind": "Super Bowl",
+   "plan": "longest shot",
+   "n": 5,
+   "hits": 0,
+   "hitRate": 0.0,
+   "marketExpected": 0.005039444869528509,
+   "roi": -1.0,
+   "se": 0.0,
+   "t": 0.0,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2021,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2022,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2023,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2024,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    }
+   ],
+   "seasonT": 0.0,
+   "signal": false
+  },
+  {
+   "kind": "Super Bowl",
+   "plan": "second choice",
+   "n": 5,
+   "hits": 3,
+   "hitRate": 0.6,
+   "marketExpected": 0.13176691729323306,
+   "roi": 3.7,
+   "se": 1.9723082923316018,
+   "t": 1.8759744682845574,
+   "seasons": 5,
+   "bySeason": [
+    {
+     "season": 2020,
+     "n": 1,
+     "hits": 1,
+     "roi": 8.5
+    },
+    {
+     "season": 2021,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    },
+    {
+     "season": 2022,
+     "n": 1,
+     "hits": 1,
+     "roi": 6.0
+    },
+    {
+     "season": 2023,
+     "n": 1,
+     "hits": 1,
+     "roi": 6.0
+    },
+    {
+     "season": 2024,
+     "n": 1,
+     "hits": 0,
+     "roi": -1.0
+    }
+   ],
+   "seasonT": 1.8759744682845574,
+   "signal": false
+  }
+ ],
+ "detail": [
+  {
+   "season": 2020,
+   "market": "Super Bowl Winner",
+   "kind": "Super Bowl",
+   "favorite": "KC",
+   "odds": 525,
+   "implied": 0.16,
+   "winner": "TB",
+   "hit": false
+  },
+  {
+   "season": 2020,
+   "market": "AFC South Division Winner",
+   "kind": "Division",
+   "favorite": "IND",
+   "odds": -105,
+   "implied": 0.5121951219512195,
+   "winner": "TEN",
+   "hit": false
+  },
+  {
+   "season": 2020,
+   "market": "AFC North Division Winner",
+   "kind": "Division",
+   "favorite": "BAL",
+   "odds": 110,
+   "implied": 0.47619047619047616,
+   "winner": "PIT",
+   "hit": false
+  },
+  {
+   "season": 2020,
+   "market": "AFC West Division Winner",
+   "kind": "Division",
+   "favorite": "KC",
+   "odds": -400,
+   "implied": 0.8,
+   "winner": "KC",
+   "hit": true
+  },
+  {
+   "season": 2020,
+   "market": "AFC East Division Winner",
+   "kind": "Division",
+   "favorite": "BUF",
+   "odds": -163,
+   "implied": 0.6197718631178707,
+   "winner": "BUF",
+   "hit": true
+  },
+  {
+   "season": 2020,
+   "market": "AFC Champion",
+   "kind": "Conference",
+   "favorite": "KC",
+   "odds": 260,
+   "implied": 0.2777777777777778,
+   "winner": "KC",
+   "hit": true
+  },
+  {
+   "season": 2020,
+   "market": "NFC Champion",
+   "kind": "Conference",
+   "favorite": "TB",
+   "odds": 425,
+   "implied": 0.19047619047619047,
+   "winner": "TB",
+   "hit": true
+  },
+  {
+   "season": 2020,
+   "market": "NFC North Division Winner",
+   "kind": "Division",
+   "favorite": "GB",
+   "odds": -286,
+   "implied": 0.7409326424870466,
+   "winner": "GB",
+   "hit": true
+  },
+  {
+   "season": 2020,
+   "market": "NFC East Division Winner",
+   "kind": "Division",
+   "favorite": "DAL",
+   "odds": 100,
+   "implied": 0.5,
+   "winner": "WSH",
+   "hit": false
+  },
+  {
+   "season": 2020,
+   "market": "NFC West Division Winner",
+   "kind": "Division",
+   "favorite": "LAR",
+   "odds": 180,
+   "implied": 0.35714285714285715,
+   "winner": "SEA",
+   "hit": false
+  },
+  {
+   "season": 2020,
+   "market": "NFC South Division Winner",
+   "kind": "Division",
+   "favorite": "TB",
+   "odds": -133,
+   "implied": 0.5708154506437768,
+   "winner": "NO",
+   "hit": false
+  },
+  {
+   "season": 2021,
+   "market": "Super Bowl Winner",
+   "kind": "Super Bowl",
+   "favorite": "BUF",
+   "odds": 700,
+   "implied": 0.125,
+   "winner": "LA",
+   "hit": false
+  },
+  {
+   "season": 2021,
+   "market": "AFC South Division Winner",
+   "kind": "Division",
+   "favorite": "TEN",
+   "odds": -110,
+   "implied": 0.5238095238095238,
+   "winner": "TEN",
+   "hit": true
+  },
+  {
+   "season": 2021,
+   "market": "AFC North Division Winner",
+   "kind": "Division",
+   "favorite": "CIN",
+   "odds": 175,
+   "implied": 0.36363636363636365,
+   "winner": "CIN",
+   "hit": true
+  },
+  {
+   "season": 2021,
+   "market": "AFC West Division Winner",
+   "kind": "Division",
+   "favorite": "KC",
+   "odds": 120,
+   "implied": 0.45454545454545453,
+   "winner": "KC",
+   "hit": true
+  },
+  {
+   "season": 2021,
+   "market": "AFC East Division Winner",
+   "kind": "Division",
+   "favorite": "BUF",
+   "odds": -200,
+   "implied": 0.6666666666666666,
+   "winner": "BUF",
+   "hit": true
+  },
+  {
+   "season": 2021,
+   "market": "AFC Champion",
+   "kind": "Conference",
+   "favorite": "BUF",
+   "odds": 300,
+   "implied": 0.25,
+   "winner": "CIN",
+   "hit": false
+  },
+  {
+   "season": 2021,
+   "market": "NFC North Division Winner",
+   "kind": "Division",
+   "favorite": "GB",
+   "odds": -200,
+   "implied": 0.6666666666666666,
+   "winner": "GB",
+   "hit": true
+  },
+  {
+   "season": 2021,
+   "market": "NFC East Division Winner",
+   "kind": "Division",
+   "favorite": "DAL",
+   "odds": -150,
+   "implied": 0.6,
+   "winner": "DAL",
+   "hit": true
+  },
+  {
+   "season": 2021,
+   "market": "NFC West Division Winner",
+   "kind": "Division",
+   "favorite": "LAR",
+   "odds": 150,
+   "implied": 0.4,
+   "winner": "LAR",
+   "hit": true
+  },
+  {
+   "season": 2021,
+   "market": "NFC South Division Winner",
+   "kind": "Division",
+   "favorite": "TB",
+   "odds": 125,
+   "implied": 0.4444444444444444,
+   "winner": "TB",
+   "hit": true
+  },
+  {
+   "season": 2022,
+   "market": "Super Bowl Winner",
+   "kind": "Super Bowl",
+   "favorite": "SF",
+   "odds": 550,
+   "implied": 0.15384615384615385,
+   "winner": "KC",
+   "hit": false
+  },
+  {
+   "season": 2022,
+   "market": "AFC North Division Winner",
+   "kind": "Division",
+   "favorite": "CIN",
+   "odds": 130,
+   "implied": 0.43478260869565216,
+   "winner": "CIN",
+   "hit": true
+  },
+  {
+   "season": 2022,
+   "market": "AFC West Division Winner",
+   "kind": "Division",
+   "favorite": "KC",
+   "odds": -120,
+   "implied": 0.5454545454545454,
+   "winner": "KC",
+   "hit": true
+  },
+  {
+   "season": 2022,
+   "market": "AFC East Division Winner",
+   "kind": "Division",
+   "favorite": "BUF",
+   "odds": -110,
+   "implied": 0.5238095238095238,
+   "winner": "BUF",
+   "hit": true
+  },
+  {
+   "season": 2022,
+   "market": "AFC Champion",
+   "kind": "Conference",
+   "favorite": "KC",
+   "odds": 350,
+   "implied": 0.2222222222222222,
+   "winner": "KC",
+   "hit": true
+  },
+  {
+   "season": 2022,
+   "market": "NFC Champion",
+   "kind": "Conference",
+   "favorite": "SF",
+   "odds": 350,
+   "implied": 0.2222222222222222,
+   "winner": "PHI",
+   "hit": false
+  },
+  {
+   "season": 2022,
+   "market": "NFC North Division Winner",
+   "kind": "Division",
+   "favorite": "DET",
+   "odds": 150,
+   "implied": 0.4,
+   "winner": "MIN",
+   "hit": false
+  },
+  {
+   "season": 2022,
+   "market": "NFC East Division Winner",
+   "kind": "Division",
+   "favorite": "PHI",
+   "odds": 120,
+   "implied": 0.45454545454545453,
+   "winner": "PHI",
+   "hit": true
+  },
+  {
+   "season": 2022,
+   "market": "NFC West Division Winner",
+   "kind": "Division",
+   "favorite": "SF",
+   "odds": -165,
+   "implied": 0.6226415094339622,
+   "winner": "SF",
+   "hit": true
+  },
+  {
+   "season": 2022,
+   "market": "NFC South Division Winner",
+   "kind": "Division",
+   "favorite": "NO",
+   "odds": 160,
+   "implied": 0.38461538461538464,
+   "winner": "TB",
+   "hit": false
+  },
+  {
+   "season": 2023,
+   "market": "Super Bowl Winner",
+   "kind": "Super Bowl",
+   "favorite": "SF",
+   "odds": 550,
+   "implied": 0.15384615384615385,
+   "winner": "KC",
+   "hit": false
+  },
+  {
+   "season": 2023,
+   "market": "AFC South Division Winner",
+   "kind": "Division",
+   "favorite": "HOU",
+   "odds": 170,
+   "implied": 0.37037037037037035,
+   "winner": "HOU",
+   "hit": true
+  },
+  {
+   "season": 2023,
+   "market": "AFC North Division Winner",
+   "kind": "Division",
+   "favorite": "BAL",
+   "odds": 105,
+   "implied": 0.4878048780487805,
+   "winner": "BAL",
+   "hit": true
+  },
+  {
+   "season": 2023,
+   "market": "AFC East Division Winner",
+   "kind": "Division",
+   "favorite": "BUF",
+   "odds": 130,
+   "implied": 0.43478260869565216,
+   "winner": "BUF",
+   "hit": true
+  },
+  {
+   "season": 2023,
+   "market": "AFC Champion",
+   "kind": "Conference",
+   "favorite": "KC",
+   "odds": 350,
+   "implied": 0.2222222222222222,
+   "winner": "KC",
+   "hit": true
+  },
+  {
+   "season": 2023,
+   "market": "NFC Champion",
+   "kind": "Conference",
+   "favorite": "SF",
+   "odds": 220,
+   "implied": 0.3125,
+   "winner": "SF",
+   "hit": true
+  },
+  {
+   "season": 2023,
+   "market": "NFC West Division Winner",
+   "kind": "Division",
+   "favorite": "SF",
+   "odds": -165,
+   "implied": 0.6226415094339622,
+   "winner": "SF",
+   "hit": true
+  },
+  {
+   "season": 2024,
+   "market": "Super Bowl Winner",
+   "kind": "Super Bowl",
+   "favorite": "KC",
+   "odds": 550,
+   "implied": 0.15384615384615385,
+   "winner": "PHI",
+   "hit": false
+  },
+  {
+   "season": 2024,
+   "market": "AFC South Division Winner",
+   "kind": "Division",
+   "favorite": "HOU",
+   "odds": 110,
+   "implied": 0.47619047619047616,
+   "winner": "HOU",
+   "hit": true
+  },
+  {
+   "season": 2024,
+   "market": "AFC North Division Winner",
+   "kind": "Division",
+   "favorite": "BAL",
+   "odds": 120,
+   "implied": 0.45454545454545453,
+   "winner": "BAL",
+   "hit": true
+  },
+  {
+   "season": 2024,
+   "market": "AFC West Division Winner",
+   "kind": "Division",
+   "favorite": "KC",
+   "odds": -230,
+   "implied": 0.696969696969697,
+   "winner": "KC",
+   "hit": true
+  },
+  {
+   "season": 2024,
+   "market": "AFC East Division Winner",
+   "kind": "Division",
+   "favorite": "BUF",
+   "odds": 165,
+   "implied": 0.37735849056603776,
+   "winner": "BUF",
+   "hit": true
+  },
+  {
+   "season": 2024,
+   "market": "AFC Champion",
+   "kind": "Conference",
+   "favorite": "KC",
+   "odds": 300,
+   "implied": 0.25,
+   "winner": "KC",
+   "hit": true
+  },
+  {
+   "season": 2024,
+   "market": "NFC Champion",
+   "kind": "Conference",
+   "favorite": "SF",
+   "odds": 250,
+   "implied": 0.2857142857142857,
+   "winner": "PHI",
+   "hit": false
+  },
+  {
+   "season": 2024,
+   "market": "NFC North Division Winner",
+   "kind": "Division",
+   "favorite": "DET",
+   "odds": 145,
+   "implied": 0.40816326530612246,
+   "winner": "DET",
+   "hit": true
+  },
+  {
+   "season": 2024,
+   "market": "NFC East Division Winner",
+   "kind": "Division",
+   "favorite": "DAL",
+   "odds": 125,
+   "implied": 0.4444444444444444,
+   "winner": "PHI",
+   "hit": false
+  },
+  {
+   "season": 2024,
+   "market": "NFC West Division Winner",
+   "kind": "Division",
+   "favorite": "SF",
+   "odds": -195,
+   "implied": 0.6610169491525424,
+   "winner": "LAR",
+   "hit": false
+  },
+  {
+   "season": 2024,
+   "market": "NFC South Division Winner",
+   "kind": "Division",
+   "favorite": "ATL",
+   "odds": -120,
+   "implied": 0.5454545454545454,
+   "winner": "TB",
+   "hit": false
+  }
+ ],
+ "dropped": {
+  "Super Bowl": 5,
+  "Division": 36,
+  "Conference": 7
+ }
+}

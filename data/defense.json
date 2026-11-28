@@ -1,0 +1,951 @@
+{
+ "season": 2026,
+ "metrics": [
+  {
+   "key": "points",
+   "label": "Points allowed",
+   "lowerIsBetter": true,
+   "ranked": 32
+  },
+  {
+   "key": "yards",
+   "label": "Total yards allowed",
+   "lowerIsBetter": true,
+   "ranked": 32
+  },
+  {
+   "key": "rushYds",
+   "label": "Rush yards allowed",
+   "lowerIsBetter": true,
+   "ranked": 32
+  },
+  {
+   "key": "passYds",
+   "label": "Pass yards allowed",
+   "lowerIsBetter": true,
+   "ranked": 32
+  },
+  {
+   "key": "ypc",
+   "label": "Yards per carry",
+   "lowerIsBetter": true,
+   "ranked": 32
+  },
+  {
+   "key": "ypa",
+   "label": "Yards per pass",
+   "lowerIsBetter": true,
+   "ranked": 32
+  },
+  {
+   "key": "sacks",
+   "label": "Sacks",
+   "lowerIsBetter": false,
+   "ranked": 32
+  },
+  {
+   "key": "ints",
+   "label": "Interceptions",
+   "lowerIsBetter": false,
+   "ranked": 32
+  }
+ ],
+ "teams": [
+  {
+   "id": "22",
+   "abbr": "ARI",
+   "name": "Cardinals",
+   "full": "Arizona Cardinals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ari.png",
+   "games": 3.0,
+   "stats": {
+    "points": 27.0,
+    "yards": 1124.0,
+    "rushYds": 127.667,
+    "passYds": 247.0,
+    "ypc": 4.56,
+    "ypa": 9.263,
+    "sacks": 4.0,
+    "ints": 1.0
+   },
+   "ranks": {
+    "points": 24,
+    "yards": 25,
+    "rushYds": 26,
+    "passYds": 23,
+    "ypc": 24,
+    "ypa": 32,
+    "sacks": 26,
+    "ints": 21
+   }
+  },
+  {
+   "id": "1",
+   "abbr": "ATL",
+   "name": "Falcons",
+   "full": "Atlanta Falcons",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
+   "games": 3.0,
+   "stats": {
+    "points": 22.667,
+    "yards": 963.0,
+    "rushYds": 47.667,
+    "passYds": 273.333,
+    "ypc": 2.75,
+    "ypa": 6.308,
+    "sacks": 5.0,
+    "ints": 1.0
+   },
+   "ranks": {
+    "points": 15,
+    "yards": 8,
+    "rushYds": 1,
+    "passYds": 27,
+    "ypc": 1,
+    "ypa": 8,
+    "sacks": 24,
+    "ints": 22
+   }
+  },
+  {
+   "id": "33",
+   "abbr": "BAL",
+   "name": "Ravens",
+   "full": "Baltimore Ravens",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/bal.png",
+   "games": 3.0,
+   "stats": {
+    "points": 26.0,
+    "yards": 1009.0,
+    "rushYds": 105.0,
+    "passYds": 231.333,
+    "ypc": 4.091,
+    "ypa": 6.61,
+    "sacks": 6.0,
+    "ints": 1.0
+   },
+   "ranks": {
+    "points": 21,
+    "yards": 15,
+    "rushYds": 14,
+    "passYds": 19,
+    "ypc": 17,
+    "ypa": 9,
+    "sacks": 20,
+    "ints": 23
+   }
+  },
+  {
+   "id": "2",
+   "abbr": "BUF",
+   "name": "Bills",
+   "full": "Buffalo Bills",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+   "games": 3.0,
+   "stats": {
+    "points": 26.0,
+    "yards": 1148.0,
+    "rushYds": 107.0,
+    "passYds": 275.667,
+    "ypc": 4.013,
+    "ypa": 7.518,
+    "sacks": 9.0,
+    "ints": 1.0
+   },
+   "ranks": {
+    "points": 22,
+    "yards": 27,
+    "rushYds": 16,
+    "passYds": 28,
+    "ypc": 15,
+    "ypa": 22,
+    "sacks": 6,
+    "ints": 24
+   }
+  },
+  {
+   "id": "29",
+   "abbr": "CAR",
+   "name": "Panthers",
+   "full": "Carolina Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+   "games": 3.0,
+   "stats": {
+    "points": 27.667,
+    "yards": 1138.0,
+    "rushYds": 193.333,
+    "passYds": 186.0,
+    "ypc": 5.743,
+    "ypa": 6.065,
+    "sacks": 7.0,
+    "ints": 3.0
+   },
+   "ranks": {
+    "points": 26,
+    "yards": 26,
+    "rushYds": 32,
+    "passYds": 5,
+    "ypc": 32,
+    "ypa": 5,
+    "sacks": 11,
+    "ints": 6
+   }
+  },
+  {
+   "id": "3",
+   "abbr": "CHI",
+   "name": "Bears",
+   "full": "Chicago Bears",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+   "games": 3.0,
+   "stats": {
+    "points": 17.667,
+    "yards": 1008.0,
+    "rushYds": 117.0,
+    "passYds": 219.0,
+    "ypc": 5.087,
+    "ypa": 7.821,
+    "sacks": 7.0,
+    "ints": 3.0
+   },
+   "ranks": {
+    "points": 7,
+    "yards": 14,
+    "rushYds": 21,
+    "passYds": 13,
+    "ypc": 31,
+    "ypa": 24,
+    "sacks": 12,
+    "ints": 7
+   }
+  },
+  {
+   "id": "4",
+   "abbr": "CIN",
+   "name": "Bengals",
+   "full": "Cincinnati Bengals",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+   "games": 3.0,
+   "stats": {
+    "points": 21.0,
+    "yards": 1148.0,
+    "rushYds": 95.667,
+    "passYds": 287.0,
+    "ypc": 4.705,
+    "ypa": 7.297,
+    "sacks": 10.0,
+    "ints": 1.0
+   },
+   "ranks": {
+    "points": 13,
+    "yards": 28,
+    "rushYds": 9,
+    "passYds": 29,
+    "ypc": 26,
+    "ypa": 20,
+    "sacks": 4,
+    "ints": 25
+   }
+  },
+  {
+   "id": "5",
+   "abbr": "CLE",
+   "name": "Browns",
+   "full": "Cleveland Browns",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
+   "games": 3.0,
+   "stats": {
+    "points": 23.667,
+    "yards": 1079.0,
+    "rushYds": 120.333,
+    "passYds": 239.333,
+    "ypc": 4.513,
+    "ypa": 6.838,
+    "sacks": 7.0,
+    "ints": 2.0
+   },
+   "ranks": {
+    "points": 18,
+    "yards": 22,
+    "rushYds": 23,
+    "passYds": 20,
+    "ypc": 23,
+    "ypa": 13,
+    "sacks": 13,
+    "ints": 14
+   }
+  },
+  {
+   "id": "6",
+   "abbr": "DAL",
+   "name": "Cowboys",
+   "full": "Dallas Cowboys",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+   "games": 3.0,
+   "stats": {
+    "points": 27.333,
+    "yards": 1162.0,
+    "rushYds": 179.667,
+    "passYds": 207.667,
+    "ypc": 5.037,
+    "ypa": 7.417,
+    "sacks": 2.0,
+    "ints": 0.0
+   },
+   "ranks": {
+    "points": 25,
+    "yards": 29,
+    "rushYds": 31,
+    "passYds": 9,
+    "ypc": 29,
+    "ypa": 21,
+    "sacks": 30,
+    "ints": 29
+   }
+  },
+  {
+   "id": "7",
+   "abbr": "DEN",
+   "name": "Broncos",
+   "full": "Denver Broncos",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+   "games": 3.0,
+   "stats": {
+    "points": 23.333,
+    "yards": 1194.0,
+    "rushYds": 143.667,
+    "passYds": 254.333,
+    "ypc": 5.071,
+    "ypa": 6.874,
+    "sacks": 8.0,
+    "ints": 4.0
+   },
+   "ranks": {
+    "points": 17,
+    "yards": 30,
+    "rushYds": 30,
+    "passYds": 24,
+    "ypc": 30,
+    "ypa": 14,
+    "sacks": 7,
+    "ints": 1
+   }
+  },
+  {
+   "id": "8",
+   "abbr": "DET",
+   "name": "Lions",
+   "full": "Detroit Lions",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+   "games": 3.0,
+   "stats": {
+    "points": 31.667,
+    "yards": 1331.0,
+    "rushYds": 117.333,
+    "passYds": 326.333,
+    "ypc": 4.4,
+    "ypa": 7.895,
+    "sacks": 12.0,
+    "ints": 2.0
+   },
+   "ranks": {
+    "points": 32,
+    "yards": 32,
+    "rushYds": 22,
+    "passYds": 32,
+    "ypc": 20,
+    "ypa": 25,
+    "sacks": 2,
+    "ints": 15
+   }
+  },
+  {
+   "id": "9",
+   "abbr": "GB",
+   "name": "Packers",
+   "full": "Green Bay Packers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+   "games": 3.0,
+   "stats": {
+    "points": 30.333,
+    "yards": 1070.0,
+    "rushYds": 138.667,
+    "passYds": 218.0,
+    "ypc": 4.078,
+    "ypa": 7.267,
+    "sacks": 7.0,
+    "ints": 2.0
+   },
+   "ranks": {
+    "points": 29,
+    "yards": 20,
+    "rushYds": 28,
+    "passYds": 12,
+    "ypc": 16,
+    "ypa": 19,
+    "sacks": 14,
+    "ints": 16
+   }
+  },
+  {
+   "id": "34",
+   "abbr": "HOU",
+   "name": "Texans",
+   "full": "Houston Texans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+   "games": 3.0,
+   "stats": {
+    "points": 25.0,
+    "yards": 1036.0,
+    "rushYds": 86.667,
+    "passYds": 258.667,
+    "ypc": 3.467,
+    "ypa": 8.083,
+    "sacks": 11.0,
+    "ints": 1.0
+   },
+   "ranks": {
+    "points": 19,
+    "yards": 18,
+    "rushYds": 5,
+    "passYds": 25,
+    "ypc": 4,
+    "ypa": 27,
+    "sacks": 3,
+    "ints": 26
+   }
+  },
+  {
+   "id": "11",
+   "abbr": "IND",
+   "name": "Colts",
+   "full": "Indianapolis Colts",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+   "games": 3.0,
+   "stats": {
+    "points": 30.333,
+    "yards": 1297.0,
+    "rushYds": 141.333,
+    "passYds": 291.0,
+    "ypc": 4.874,
+    "ypa": 8.818,
+    "sacks": 7.0,
+    "ints": 0.0
+   },
+   "ranks": {
+    "points": 30,
+    "yards": 31,
+    "rushYds": 29,
+    "passYds": 30,
+    "ypc": 28,
+    "ypa": 30,
+    "sacks": 15,
+    "ints": 30
+   }
+  },
+  {
+   "id": "30",
+   "abbr": "JAX",
+   "name": "Jaguars",
+   "full": "Jacksonville Jaguars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+   "games": 3.0,
+   "stats": {
+    "points": 12.0,
+    "yards": 1012.0,
+    "rushYds": 91.333,
+    "passYds": 246.0,
+    "ypc": 3.605,
+    "ypa": 8.786,
+    "sacks": 8.0,
+    "ints": 4.0
+   },
+   "ranks": {
+    "points": 1,
+    "yards": 16,
+    "rushYds": 8,
+    "passYds": 22,
+    "ypc": 7,
+    "ypa": 29,
+    "sacks": 8,
+    "ints": 2
+   }
+  },
+  {
+   "id": "12",
+   "abbr": "KC",
+   "name": "Chiefs",
+   "full": "Kansas City Chiefs",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+   "games": 3.0,
+   "stats": {
+    "points": 16.667,
+    "yards": 850.0,
+    "rushYds": 99.667,
+    "passYds": 183.667,
+    "ypc": 3.833,
+    "ypa": 5.8,
+    "sacks": 4.0,
+    "ints": 3.0
+   },
+   "ranks": {
+    "points": 3,
+    "yards": 4,
+    "rushYds": 10,
+    "passYds": 3,
+    "ypc": 11,
+    "ypa": 3,
+    "sacks": 27,
+    "ints": 8
+   }
+  },
+  {
+   "id": "24",
+   "abbr": "LAC",
+   "name": "Chargers",
+   "full": "Los Angeles Chargers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lac.png",
+   "games": 3.0,
+   "stats": {
+    "points": 25.333,
+    "yards": 1083.0,
+    "rushYds": 116.333,
+    "passYds": 244.667,
+    "ypc": 3.635,
+    "ypa": 7.978,
+    "sacks": 7.0,
+    "ints": 3.0
+   },
+   "ranks": {
+    "points": 20,
+    "yards": 23,
+    "rushYds": 20,
+    "passYds": 21,
+    "ypc": 8,
+    "ypa": 26,
+    "sacks": 16,
+    "ints": 9
+   }
+  },
+  {
+   "id": "14",
+   "abbr": "LAR",
+   "name": "Rams",
+   "full": "Los Angeles Rams",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+   "games": 3.0,
+   "stats": {
+    "points": 21.0,
+    "yards": 826.0,
+    "rushYds": 101.333,
+    "passYds": 174.0,
+    "ypc": 4.0,
+    "ypa": 5.22,
+    "sacks": 3.0,
+    "ints": 3.0
+   },
+   "ranks": {
+    "points": 14,
+    "yards": 3,
+    "rushYds": 11,
+    "passYds": 2,
+    "ypc": 14,
+    "ypa": 2,
+    "sacks": 28,
+    "ints": 10
+   }
+  },
+  {
+   "id": "13",
+   "abbr": "LV",
+   "name": "Raiders",
+   "full": "Las Vegas Raiders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
+   "games": 3.0,
+   "stats": {
+    "points": 18.0,
+    "yards": 1016.0,
+    "rushYds": 116.333,
+    "passYds": 222.333,
+    "ypc": 4.474,
+    "ypa": 6.948,
+    "sacks": 10.0,
+    "ints": 4.0
+   },
+   "ranks": {
+    "points": 8,
+    "yards": 17,
+    "rushYds": 19,
+    "passYds": 15,
+    "ypc": 22,
+    "ypa": 15,
+    "sacks": 5,
+    "ints": 3
+   }
+  },
+  {
+   "id": "15",
+   "abbr": "MIA",
+   "name": "Dolphins",
+   "full": "Miami Dolphins",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+   "games": 3.0,
+   "stats": {
+    "points": 28.667,
+    "yards": 1006.0,
+    "rushYds": 104.333,
+    "passYds": 231.0,
+    "ypc": 3.517,
+    "ypa": 9.118,
+    "sacks": 0.0,
+    "ints": 3.0
+   },
+   "ranks": {
+    "points": 28,
+    "yards": 13,
+    "rushYds": 12,
+    "passYds": 18,
+    "ypc": 5,
+    "ypa": 31,
+    "sacks": 32,
+    "ints": 11
+   }
+  },
+  {
+   "id": "16",
+   "abbr": "MIN",
+   "name": "Vikings",
+   "full": "Minnesota Vikings",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+   "games": 3.0,
+   "stats": {
+    "points": 13.667,
+    "yards": 1053.0,
+    "rushYds": 85.667,
+    "passYds": 265.333,
+    "ypc": 3.521,
+    "ypa": 6.982,
+    "sacks": 14.0,
+    "ints": 4.0
+   },
+   "ranks": {
+    "points": 2,
+    "yards": 19,
+    "rushYds": 4,
+    "passYds": 26,
+    "ypc": 6,
+    "ypa": 16,
+    "sacks": 1,
+    "ints": 4
+   }
+  },
+  {
+   "id": "17",
+   "abbr": "NE",
+   "name": "Patriots",
+   "full": "New England Patriots",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
+   "games": 3.0,
+   "stats": {
+    "points": 17.0,
+    "yards": 894.0,
+    "rushYds": 108.333,
+    "passYds": 189.667,
+    "ypc": 4.333,
+    "ypa": 6.118,
+    "sacks": 7.0,
+    "ints": 2.0
+   },
+   "ranks": {
+    "points": 6,
+    "yards": 6,
+    "rushYds": 17,
+    "passYds": 6,
+    "ypc": 19,
+    "ypa": 6,
+    "sacks": 17,
+    "ints": 17
+   }
+  },
+  {
+   "id": "18",
+   "abbr": "NO",
+   "name": "Saints",
+   "full": "New Orleans Saints",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
+   "games": 3.0,
+   "stats": {
+    "points": 27.667,
+    "yards": 1075.0,
+    "rushYds": 128.667,
+    "passYds": 229.667,
+    "ypc": 4.707,
+    "ypa": 6.689,
+    "sacks": 7.0,
+    "ints": 1.0
+   },
+   "ranks": {
+    "points": 27,
+    "yards": 21,
+    "rushYds": 27,
+    "passYds": 17,
+    "ypc": 27,
+    "ypa": 10,
+    "sacks": 18,
+    "ints": 27
+   }
+  },
+  {
+   "id": "19",
+   "abbr": "NYG",
+   "name": "Giants",
+   "full": "New York Giants",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+   "games": 3.0,
+   "stats": {
+    "points": 18.333,
+    "yards": 996.0,
+    "rushYds": 104.333,
+    "passYds": 227.667,
+    "ypc": 4.672,
+    "ypa": 6.762,
+    "sacks": 1.0,
+    "ints": 3.0
+   },
+   "ranks": {
+    "points": 9,
+    "yards": 12,
+    "rushYds": 13,
+    "passYds": 16,
+    "ypc": 25,
+    "ypa": 12,
+    "sacks": 31,
+    "ints": 12
+   }
+  },
+  {
+   "id": "20",
+   "abbr": "NYJ",
+   "name": "Jets",
+   "full": "New York Jets",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
+   "games": 3.0,
+   "stats": {
+    "points": 20.333,
+    "yards": 816.0,
+    "rushYds": 87.333,
+    "passYds": 184.667,
+    "ypc": 4.226,
+    "ypa": 5.957,
+    "sacks": 8.0,
+    "ints": 0.0
+   },
+   "ranks": {
+    "points": 12,
+    "yards": 2,
+    "rushYds": 7,
+    "passYds": 4,
+    "ypc": 18,
+    "ypa": 4,
+    "sacks": 9,
+    "ints": 31
+   }
+  },
+  {
+   "id": "21",
+   "abbr": "PHI",
+   "name": "Eagles",
+   "full": "Philadelphia Eagles",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/phi.png",
+   "games": 3.0,
+   "stats": {
+    "points": 23.0,
+    "yards": 976.0,
+    "rushYds": 127.333,
+    "passYds": 198.0,
+    "ypc": 3.979,
+    "ypa": 6.75,
+    "sacks": 3.0,
+    "ints": 0.0
+   },
+   "ranks": {
+    "points": 16,
+    "yards": 10,
+    "rushYds": 25,
+    "passYds": 7,
+    "ypc": 13,
+    "ypa": 11,
+    "sacks": 29,
+    "ints": 32
+   }
+  },
+  {
+   "id": "23",
+   "abbr": "PIT",
+   "name": "Steelers",
+   "full": "Pittsburgh Steelers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+   "games": 3.0,
+   "stats": {
+    "points": 20.0,
+    "yards": 972.0,
+    "rushYds": 113.0,
+    "passYds": 211.0,
+    "ypc": 4.403,
+    "ypa": 7.815,
+    "sacks": 8.0,
+    "ints": 3.0
+   },
+   "ranks": {
+    "points": 11,
+    "yards": 9,
+    "rushYds": 18,
+    "passYds": 10,
+    "ypc": 21,
+    "ypa": 23,
+    "sacks": 10,
+    "ints": 13
+   }
+  },
+  {
+   "id": "26",
+   "abbr": "SEA",
+   "name": "Seahawks",
+   "full": "Seattle Seahawks",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+   "games": 3.0,
+   "stats": {
+    "points": 16.667,
+    "yards": 717.0,
+    "rushYds": 87.0,
+    "passYds": 152.0,
+    "ypc": 3.263,
+    "ypa": 4.957,
+    "sacks": 7.0,
+    "ints": 4.0
+   },
+   "ranks": {
+    "points": 5,
+    "yards": 1,
+    "rushYds": 6,
+    "passYds": 1,
+    "ypc": 3,
+    "ypa": 1,
+    "sacks": 19,
+    "ints": 5
+   }
+  },
+  {
+   "id": "25",
+   "abbr": "SF",
+   "name": "49ers",
+   "full": "San Francisco 49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+   "games": 3.0,
+   "stats": {
+    "points": 16.667,
+    "yards": 962.0,
+    "rushYds": 105.667,
+    "passYds": 215.0,
+    "ypc": 3.729,
+    "ypa": 6.262,
+    "sacks": 6.0,
+    "ints": 1.0
+   },
+   "ranks": {
+    "points": 4,
+    "yards": 7,
+    "rushYds": 15,
+    "passYds": 11,
+    "ypc": 10,
+    "ypa": 7,
+    "sacks": 21,
+    "ints": 28
+   }
+  },
+  {
+   "id": "27",
+   "abbr": "TB",
+   "name": "Buccaneers",
+   "full": "Tampa Bay Buccaneers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/tb.png",
+   "games": 3.0,
+   "stats": {
+    "points": 26.333,
+    "yards": 888.0,
+    "rushYds": 76.0,
+    "passYds": 220.0,
+    "ypc": 3.123,
+    "ypa": 7.021,
+    "sacks": 6.0,
+    "ints": 2.0
+   },
+   "ranks": {
+    "points": 23,
+    "yards": 5,
+    "rushYds": 2,
+    "passYds": 14,
+    "ypc": 2,
+    "ypa": 17,
+    "sacks": 22,
+    "ints": 18
+   }
+  },
+  {
+   "id": "10",
+   "abbr": "TEN",
+   "name": "Titans",
+   "full": "Tennessee Titans",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ten.png",
+   "games": 3.0,
+   "stats": {
+    "points": 19.667,
+    "yards": 976.0,
+    "rushYds": 126.333,
+    "passYds": 199.0,
+    "ypc": 3.644,
+    "ypa": 7.193,
+    "sacks": 6.0,
+    "ints": 2.0
+   },
+   "ranks": {
+    "points": 10,
+    "yards": 11,
+    "rushYds": 24,
+    "passYds": 8,
+    "ypc": 9,
+    "ypa": 18,
+    "sacks": 23,
+    "ints": 19
+   }
+  },
+  {
+   "id": "28",
+   "abbr": "WSH",
+   "name": "Commanders",
+   "full": "Washington Commanders",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+   "games": 3.0,
+   "stats": {
+    "points": 30.667,
+    "yards": 1121.0,
+    "rushYds": 82.0,
+    "passYds": 291.667,
+    "ypc": 3.844,
+    "ypa": 8.578,
+    "sacks": 5.0,
+    "ints": 2.0
+   },
+   "ranks": {
+    "points": 31,
+    "yards": 24,
+    "rushYds": 3,
+    "passYds": 31,
+    "ypc": 12,
+    "ypa": 28,
+    "sacks": 25,
+    "ints": 20
+   }
+  }
+ ]
+}

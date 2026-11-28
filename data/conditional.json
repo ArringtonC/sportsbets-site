@@ -1,0 +1,115 @@
+{
+ "train": [
+  2021,
+  2022,
+  2023
+ ],
+ "test": [
+  2024,
+  2025
+ ],
+ "adjust": {
+  "top receiver out": {
+   "receptions": 1.181
+  },
+  "top runner out": {
+   "rush yds": 1.634
+  }
+ },
+ "rows": {
+  "train": {
+   "top receiver out|receptions": {
+    "cond": "top receiver out",
+    "stat": "receptions",
+    "events": 125,
+    "lift": 1.186,
+    "t": 3.87,
+    "overRate": 0.497,
+    "baseOverRate": 0.403
+   },
+   "top receiver out|receiving_yards": {
+    "cond": "top receiver out",
+    "stat": "receiving_yards",
+    "events": 124,
+    "lift": 1.093,
+    "t": 1.73,
+    "overRate": 0.433,
+    "baseOverRate": 0.4
+   },
+   "starting QB out|receptions": {
+    "cond": "starting QB out",
+    "stat": "receptions",
+    "events": 265,
+    "lift": 1.035,
+    "t": 1.41,
+    "overRate": 0.418,
+    "baseOverRate": 0.405
+   },
+   "starting QB out|receiving_yards": {
+    "cond": "starting QB out",
+    "stat": "receiving_yards",
+    "events": 264,
+    "lift": 0.97,
+    "t": -1.06,
+    "overRate": 0.389,
+    "baseOverRate": 0.408
+   },
+   "top runner out|rushing_yards": {
+    "cond": "top runner out",
+    "stat": "rushing_yards",
+    "events": 111,
+    "lift": 1.999,
+    "t": 8.7,
+    "overRate": 0.68,
+    "baseOverRate": 0.376
+   }
+  },
+  "test": {
+   "top receiver out|receptions": {
+    "cond": "top receiver out",
+    "stat": "receptions",
+    "events": 104,
+    "lift": 1.181,
+    "t": 4.07,
+    "overRate": 0.534,
+    "baseOverRate": 0.415
+   },
+   "top receiver out|receiving_yards": {
+    "cond": "top receiver out",
+    "stat": "receiving_yards",
+    "events": 103,
+    "lift": 1.158,
+    "t": 2.81,
+    "overRate": 0.493,
+    "baseOverRate": 0.415
+   },
+   "top runner out|rushing_yards": {
+    "cond": "top runner out",
+    "stat": "rushing_yards",
+    "events": 56,
+    "lift": 1.634,
+    "t": 3.97,
+    "overRate": 0.644,
+    "baseOverRate": 0.352
+   },
+   "starting QB out|receptions": {
+    "cond": "starting QB out",
+    "stat": "receptions",
+    "events": 175,
+    "lift": 1.017,
+    "t": 0.5,
+    "overRate": 0.43,
+    "baseOverRate": 0.429
+   },
+   "starting QB out|receiving_yards": {
+    "cond": "starting QB out",
+    "stat": "receiving_yards",
+    "events": 175,
+    "lift": 1.055,
+    "t": 1.32,
+    "overRate": 0.454,
+    "baseOverRate": 0.419
+   }
+  }
+ }
+}

@@ -1,0 +1,282 @@
+{
+ "season": 2026,
+ "week": 11,
+ "lockedAt": "2026-11-20T00:01:56+00:00",
+ "kickoff": "2026-11-20T01:15Z",
+ "parlays": {
+  "2": {
+   "legs": [
+    {
+     "gameId": "401873070",
+     "team": "Bills",
+     "abbr": "BUF",
+     "opp": "MIA",
+     "side": "home",
+     "ml": -1440,
+     "fair": 0.8988173455978975
+    },
+    {
+     "gameId": "401873067",
+     "team": "Chiefs",
+     "abbr": "KC",
+     "opp": "ARI",
+     "side": "home",
+     "ml": -1420,
+     "fair": 0.8977670164110843
+    }
+   ],
+   "decimal": 1.1447574334898278,
+   "american": -691,
+   "prob": 0.8069285666559548
+  },
+  "3": {
+   "legs": [
+    {
+     "gameId": "401873070",
+     "team": "Bills",
+     "abbr": "BUF",
+     "opp": "MIA",
+     "side": "home",
+     "ml": -1440,
+     "fair": 0.8988173455978975
+    },
+    {
+     "gameId": "401873067",
+     "team": "Chiefs",
+     "abbr": "KC",
+     "opp": "ARI",
+     "side": "home",
+     "ml": -1420,
+     "fair": 0.8977670164110843
+    },
+    {
+     "gameId": "401873066",
+     "team": "Texans",
+     "abbr": "HOU",
+     "opp": "IND",
+     "side": "home",
+     "ml": -690,
+     "fair": 0.8399805545990399
+    }
+   ],
+   "decimal": 1.3106643079086435,
+   "american": -322,
+   "prob": 0.6778043049414773
+  },
+  "4": {
+   "legs": [
+    {
+     "gameId": "401873070",
+     "team": "Bills",
+     "abbr": "BUF",
+     "opp": "MIA",
+     "side": "home",
+     "ml": -1440,
+     "fair": 0.8988173455978975
+    },
+    {
+     "gameId": "401873067",
+     "team": "Chiefs",
+     "abbr": "KC",
+     "opp": "ARI",
+     "side": "home",
+     "ml": -1420,
+     "fair": 0.8977670164110843
+    },
+    {
+     "gameId": "401873066",
+     "team": "Texans",
+     "abbr": "HOU",
+     "opp": "IND",
+     "side": "home",
+     "ml": -690,
+     "fair": 0.8399805545990399
+    },
+    {
+     "gameId": "401873071",
+     "team": "Bears",
+     "abbr": "CHI",
+     "opp": "NO",
+     "side": "home",
+     "ml": -600,
+     "fair": 0.8242089402310396
+    }
+   ],
+   "decimal": 1.529108359226751,
+   "american": -189,
+   "prob": 0.5586523678598514
+  },
+  "5": {
+   "legs": [
+    {
+     "gameId": "401873070",
+     "team": "Bills",
+     "abbr": "BUF",
+     "opp": "MIA",
+     "side": "home",
+     "ml": -1440,
+     "fair": 0.8988173455978975
+    },
+    {
+     "gameId": "401873067",
+     "team": "Chiefs",
+     "abbr": "KC",
+     "opp": "ARI",
+     "side": "home",
+     "ml": -1420,
+     "fair": 0.8977670164110843
+    },
+    {
+     "gameId": "401873066",
+     "team": "Texans",
+     "abbr": "HOU",
+     "opp": "IND",
+     "side": "home",
+     "ml": -690,
+     "fair": 0.8399805545990399
+    },
+    {
+     "gameId": "401873071",
+     "team": "Bears",
+     "abbr": "CHI",
+     "opp": "NO",
+     "side": "home",
+     "ml": -600,
+     "fair": 0.8242089402310396
+    },
+    {
+     "gameId": "401873075",
+     "team": "Broncos",
+     "abbr": "DEN",
+     "opp": "LV",
+     "side": "home",
+     "ml": -589,
+     "fair": 0.8216739869193082
+    }
+   ],
+   "decimal": 1.788719286090376,
+   "american": -127,
+   "prob": 0.4590301184013161
+  }
+ },
+ "slip": [],
+ "singles": [
+  {
+   "gameId": "401873070",
+   "team": "Bills",
+   "abbr": "BUF",
+   "opp": "MIA",
+   "side": "home",
+   "ml": -1440,
+   "fair": 0.8988173455978975
+  },
+  {
+   "gameId": "401873067",
+   "team": "Chiefs",
+   "abbr": "KC",
+   "opp": "ARI",
+   "side": "home",
+   "ml": -1420,
+   "fair": 0.8977670164110843
+  },
+  {
+   "gameId": "401873066",
+   "team": "Texans",
+   "abbr": "HOU",
+   "opp": "IND",
+   "side": "home",
+   "ml": -690,
+   "fair": 0.8399805545990399
+  },
+  {
+   "gameId": "401873071",
+   "team": "Bears",
+   "abbr": "CHI",
+   "opp": "NO",
+   "side": "home",
+   "ml": -600,
+   "fair": 0.8242089402310396
+  },
+  {
+   "gameId": "401873075",
+   "team": "Broncos",
+   "abbr": "DEN",
+   "opp": "LV",
+   "side": "home",
+   "ml": -589,
+   "fair": 0.8216739869193082
+  },
+  {
+   "gameId": "401873073",
+   "team": "Cowboys",
+   "abbr": "DAL",
+   "opp": "TEN",
+   "side": "home",
+   "ml": -387,
+   "fair": 0.7638318405113259
+  },
+  {
+   "gameId": "401873078",
+   "team": "Bengals",
+   "abbr": "CIN",
+   "opp": "WSH",
+   "side": "away",
+   "ml": -283,
+   "fair": 0.7104101137188483
+  },
+  {
+   "gameId": "401873072",
+   "team": "Lions",
+   "abbr": "DET",
+   "opp": "TB",
+   "side": "home",
+   "ml": -281,
+   "fair": 0.7087823893602385
+  },
+  {
+   "gameId": "401873069",
+   "team": "Jaguars",
+   "abbr": "JAX",
+   "opp": "NYG",
+   "side": "away",
+   "ml": -263,
+   "fair": 0.6966683657694848
+  },
+  {
+   "gameId": "401873076",
+   "team": "Steelers",
+   "abbr": "PIT",
+   "opp": "PHI",
+   "side": "away",
+   "ml": -206,
+   "fair": 0.6467817896389325
+  },
+  {
+   "gameId": "401873077",
+   "team": "49ers",
+   "abbr": "SF",
+   "opp": "MIN",
+   "side": "home",
+   "ml": -175,
+   "fair": 0.6111700247437257
+  },
+  {
+   "gameId": "401873074",
+   "team": "Chargers",
+   "abbr": "LAC",
+   "opp": "NYJ",
+   "side": "home",
+   "ml": -170,
+   "fair": 0.6047430830039525
+  },
+  {
+   "gameId": "401873068",
+   "team": "Panthers",
+   "abbr": "CAR",
+   "opp": "BAL",
+   "side": "home",
+   "ml": -146,
+   "fair": 0.5696140522761468
+  }
+ ]
+}

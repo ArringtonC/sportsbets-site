@@ -1,0 +1,499 @@
+{
+ "week": 13,
+ "season": 2026,
+ "label": "Week 13",
+ "detail": "Dec 2-8",
+ "games": [
+  {
+   "id": "401873096",
+   "date": "2026-12-04T01:15Z",
+   "name": "Kansas City Chiefs at Los Angeles Rams",
+   "note": null,
+   "venue": "SoFi Stadium",
+   "city": "Inglewood, CA",
+   "broadcast": [
+    "Prime Video"
+   ],
+   "tickets": "Tickets as low as $144",
+   "neutral": false,
+   "home": {
+    "abbr": "LAR",
+    "name": "Rams",
+    "full": "Los Angeles Rams",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+    "color": "#003594",
+    "record": "6-4"
+   },
+   "away": {
+    "abbr": "KC",
+    "name": "Chiefs",
+    "full": "Kansas City Chiefs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+    "color": "#e31837",
+    "record": "8-2"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873098",
+   "date": "2026-12-06T18:00Z",
+   "name": "Detroit Lions at Atlanta Falcons",
+   "note": null,
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": "Tickets as low as $130",
+   "neutral": false,
+   "home": {
+    "abbr": "ATL",
+    "name": "Falcons",
+    "full": "Atlanta Falcons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+    "color": "#a71930",
+    "record": "3-7"
+   },
+   "away": {
+    "abbr": "DET",
+    "name": "Lions",
+    "full": "Detroit Lions",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+    "color": "#0076b6",
+    "record": "8-2"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873100",
+   "date": "2026-12-06T18:00Z",
+   "name": "Jacksonville Jaguars at Chicago Bears",
+   "note": null,
+   "venue": "Soldier Field",
+   "city": "Chicago, IL",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": "Tickets as low as $387",
+   "neutral": false,
+   "home": {
+    "abbr": "CHI",
+    "name": "Bears",
+    "full": "Chicago Bears",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+    "color": "#0b1c3a",
+    "record": "8-2"
+   },
+   "away": {
+    "abbr": "JAX",
+    "name": "Jaguars",
+    "full": "Jacksonville Jaguars",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+    "color": "#007487",
+    "record": "7-3"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873097",
+   "date": "2026-12-06T18:00Z",
+   "name": "Cincinnati Bengals at Cleveland Browns",
+   "note": null,
+   "venue": "Huntington Bank Field",
+   "city": "Cleveland, OH",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": "Tickets as low as $75",
+   "neutral": false,
+   "home": {
+    "abbr": "CLE",
+    "name": "Browns",
+    "full": "Cleveland Browns",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+    "color": "#472a08",
+    "record": "6-4"
+   },
+   "away": {
+    "abbr": "CIN",
+    "name": "Bengals",
+    "full": "Cincinnati Bengals",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "color": "#fb4f14",
+    "record": "7-2"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873102",
+   "date": "2026-12-06T18:00Z",
+   "name": "Washington Commanders at Tennessee Titans",
+   "note": null,
+   "venue": "Nissan Stadium",
+   "city": "Nashville, TN",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": "Tickets as low as $24",
+   "neutral": false,
+   "home": {
+    "abbr": "TEN",
+    "name": "Titans",
+    "full": "Tennessee Titans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+    "color": "#4495d2",
+    "record": "1-9"
+   },
+   "away": {
+    "abbr": "WSH",
+    "name": "Commanders",
+    "full": "Washington Commanders",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+    "color": "#5a1414",
+    "record": "3-5-1"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873099",
+   "date": "2026-12-06T18:00Z",
+   "name": "Green Bay Packers at New Orleans Saints",
+   "note": null,
+   "venue": "Caesars Superdome",
+   "city": "New Orleans, LA",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": "Tickets as low as $100",
+   "neutral": false,
+   "home": {
+    "abbr": "NO",
+    "name": "Saints",
+    "full": "New Orleans Saints",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+    "color": "#d3bc8d",
+    "record": "3-7"
+   },
+   "away": {
+    "abbr": "GB",
+    "name": "Packers",
+    "full": "Green Bay Packers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+    "color": "#204e32",
+    "record": "6-4"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873095",
+   "date": "2026-12-06T18:00Z",
+   "name": "San Francisco 49ers at New York Giants",
+   "note": null,
+   "venue": "MetLife Stadium",
+   "city": "East Rutherford, NJ",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": "Tickets as low as $295",
+   "neutral": false,
+   "home": {
+    "abbr": "NYG",
+    "name": "Giants",
+    "full": "New York Giants",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+    "color": "#003c7f",
+    "record": "6-3-1"
+   },
+   "away": {
+    "abbr": "SF",
+    "name": "49ers",
+    "full": "San Francisco 49ers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+    "color": "#aa0000",
+    "record": "9-1"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873101",
+   "date": "2026-12-06T18:00Z",
+   "name": "Los Angeles Chargers at Tampa Bay Buccaneers",
+   "note": null,
+   "venue": "Raymond James Stadium",
+   "city": "Tampa, FL",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": "Tickets as low as $54",
+   "neutral": false,
+   "home": {
+    "abbr": "TB",
+    "name": "Buccaneers",
+    "full": "Tampa Bay Buccaneers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+    "color": "#bd1c36",
+    "record": "3-7"
+   },
+   "away": {
+    "abbr": "LAC",
+    "name": "Chargers",
+    "full": "Los Angeles Chargers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+    "color": "#0080c6",
+    "record": "1-9"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873103",
+   "date": "2026-12-06T21:05Z",
+   "name": "Miami Dolphins at Denver Broncos",
+   "note": null,
+   "venue": "Empower Field at Mile High",
+   "city": "Denver, CO",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": "Tickets as low as $117",
+   "neutral": false,
+   "home": {
+    "abbr": "DEN",
+    "name": "Broncos",
+    "full": "Denver Broncos",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+    "color": "#0a2343",
+    "record": "8-2"
+   },
+   "away": {
+    "abbr": "MIA",
+    "name": "Dolphins",
+    "full": "Miami Dolphins",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+    "color": "#008e97",
+    "record": "1-9"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873104",
+   "date": "2026-12-06T21:05Z",
+   "name": "Philadelphia Eagles at Arizona Cardinals",
+   "note": null,
+   "venue": "State Farm Stadium",
+   "city": "Glendale, AZ",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": "Tickets as low as $52",
+   "neutral": false,
+   "home": {
+    "abbr": "ARI",
+    "name": "Cardinals",
+    "full": "Arizona Cardinals",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+    "color": "#a40227",
+    "record": "3-8"
+   },
+   "away": {
+    "abbr": "PHI",
+    "name": "Eagles",
+    "full": "Philadelphia Eagles",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+    "color": "#06424d",
+    "record": "3-7"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873106",
+   "date": "2026-12-06T21:25Z",
+   "name": "Carolina Panthers at Minnesota Vikings",
+   "note": null,
+   "venue": "U.S. Bank Stadium",
+   "city": "Minneapolis, MN",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": "Tickets as low as $108",
+   "neutral": false,
+   "home": {
+    "abbr": "MIN",
+    "name": "Vikings",
+    "full": "Minnesota Vikings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+    "color": "#4f2683",
+    "record": "7-3"
+   },
+   "away": {
+    "abbr": "CAR",
+    "name": "Panthers",
+    "full": "Carolina Panthers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+    "color": "#0085ca",
+    "record": "5-5"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873105",
+   "date": "2026-12-06T21:25Z",
+   "name": "Buffalo Bills at New England Patriots",
+   "note": null,
+   "venue": "Gillette Stadium",
+   "city": "Foxborough, MA",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": "Tickets as low as $154",
+   "neutral": false,
+   "home": {
+    "abbr": "NE",
+    "name": "Patriots",
+    "full": "New England Patriots",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+    "color": "#002a5c",
+    "record": "5-5"
+   },
+   "away": {
+    "abbr": "BUF",
+    "name": "Bills",
+    "full": "Buffalo Bills",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+    "color": "#00338d",
+    "record": "9-1"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873107",
+   "date": "2026-12-07T01:20Z",
+   "name": "Houston Texans at Pittsburgh Steelers",
+   "note": null,
+   "venue": "Acrisure Stadium",
+   "city": "Pittsburgh, PA",
+   "broadcast": [
+    "NBC"
+   ],
+   "tickets": "Tickets as low as $98",
+   "neutral": false,
+   "home": {
+    "abbr": "PIT",
+    "name": "Steelers",
+    "full": "Pittsburgh Steelers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+    "color": "#000000",
+    "record": "6-4"
+   },
+   "away": {
+    "abbr": "HOU",
+    "name": "Texans",
+    "full": "Houston Texans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+    "color": "#021018",
+    "record": "4-6"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401873108",
+   "date": "2026-12-08T01:15Z",
+   "name": "Dallas Cowboys at Seattle Seahawks",
+   "note": null,
+   "venue": "Lumen Field",
+   "city": "Seattle, WA",
+   "broadcast": [
+    "ESPN",
+    "ABC"
+   ],
+   "tickets": "Tickets as low as $250",
+   "neutral": false,
+   "home": {
+    "abbr": "SEA",
+    "name": "Seahawks",
+    "full": "Seattle Seahawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+    "color": "#002a5c",
+    "record": "6-4"
+   },
+   "away": {
+    "abbr": "DAL",
+    "name": "Cowboys",
+    "full": "Dallas Cowboys",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+    "color": "#002a5c",
+    "record": "5-6"
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  }
+ ]
+}

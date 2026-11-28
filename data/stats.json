@@ -1,0 +1,2434 @@
+{
+ "calibration": [
+  {
+   "group": "Favorite vs dog",
+   "name": "underdogs",
+   "n": 4711,
+   "predicted": 0.32843588049438527,
+   "actual": 0.32689450222882616,
+   "wins": 1540,
+   "losses": 3171,
+   "roi": -0.04954786669496922,
+   "winners": [
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "NYJ",
+     "opp": "LA",
+     "home": false,
+     "ml": 957.0,
+     "score": "NYJ 23 @ LA 20",
+     "pays": 1057.0
+    },
+    {
+     "season": 2009,
+     "week": 13,
+     "pick": "OAK",
+     "opp": "PIT",
+     "home": false,
+     "ml": 890.0,
+     "score": "OAK 27 @ PIT 24",
+     "pays": 990.0
+    },
+    {
+     "season": 2018,
+     "week": 3,
+     "pick": "BUF",
+     "opp": "MIN",
+     "home": false,
+     "ml": 803.0,
+     "score": "BUF 27 @ MIN 6",
+     "pays": 903.0
+    },
+    {
+     "season": 2009,
+     "week": 6,
+     "pick": "OAK",
+     "opp": "PHI",
+     "home": true,
+     "ml": 800.0,
+     "score": "PHI 9 @ OAK 13",
+     "pays": 900.0
+    },
+    {
+     "season": 2019,
+     "week": 17,
+     "pick": "MIA",
+     "opp": "NE",
+     "home": false,
+     "ml": 781.0,
+     "score": "MIA 27 @ NE 24",
+     "pays": 881.0
+    },
+    {
+     "season": 2021,
+     "week": 9,
+     "pick": "JAX",
+     "opp": "BUF",
+     "home": true,
+     "ml": 776.0,
+     "score": "BUF 6 @ JAX 9",
+     "pays": 876.0
+    },
+    {
+     "season": 2010,
+     "week": 16,
+     "pick": "MIN",
+     "opp": "PHI",
+     "home": false,
+     "ml": 760.0,
+     "score": "MIN 24 @ PHI 14",
+     "pays": 860.0
+    },
+    {
+     "season": 2011,
+     "week": 8,
+     "pick": "STL",
+     "opp": "NO",
+     "home": true,
+     "ml": 704.0,
+     "score": "NO 21 @ STL 31",
+     "pays": 804.0
+    },
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "CIN",
+     "opp": "PIT",
+     "home": true,
+     "ml": 682.0,
+     "score": "PIT 17 @ CIN 27",
+     "pays": 782.0
+    },
+    {
+     "season": 2021,
+     "week": 18,
+     "pick": "JAX",
+     "opp": "IND",
+     "home": true,
+     "ml": 650.0,
+     "score": "IND 11 @ JAX 26",
+     "pays": 750.0
+    },
+    {
+     "season": 2025,
+     "week": 9,
+     "pick": "CAR",
+     "opp": "GB",
+     "home": false,
+     "ml": 650.0,
+     "score": "CAR 16 @ GB 13",
+     "pays": 750.0
+    },
+    {
+     "season": 2007,
+     "week": 4,
+     "pick": "KC",
+     "opp": "SD",
+     "home": false,
+     "ml": 644.0,
+     "score": "KC 30 @ SD 16",
+     "pays": 744.0
+    }
+   ]
+  },
+  {
+   "group": "Home vs away",
+   "name": "away side",
+   "n": 4842,
+   "predicted": 0.4374768718863926,
+   "actual": 0.44382486575795127,
+   "wins": 2149,
+   "losses": 2693,
+   "roi": -0.03360609205132325,
+   "winners": [
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "NYJ",
+     "opp": "LA",
+     "home": false,
+     "ml": 957.0,
+     "score": "NYJ 23 @ LA 20",
+     "pays": 1057.0
+    },
+    {
+     "season": 2009,
+     "week": 13,
+     "pick": "OAK",
+     "opp": "PIT",
+     "home": false,
+     "ml": 890.0,
+     "score": "OAK 27 @ PIT 24",
+     "pays": 990.0
+    },
+    {
+     "season": 2018,
+     "week": 3,
+     "pick": "BUF",
+     "opp": "MIN",
+     "home": false,
+     "ml": 803.0,
+     "score": "BUF 27 @ MIN 6",
+     "pays": 903.0
+    },
+    {
+     "season": 2019,
+     "week": 17,
+     "pick": "MIA",
+     "opp": "NE",
+     "home": false,
+     "ml": 781.0,
+     "score": "MIA 27 @ NE 24",
+     "pays": 881.0
+    },
+    {
+     "season": 2010,
+     "week": 16,
+     "pick": "MIN",
+     "opp": "PHI",
+     "home": false,
+     "ml": 760.0,
+     "score": "MIN 24 @ PHI 14",
+     "pays": 860.0
+    },
+    {
+     "season": 2025,
+     "week": 9,
+     "pick": "CAR",
+     "opp": "GB",
+     "home": false,
+     "ml": 650.0,
+     "score": "CAR 16 @ GB 13",
+     "pays": 750.0
+    },
+    {
+     "season": 2007,
+     "week": 4,
+     "pick": "KC",
+     "opp": "SD",
+     "home": false,
+     "ml": 644.0,
+     "score": "KC 30 @ SD 16",
+     "pays": 744.0
+    },
+    {
+     "season": 2009,
+     "week": 16,
+     "pick": "TB",
+     "opp": "NO",
+     "home": false,
+     "ml": 640.0,
+     "score": "TB 20 @ NO 17",
+     "pays": 740.0
+    },
+    {
+     "season": 2017,
+     "week": 6,
+     "pick": "MIA",
+     "opp": "ATL",
+     "home": false,
+     "ml": 638.0,
+     "score": "MIA 20 @ ATL 17",
+     "pays": 738.0
+    },
+    {
+     "season": 2023,
+     "week": 14,
+     "pick": "TEN",
+     "opp": "MIA",
+     "home": false,
+     "ml": 625.0,
+     "score": "TEN 28 @ MIA 27",
+     "pays": 725.0
+    },
+    {
+     "season": 2018,
+     "week": 15,
+     "pick": "PHI",
+     "opp": "LA",
+     "home": false,
+     "ml": 590.0,
+     "score": "PHI 30 @ LA 23",
+     "pays": 690.0
+    },
+    {
+     "season": 2009,
+     "week": 15,
+     "pick": "OAK",
+     "opp": "DEN",
+     "home": false,
+     "ml": 576.0,
+     "score": "OAK 20 @ DEN 19",
+     "pays": 676.0
+    }
+   ]
+  },
+  {
+   "group": "Spread: fav or dog",
+   "name": "favorite covers",
+   "n": 4716,
+   "predicted": 0.4990318053663142,
+   "actual": 0.4910941475826972,
+   "wins": 2316,
+   "losses": 2400,
+   "roi": -0.040979444329730406,
+   "winners": []
+  },
+  {
+   "group": "Over vs under",
+   "name": "under",
+   "n": 4782,
+   "predicted": 0.49911900189347236,
+   "actual": 0.5046005855290673,
+   "wins": 2413,
+   "losses": 2369,
+   "roi": -0.017043563786939695,
+   "winners": []
+  },
+  {
+   "group": "Every moneyline bet",
+   "name": "all sides",
+   "n": 9684,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 4842,
+   "losses": 4842,
+   "roi": -0.037857746419506295,
+   "winners": [
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "NYJ",
+     "opp": "LA",
+     "home": false,
+     "ml": 957.0,
+     "score": "NYJ 23 @ LA 20",
+     "pays": 1057.0
+    },
+    {
+     "season": 2009,
+     "week": 13,
+     "pick": "OAK",
+     "opp": "PIT",
+     "home": false,
+     "ml": 890.0,
+     "score": "OAK 27 @ PIT 24",
+     "pays": 990.0
+    },
+    {
+     "season": 2018,
+     "week": 3,
+     "pick": "BUF",
+     "opp": "MIN",
+     "home": false,
+     "ml": 803.0,
+     "score": "BUF 27 @ MIN 6",
+     "pays": 903.0
+    },
+    {
+     "season": 2009,
+     "week": 6,
+     "pick": "OAK",
+     "opp": "PHI",
+     "home": true,
+     "ml": 800.0,
+     "score": "PHI 9 @ OAK 13",
+     "pays": 900.0
+    },
+    {
+     "season": 2019,
+     "week": 17,
+     "pick": "MIA",
+     "opp": "NE",
+     "home": false,
+     "ml": 781.0,
+     "score": "MIA 27 @ NE 24",
+     "pays": 881.0
+    },
+    {
+     "season": 2021,
+     "week": 9,
+     "pick": "JAX",
+     "opp": "BUF",
+     "home": true,
+     "ml": 776.0,
+     "score": "BUF 6 @ JAX 9",
+     "pays": 876.0
+    },
+    {
+     "season": 2010,
+     "week": 16,
+     "pick": "MIN",
+     "opp": "PHI",
+     "home": false,
+     "ml": 760.0,
+     "score": "MIN 24 @ PHI 14",
+     "pays": 860.0
+    },
+    {
+     "season": 2011,
+     "week": 8,
+     "pick": "STL",
+     "opp": "NO",
+     "home": true,
+     "ml": 704.0,
+     "score": "NO 21 @ STL 31",
+     "pays": 804.0
+    },
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "CIN",
+     "opp": "PIT",
+     "home": true,
+     "ml": 682.0,
+     "score": "PIT 17 @ CIN 27",
+     "pays": 782.0
+    },
+    {
+     "season": 2021,
+     "week": 18,
+     "pick": "JAX",
+     "opp": "IND",
+     "home": true,
+     "ml": 650.0,
+     "score": "IND 11 @ JAX 26",
+     "pays": 750.0
+    },
+    {
+     "season": 2025,
+     "week": 9,
+     "pick": "CAR",
+     "opp": "GB",
+     "home": false,
+     "ml": 650.0,
+     "score": "CAR 16 @ GB 13",
+     "pays": 750.0
+    },
+    {
+     "season": 2007,
+     "week": 4,
+     "pick": "KC",
+     "opp": "SD",
+     "home": false,
+     "ml": 644.0,
+     "score": "KC 30 @ SD 16",
+     "pays": 744.0
+    }
+   ]
+  },
+  {
+   "group": "Divisional or not",
+   "name": "non-divisional",
+   "n": 6144,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 3072,
+   "losses": 3072,
+   "roi": -0.03507499089650754,
+   "winners": [
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "NYJ",
+     "opp": "LA",
+     "home": false,
+     "ml": 957.0,
+     "score": "NYJ 23 @ LA 20",
+     "pays": 1057.0
+    },
+    {
+     "season": 2009,
+     "week": 13,
+     "pick": "OAK",
+     "opp": "PIT",
+     "home": false,
+     "ml": 890.0,
+     "score": "OAK 27 @ PIT 24",
+     "pays": 990.0
+    },
+    {
+     "season": 2018,
+     "week": 3,
+     "pick": "BUF",
+     "opp": "MIN",
+     "home": false,
+     "ml": 803.0,
+     "score": "BUF 27 @ MIN 6",
+     "pays": 903.0
+    },
+    {
+     "season": 2009,
+     "week": 6,
+     "pick": "OAK",
+     "opp": "PHI",
+     "home": true,
+     "ml": 800.0,
+     "score": "PHI 9 @ OAK 13",
+     "pays": 900.0
+    },
+    {
+     "season": 2021,
+     "week": 9,
+     "pick": "JAX",
+     "opp": "BUF",
+     "home": true,
+     "ml": 776.0,
+     "score": "BUF 6 @ JAX 9",
+     "pays": 876.0
+    },
+    {
+     "season": 2010,
+     "week": 16,
+     "pick": "MIN",
+     "opp": "PHI",
+     "home": false,
+     "ml": 760.0,
+     "score": "MIN 24 @ PHI 14",
+     "pays": 860.0
+    },
+    {
+     "season": 2011,
+     "week": 8,
+     "pick": "STL",
+     "opp": "NO",
+     "home": true,
+     "ml": 704.0,
+     "score": "NO 21 @ STL 31",
+     "pays": 804.0
+    },
+    {
+     "season": 2025,
+     "week": 9,
+     "pick": "CAR",
+     "opp": "GB",
+     "home": false,
+     "ml": 650.0,
+     "score": "CAR 16 @ GB 13",
+     "pays": 750.0
+    },
+    {
+     "season": 2017,
+     "week": 6,
+     "pick": "MIA",
+     "opp": "ATL",
+     "home": false,
+     "ml": 638.0,
+     "score": "MIA 20 @ ATL 17",
+     "pays": 738.0
+    },
+    {
+     "season": 2023,
+     "week": 14,
+     "pick": "TEN",
+     "opp": "MIA",
+     "home": false,
+     "ml": 625.0,
+     "score": "TEN 28 @ MIA 27",
+     "pays": 725.0
+    },
+    {
+     "season": 2018,
+     "week": 15,
+     "pick": "PHI",
+     "opp": "LA",
+     "home": false,
+     "ml": 590.0,
+     "score": "PHI 30 @ LA 23",
+     "pays": 690.0
+    },
+    {
+     "season": 2009,
+     "week": 11,
+     "pick": "KC",
+     "opp": "PIT",
+     "home": true,
+     "ml": 570.0,
+     "score": "PIT 24 @ KC 27",
+     "pays": 670.0
+    }
+   ]
+  },
+  {
+   "group": "Divisional or not",
+   "name": "divisional",
+   "n": 3540,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 1770,
+   "losses": 1770,
+   "roi": -0.0426874780390838,
+   "winners": [
+    {
+     "season": 2019,
+     "week": 17,
+     "pick": "MIA",
+     "opp": "NE",
+     "home": false,
+     "ml": 781.0,
+     "score": "MIA 27 @ NE 24",
+     "pays": 881.0
+    },
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "CIN",
+     "opp": "PIT",
+     "home": true,
+     "ml": 682.0,
+     "score": "PIT 17 @ CIN 27",
+     "pays": 782.0
+    },
+    {
+     "season": 2021,
+     "week": 18,
+     "pick": "JAX",
+     "opp": "IND",
+     "home": true,
+     "ml": 650.0,
+     "score": "IND 11 @ JAX 26",
+     "pays": 750.0
+    },
+    {
+     "season": 2007,
+     "week": 4,
+     "pick": "KC",
+     "opp": "SD",
+     "home": false,
+     "ml": 644.0,
+     "score": "KC 30 @ SD 16",
+     "pays": 744.0
+    },
+    {
+     "season": 2009,
+     "week": 16,
+     "pick": "TB",
+     "opp": "NO",
+     "home": false,
+     "ml": 640.0,
+     "score": "TB 20 @ NO 17",
+     "pays": 740.0
+    },
+    {
+     "season": 2009,
+     "week": 15,
+     "pick": "OAK",
+     "opp": "DEN",
+     "home": false,
+     "ml": 576.0,
+     "score": "OAK 20 @ DEN 19",
+     "pays": 676.0
+    },
+    {
+     "season": 2010,
+     "week": 13,
+     "pick": "OAK",
+     "opp": "SD",
+     "home": false,
+     "ml": 525.0,
+     "score": "OAK 28 @ SD 13",
+     "pays": 625.0
+    },
+    {
+     "season": 2022,
+     "week": 7,
+     "pick": "CAR",
+     "opp": "TB",
+     "home": true,
+     "ml": 524.0,
+     "score": "TB 3 @ CAR 21",
+     "pays": 624.0
+    },
+    {
+     "season": 2019,
+     "week": 10,
+     "pick": "ATL",
+     "opp": "NO",
+     "home": false,
+     "ml": 503.0,
+     "score": "ATL 26 @ NO 9",
+     "pays": 603.0
+    },
+    {
+     "season": 2015,
+     "week": 10,
+     "pick": "DET",
+     "opp": "GB",
+     "home": false,
+     "ml": 491.0,
+     "score": "DET 18 @ GB 16",
+     "pays": 591.0
+    },
+    {
+     "season": 2015,
+     "week": 16,
+     "pick": "STL",
+     "opp": "SEA",
+     "home": false,
+     "ml": 480.0,
+     "score": "STL 23 @ SEA 17",
+     "pays": 580.0
+    },
+    {
+     "season": 2015,
+     "week": 16,
+     "pick": "BAL",
+     "opp": "PIT",
+     "home": true,
+     "ml": 461.0,
+     "score": "PIT 17 @ BAL 20",
+     "pays": 561.0
+    }
+   ]
+  },
+  {
+   "group": "Day of week",
+   "name": "Monday night",
+   "n": 662,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 331,
+   "losses": 331,
+   "roi": -0.023559590323709592,
+   "winners": [
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "CIN",
+     "opp": "PIT",
+     "home": true,
+     "ml": 682.0,
+     "score": "PIT 17 @ CIN 27",
+     "pays": 782.0
+    },
+    {
+     "season": 2023,
+     "week": 14,
+     "pick": "TEN",
+     "opp": "MIA",
+     "home": false,
+     "ml": 625.0,
+     "score": "TEN 28 @ MIA 27",
+     "pays": 725.0
+    },
+    {
+     "season": 2011,
+     "week": 7,
+     "pick": "JAX",
+     "opp": "BAL",
+     "home": true,
+     "ml": 442.0,
+     "score": "BAL 7 @ JAX 12",
+     "pays": 542.0
+    },
+    {
+     "season": 2023,
+     "week": 16,
+     "pick": "LV",
+     "opp": "KC",
+     "home": false,
+     "ml": 440.0,
+     "score": "LV 20 @ KC 14",
+     "pays": 540.0
+    },
+    {
+     "season": 2017,
+     "week": 14,
+     "pick": "MIA",
+     "opp": "NE",
+     "home": true,
+     "ml": 412.0,
+     "score": "NE 20 @ MIA 27",
+     "pays": 512.0
+    },
+    {
+     "season": 2023,
+     "week": 13,
+     "pick": "CIN",
+     "opp": "JAX",
+     "home": false,
+     "ml": 410.0,
+     "score": "CIN 34 @ JAX 31",
+     "pays": 510.0
+    },
+    {
+     "season": 2022,
+     "week": 10,
+     "pick": "WAS",
+     "opp": "PHI",
+     "home": false,
+     "ml": 405.0,
+     "score": "WAS 32 @ PHI 21",
+     "pays": 505.0
+    },
+    {
+     "season": 2013,
+     "week": 9,
+     "pick": "CHI",
+     "opp": "GB",
+     "home": false,
+     "ml": 404.0,
+     "score": "CHI 27 @ GB 20",
+     "pays": 504.0
+    },
+    {
+     "season": 2015,
+     "week": 10,
+     "pick": "HOU",
+     "opp": "CIN",
+     "home": false,
+     "ml": 400.0,
+     "score": "HOU 10 @ CIN 6",
+     "pays": 500.0
+    },
+    {
+     "season": 2013,
+     "week": 5,
+     "pick": "NYJ",
+     "opp": "ATL",
+     "home": false,
+     "ml": 398.0,
+     "score": "NYJ 30 @ ATL 28",
+     "pays": 498.0
+    },
+    {
+     "season": 2014,
+     "week": 8,
+     "pick": "WAS",
+     "opp": "DAL",
+     "home": false,
+     "ml": 369.0,
+     "score": "WAS 20 @ DAL 17",
+     "pays": 469.0
+    },
+    {
+     "season": 2009,
+     "week": 16,
+     "pick": "CHI",
+     "opp": "MIN",
+     "home": true,
+     "ml": 330.0,
+     "score": "MIN 30 @ CHI 36",
+     "pays": 430.0
+    }
+   ]
+  },
+  {
+   "group": "Day of week",
+   "name": "Sunday",
+   "n": 8212,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 4106,
+   "losses": 4106,
+   "roi": -0.036333828981693905,
+   "winners": [
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "NYJ",
+     "opp": "LA",
+     "home": false,
+     "ml": 957.0,
+     "score": "NYJ 23 @ LA 20",
+     "pays": 1057.0
+    },
+    {
+     "season": 2009,
+     "week": 13,
+     "pick": "OAK",
+     "opp": "PIT",
+     "home": false,
+     "ml": 890.0,
+     "score": "OAK 27 @ PIT 24",
+     "pays": 990.0
+    },
+    {
+     "season": 2018,
+     "week": 3,
+     "pick": "BUF",
+     "opp": "MIN",
+     "home": false,
+     "ml": 803.0,
+     "score": "BUF 27 @ MIN 6",
+     "pays": 903.0
+    },
+    {
+     "season": 2009,
+     "week": 6,
+     "pick": "OAK",
+     "opp": "PHI",
+     "home": true,
+     "ml": 800.0,
+     "score": "PHI 9 @ OAK 13",
+     "pays": 900.0
+    },
+    {
+     "season": 2019,
+     "week": 17,
+     "pick": "MIA",
+     "opp": "NE",
+     "home": false,
+     "ml": 781.0,
+     "score": "MIA 27 @ NE 24",
+     "pays": 881.0
+    },
+    {
+     "season": 2021,
+     "week": 9,
+     "pick": "JAX",
+     "opp": "BUF",
+     "home": true,
+     "ml": 776.0,
+     "score": "BUF 6 @ JAX 9",
+     "pays": 876.0
+    },
+    {
+     "season": 2011,
+     "week": 8,
+     "pick": "STL",
+     "opp": "NO",
+     "home": true,
+     "ml": 704.0,
+     "score": "NO 21 @ STL 31",
+     "pays": 804.0
+    },
+    {
+     "season": 2021,
+     "week": 18,
+     "pick": "JAX",
+     "opp": "IND",
+     "home": true,
+     "ml": 650.0,
+     "score": "IND 11 @ JAX 26",
+     "pays": 750.0
+    },
+    {
+     "season": 2025,
+     "week": 9,
+     "pick": "CAR",
+     "opp": "GB",
+     "home": false,
+     "ml": 650.0,
+     "score": "CAR 16 @ GB 13",
+     "pays": 750.0
+    },
+    {
+     "season": 2007,
+     "week": 4,
+     "pick": "KC",
+     "opp": "SD",
+     "home": false,
+     "ml": 644.0,
+     "score": "KC 30 @ SD 16",
+     "pays": 744.0
+    },
+    {
+     "season": 2009,
+     "week": 16,
+     "pick": "TB",
+     "opp": "NO",
+     "home": false,
+     "ml": 640.0,
+     "score": "TB 20 @ NO 17",
+     "pays": 740.0
+    },
+    {
+     "season": 2017,
+     "week": 6,
+     "pick": "MIA",
+     "opp": "ATL",
+     "home": false,
+     "ml": 638.0,
+     "score": "MIA 20 @ ATL 17",
+     "pays": 738.0
+    }
+   ]
+  },
+  {
+   "group": "Day of week",
+   "name": "Thursday night",
+   "n": 586,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 293,
+   "losses": 293,
+   "roi": -0.06884476758208671,
+   "winners": [
+    {
+     "season": 2009,
+     "week": 14,
+     "pick": "CLE",
+     "opp": "PIT",
+     "home": true,
+     "ml": 445.0,
+     "score": "PIT 6 @ CLE 13",
+     "pays": 545.0
+    },
+    {
+     "season": 2013,
+     "week": 15,
+     "pick": "SD",
+     "opp": "DEN",
+     "home": false,
+     "ml": 400.0,
+     "score": "SD 27 @ DEN 20",
+     "pays": 500.0
+    },
+    {
+     "season": 2017,
+     "week": 1,
+     "pick": "KC",
+     "opp": "NE",
+     "home": false,
+     "ml": 378.0,
+     "score": "KC 42 @ NE 27",
+     "pays": 478.0
+    },
+    {
+     "season": 2015,
+     "week": 12,
+     "pick": "CHI",
+     "opp": "GB",
+     "home": false,
+     "ml": 354.0,
+     "score": "CHI 17 @ GB 13",
+     "pays": 454.0
+    },
+    {
+     "season": 2025,
+     "week": 5,
+     "pick": "SF",
+     "opp": "LA",
+     "home": false,
+     "ml": 340.0,
+     "score": "SF 26 @ LA 23",
+     "pays": 440.0
+    },
+    {
+     "season": 2023,
+     "week": 12,
+     "pick": "GB",
+     "opp": "DET",
+     "home": false,
+     "ml": 330.0,
+     "score": "GB 29 @ DET 22",
+     "pays": 430.0
+    },
+    {
+     "season": 2021,
+     "week": 10,
+     "pick": "MIA",
+     "opp": "BAL",
+     "home": true,
+     "ml": 326.0,
+     "score": "BAL 10 @ MIA 22",
+     "pays": 426.0
+    },
+    {
+     "season": 2025,
+     "week": 6,
+     "pick": "NYG",
+     "opp": "PHI",
+     "home": true,
+     "ml": 310.0,
+     "score": "PHI 17 @ NYG 34",
+     "pays": 410.0
+    },
+    {
+     "season": 2025,
+     "week": 13,
+     "pick": "CIN",
+     "opp": "BAL",
+     "home": false,
+     "ml": 295.0,
+     "score": "CIN 32 @ BAL 14",
+     "pays": 395.0
+    },
+    {
+     "season": 2011,
+     "week": 10,
+     "pick": "OAK",
+     "opp": "SD",
+     "home": false,
+     "ml": 289.0,
+     "score": "OAK 24 @ SD 17",
+     "pays": 389.0
+    },
+    {
+     "season": 2014,
+     "week": 12,
+     "pick": "OAK",
+     "opp": "KC",
+     "home": true,
+     "ml": 289.0,
+     "score": "KC 20 @ OAK 24",
+     "pays": 389.0
+    },
+    {
+     "season": 2025,
+     "week": 17,
+     "pick": "MIN",
+     "opp": "DET",
+     "home": true,
+     "ml": 285.0,
+     "score": "DET 10 @ MIN 23",
+     "pays": 385.0
+    }
+   ]
+  },
+  {
+   "group": "Every spread bet",
+   "name": "all sides",
+   "n": 9440,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 4720,
+   "losses": 4720,
+   "roi": -0.02531698160096073,
+   "winners": []
+  },
+  {
+   "group": "Spread by size",
+   "name": "pick'em to 3",
+   "n": 3374,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 1687,
+   "losses": 1687,
+   "roi": -0.024416082737272606,
+   "winners": []
+  },
+  {
+   "group": "Spread by size",
+   "name": "3.5 to 7",
+   "n": 3790,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 1895,
+   "losses": 1895,
+   "roi": -0.025543802537463887,
+   "winners": []
+  },
+  {
+   "group": "Spread by size",
+   "name": "10.5 or more",
+   "n": 972,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 486,
+   "losses": 486,
+   "roi": -0.025979251294656117,
+   "winners": []
+  },
+  {
+   "group": "Spread by size",
+   "name": "7.5 to 10",
+   "n": 1304,
+   "predicted": 0.5,
+   "actual": 0.5,
+   "wins": 652,
+   "losses": 652,
+   "roi": -0.026495091474016616,
+   "winners": []
+  },
+  {
+   "group": "Totals by size",
+   "name": "52.5 or more (over)",
+   "n": 254,
+   "predicted": 0.5004342566385823,
+   "actual": 0.484251968503937,
+   "wins": 123,
+   "losses": 131,
+   "roi": -0.05838778207182635,
+   "winners": []
+  },
+  {
+   "group": "Totals by size",
+   "name": "47.5 to 52 (over)",
+   "n": 1026,
+   "predicted": 0.5006074928328824,
+   "actual": 0.49317738791423,
+   "wins": 506,
+   "losses": 520,
+   "roi": -0.04178050569581441,
+   "winners": []
+  },
+  {
+   "group": "Over vs under",
+   "name": "over",
+   "n": 4782,
+   "predicted": 0.5008809981065276,
+   "actual": 0.49539941447093266,
+   "wins": 2369,
+   "losses": 2413,
+   "roi": -0.03850276169154399,
+   "winners": []
+  },
+  {
+   "group": "Totals by size",
+   "name": "42 to 47 (over)",
+   "n": 2190,
+   "predicted": 0.5008946762380391,
+   "actual": 0.482648401826484,
+   "wins": 1057,
+   "losses": 1133,
+   "roi": -0.06348561872403571,
+   "winners": []
+  },
+  {
+   "group": "Spread: fav or dog",
+   "name": "underdog covers",
+   "n": 4716,
+   "predicted": 0.5009681946336858,
+   "actual": 0.5089058524173028,
+   "wins": 2400,
+   "losses": 2316,
+   "roi": -0.009658995086748357,
+   "winners": []
+  },
+  {
+   "group": "Totals by size",
+   "name": "under 42 (over)",
+   "n": 1312,
+   "predicted": 0.5011585389873263,
+   "actual": 0.520579268292683,
+   "wins": 683,
+   "losses": 629,
+   "roi": 0.009611733297884404,
+   "winners": []
+  },
+  {
+   "group": "Favorites by price",
+   "name": "-100 to -150",
+   "n": 1323,
+   "predicted": 0.5404622087746955,
+   "actual": 0.5419501133786848,
+   "wins": 717,
+   "losses": 606,
+   "roi": -0.024519943066080668,
+   "winners": [
+    {
+     "season": 2010,
+     "week": 10,
+     "pick": "DEN",
+     "opp": "KC",
+     "home": true,
+     "ml": -101.0,
+     "score": "KC 29 @ DEN 49",
+     "pays": 199.01
+    },
+    {
+     "season": 2011,
+     "week": 15,
+     "pick": "SD",
+     "opp": "BAL",
+     "home": true,
+     "ml": -101.0,
+     "score": "BAL 14 @ SD 34",
+     "pays": 199.01
+    },
+    {
+     "season": 2012,
+     "week": 6,
+     "pick": "DEN",
+     "opp": "SD",
+     "home": false,
+     "ml": -101.0,
+     "score": "DEN 35 @ SD 24",
+     "pays": 199.01
+    },
+    {
+     "season": 2013,
+     "week": 2,
+     "pick": "ARI",
+     "opp": "DET",
+     "home": true,
+     "ml": -101.0,
+     "score": "DET 21 @ ARI 25",
+     "pays": 199.01
+    },
+    {
+     "season": 2014,
+     "week": 13,
+     "pick": "DEN",
+     "opp": "KC",
+     "home": false,
+     "ml": -101.0,
+     "score": "DEN 29 @ KC 16",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 1,
+     "pick": "BUF",
+     "opp": "IND",
+     "home": true,
+     "ml": -101.0,
+     "score": "IND 14 @ BUF 27",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 10,
+     "pick": "TB",
+     "opp": "DAL",
+     "home": true,
+     "ml": -101.0,
+     "score": "DAL 6 @ TB 10",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 12,
+     "pick": "WAS",
+     "opp": "NYG",
+     "home": true,
+     "ml": -101.0,
+     "score": "NYG 14 @ WAS 20",
+     "pays": 199.01
+    },
+    {
+     "season": 2022,
+     "week": 3,
+     "pick": "DEN",
+     "opp": "SF",
+     "home": true,
+     "ml": -101.0,
+     "score": "SF 10 @ DEN 11",
+     "pays": 199.01
+    },
+    {
+     "season": 2011,
+     "week": 1,
+     "pick": "JAX",
+     "opp": "TEN",
+     "home": true,
+     "ml": -102.0,
+     "score": "TEN 14 @ JAX 16",
+     "pays": 198.04
+    },
+    {
+     "season": 2013,
+     "week": 10,
+     "pick": "MIN",
+     "opp": "WAS",
+     "home": true,
+     "ml": -102.0,
+     "score": "WAS 27 @ MIN 34",
+     "pays": 198.04
+    },
+    {
+     "season": 2016,
+     "week": 9,
+     "pick": "OAK",
+     "opp": "DEN",
+     "home": true,
+     "ml": -102.0,
+     "score": "DEN 20 @ OAK 30",
+     "pays": 198.04
+    }
+   ]
+  },
+  {
+   "group": "Home vs away",
+   "name": "home side",
+   "n": 4842,
+   "predicted": 0.5625231281136074,
+   "actual": 0.5561751342420488,
+   "wins": 2693,
+   "losses": 2149,
+   "roi": -0.04210940078768935,
+   "winners": [
+    {
+     "season": 2009,
+     "week": 6,
+     "pick": "OAK",
+     "opp": "PHI",
+     "home": true,
+     "ml": 800.0,
+     "score": "PHI 9 @ OAK 13",
+     "pays": 900.0
+    },
+    {
+     "season": 2021,
+     "week": 9,
+     "pick": "JAX",
+     "opp": "BUF",
+     "home": true,
+     "ml": 776.0,
+     "score": "BUF 6 @ JAX 9",
+     "pays": 876.0
+    },
+    {
+     "season": 2011,
+     "week": 8,
+     "pick": "STL",
+     "opp": "NO",
+     "home": true,
+     "ml": 704.0,
+     "score": "NO 21 @ STL 31",
+     "pays": 804.0
+    },
+    {
+     "season": 2020,
+     "week": 15,
+     "pick": "CIN",
+     "opp": "PIT",
+     "home": true,
+     "ml": 682.0,
+     "score": "PIT 17 @ CIN 27",
+     "pays": 782.0
+    },
+    {
+     "season": 2021,
+     "week": 18,
+     "pick": "JAX",
+     "opp": "IND",
+     "home": true,
+     "ml": 650.0,
+     "score": "IND 11 @ JAX 26",
+     "pays": 750.0
+    },
+    {
+     "season": 2009,
+     "week": 11,
+     "pick": "KC",
+     "opp": "PIT",
+     "home": true,
+     "ml": 570.0,
+     "score": "PIT 24 @ KC 27",
+     "pays": 670.0
+    },
+    {
+     "season": 2022,
+     "week": 7,
+     "pick": "CAR",
+     "opp": "TB",
+     "home": true,
+     "ml": 524.0,
+     "score": "TB 3 @ CAR 21",
+     "pays": 624.0
+    },
+    {
+     "season": 2021,
+     "week": 16,
+     "pick": "HOU",
+     "opp": "LAC",
+     "home": true,
+     "ml": 500.0,
+     "score": "LAC 29 @ HOU 41",
+     "pays": 600.0
+    },
+    {
+     "season": 2021,
+     "week": 15,
+     "pick": "DET",
+     "opp": "ARI",
+     "home": true,
+     "ml": 495.0,
+     "score": "ARI 12 @ DET 30",
+     "pays": 595.0
+    },
+    {
+     "season": 2011,
+     "week": 15,
+     "pick": "KC",
+     "opp": "GB",
+     "home": true,
+     "ml": 483.0,
+     "score": "GB 14 @ KC 19",
+     "pays": 583.0
+    },
+    {
+     "season": 2023,
+     "week": 3,
+     "pick": "ARI",
+     "opp": "DAL",
+     "home": true,
+     "ml": 470.0,
+     "score": "DAL 16 @ ARI 28",
+     "pays": 570.0
+    },
+    {
+     "season": 2015,
+     "week": 16,
+     "pick": "BAL",
+     "opp": "PIT",
+     "home": true,
+     "ml": 461.0,
+     "score": "PIT 17 @ BAL 20",
+     "pays": 561.0
+    }
+   ]
+  },
+  {
+   "group": "Favorites by price",
+   "name": "-150 to -250",
+   "n": 1787,
+   "predicted": 0.6367599498833983,
+   "actual": 0.6233911583659765,
+   "wins": 1114,
+   "losses": 673,
+   "roi": -0.04779927487005842,
+   "winners": [
+    {
+     "season": 2007,
+     "week": 17,
+     "pick": "CAR",
+     "opp": "TB",
+     "home": false,
+     "ml": -150.0,
+     "score": "CAR 31 @ TB 23",
+     "pays": 166.67
+    },
+    {
+     "season": 2013,
+     "week": 1,
+     "pick": "SEA",
+     "opp": "CAR",
+     "home": false,
+     "ml": -150.0,
+     "score": "SEA 12 @ CAR 7",
+     "pays": 166.67
+    },
+    {
+     "season": 2013,
+     "week": 8,
+     "pick": "ARI",
+     "opp": "ATL",
+     "home": true,
+     "ml": -150.0,
+     "score": "ATL 13 @ ARI 27",
+     "pays": 166.67
+    },
+    {
+     "season": 2013,
+     "week": 12,
+     "pick": "TEN",
+     "opp": "OAK",
+     "home": false,
+     "ml": -150.0,
+     "score": "TEN 23 @ OAK 19",
+     "pays": 166.67
+    },
+    {
+     "season": 2014,
+     "week": 2,
+     "pick": "BAL",
+     "opp": "PIT",
+     "home": true,
+     "ml": -150.0,
+     "score": "PIT 6 @ BAL 26",
+     "pays": 166.67
+    },
+    {
+     "season": 2014,
+     "week": 15,
+     "pick": "PIT",
+     "opp": "ATL",
+     "home": false,
+     "ml": -150.0,
+     "score": "PIT 27 @ ATL 20",
+     "pays": 166.67
+    },
+    {
+     "season": 2014,
+     "week": 17,
+     "pick": "PIT",
+     "opp": "CIN",
+     "home": true,
+     "ml": -150.0,
+     "score": "CIN 17 @ PIT 27",
+     "pays": 166.67
+    },
+    {
+     "season": 2015,
+     "week": 1,
+     "pick": "CIN",
+     "opp": "OAK",
+     "home": false,
+     "ml": -150.0,
+     "score": "CIN 33 @ OAK 13",
+     "pays": 166.67
+    },
+    {
+     "season": 2015,
+     "week": 7,
+     "pick": "WAS",
+     "opp": "TB",
+     "home": true,
+     "ml": -150.0,
+     "score": "TB 30 @ WAS 31",
+     "pays": 166.67
+    },
+    {
+     "season": 2015,
+     "week": 12,
+     "pick": "DET",
+     "opp": "PHI",
+     "home": true,
+     "ml": -150.0,
+     "score": "PHI 14 @ DET 45",
+     "pays": 166.67
+    },
+    {
+     "season": 2016,
+     "week": 13,
+     "pick": "OAK",
+     "opp": "BUF",
+     "home": true,
+     "ml": -150.0,
+     "score": "BUF 24 @ OAK 38",
+     "pays": 166.67
+    },
+    {
+     "season": 2016,
+     "week": 15,
+     "pick": "NE",
+     "opp": "DEN",
+     "home": false,
+     "ml": -150.0,
+     "score": "NE 16 @ DEN 3",
+     "pays": 166.67
+    }
+   ]
+  },
+  {
+   "group": "Favorites by venue",
+   "name": "away favorites",
+   "n": 1833,
+   "predicted": 0.6379104657593598,
+   "actual": 0.6486633933442444,
+   "wins": 1189,
+   "losses": 644,
+   "roi": -0.010316801807150656,
+   "winners": [
+    {
+     "season": 2012,
+     "week": 6,
+     "pick": "DEN",
+     "opp": "SD",
+     "home": false,
+     "ml": -101.0,
+     "score": "DEN 35 @ SD 24",
+     "pays": 199.01
+    },
+    {
+     "season": 2014,
+     "week": 13,
+     "pick": "DEN",
+     "opp": "KC",
+     "home": false,
+     "ml": -101.0,
+     "score": "DEN 29 @ KC 16",
+     "pays": 199.01
+    },
+    {
+     "season": 2019,
+     "week": 1,
+     "pick": "SF",
+     "opp": "TB",
+     "home": false,
+     "ml": -102.0,
+     "score": "SF 31 @ TB 17",
+     "pays": 198.04
+    },
+    {
+     "season": 2023,
+     "week": 1,
+     "pick": "GB",
+     "opp": "CHI",
+     "home": false,
+     "ml": -102.0,
+     "score": "GB 38 @ CHI 20",
+     "pays": 198.04
+    },
+    {
+     "season": 2024,
+     "week": 7,
+     "pick": "DET",
+     "opp": "MIN",
+     "home": false,
+     "ml": -102.0,
+     "score": "DET 31 @ MIN 29",
+     "pays": 198.04
+    },
+    {
+     "season": 2025,
+     "week": 17,
+     "pick": "HOU",
+     "opp": "LAC",
+     "home": false,
+     "ml": -102.0,
+     "score": "HOU 20 @ LAC 16",
+     "pays": 198.04
+    },
+    {
+     "season": 2007,
+     "week": 13,
+     "pick": "NYG",
+     "opp": "CHI",
+     "home": false,
+     "ml": -103.0,
+     "score": "NYG 21 @ CHI 16",
+     "pays": 197.09
+    },
+    {
+     "season": 2011,
+     "week": 13,
+     "pick": "TEN",
+     "opp": "BUF",
+     "home": false,
+     "ml": -103.0,
+     "score": "TEN 23 @ BUF 17",
+     "pays": 197.09
+    },
+    {
+     "season": 2013,
+     "week": 13,
+     "pick": "NYG",
+     "opp": "WAS",
+     "home": false,
+     "ml": -103.0,
+     "score": "NYG 24 @ WAS 17",
+     "pays": 197.09
+    },
+    {
+     "season": 2015,
+     "week": 3,
+     "pick": "BUF",
+     "opp": "MIA",
+     "home": false,
+     "ml": -103.0,
+     "score": "BUF 41 @ MIA 14",
+     "pays": 197.09
+    },
+    {
+     "season": 2015,
+     "week": 14,
+     "pick": "PIT",
+     "opp": "CIN",
+     "home": false,
+     "ml": -103.0,
+     "score": "PIT 33 @ CIN 20",
+     "pays": 197.09
+    },
+    {
+     "season": 2016,
+     "week": 11,
+     "pick": "MIA",
+     "opp": "LA",
+     "home": false,
+     "ml": -103.0,
+     "score": "MIA 14 @ LA 10",
+     "pays": 197.09
+    }
+   ]
+  },
+  {
+   "group": "Favorite vs dog",
+   "name": "favorites",
+   "n": 4973,
+   "predicted": 0.6625253502897549,
+   "actual": 0.6639855218178162,
+   "wins": 3302,
+   "losses": 1671,
+   "roi": -0.026783514242207724,
+   "winners": [
+    {
+     "season": 2010,
+     "week": 10,
+     "pick": "DEN",
+     "opp": "KC",
+     "home": true,
+     "ml": -101.0,
+     "score": "KC 29 @ DEN 49",
+     "pays": 199.01
+    },
+    {
+     "season": 2011,
+     "week": 15,
+     "pick": "SD",
+     "opp": "BAL",
+     "home": true,
+     "ml": -101.0,
+     "score": "BAL 14 @ SD 34",
+     "pays": 199.01
+    },
+    {
+     "season": 2012,
+     "week": 6,
+     "pick": "DEN",
+     "opp": "SD",
+     "home": false,
+     "ml": -101.0,
+     "score": "DEN 35 @ SD 24",
+     "pays": 199.01
+    },
+    {
+     "season": 2013,
+     "week": 2,
+     "pick": "ARI",
+     "opp": "DET",
+     "home": true,
+     "ml": -101.0,
+     "score": "DET 21 @ ARI 25",
+     "pays": 199.01
+    },
+    {
+     "season": 2014,
+     "week": 13,
+     "pick": "DEN",
+     "opp": "KC",
+     "home": false,
+     "ml": -101.0,
+     "score": "DEN 29 @ KC 16",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 1,
+     "pick": "BUF",
+     "opp": "IND",
+     "home": true,
+     "ml": -101.0,
+     "score": "IND 14 @ BUF 27",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 10,
+     "pick": "TB",
+     "opp": "DAL",
+     "home": true,
+     "ml": -101.0,
+     "score": "DAL 6 @ TB 10",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 12,
+     "pick": "WAS",
+     "opp": "NYG",
+     "home": true,
+     "ml": -101.0,
+     "score": "NYG 14 @ WAS 20",
+     "pays": 199.01
+    },
+    {
+     "season": 2022,
+     "week": 3,
+     "pick": "DEN",
+     "opp": "SF",
+     "home": true,
+     "ml": -101.0,
+     "score": "SF 10 @ DEN 11",
+     "pays": 199.01
+    },
+    {
+     "season": 2011,
+     "week": 1,
+     "pick": "JAX",
+     "opp": "TEN",
+     "home": true,
+     "ml": -102.0,
+     "score": "TEN 14 @ JAX 16",
+     "pays": 198.04
+    },
+    {
+     "season": 2013,
+     "week": 10,
+     "pick": "MIN",
+     "opp": "WAS",
+     "home": true,
+     "ml": -102.0,
+     "score": "WAS 27 @ MIN 34",
+     "pays": 198.04
+    },
+    {
+     "season": 2016,
+     "week": 9,
+     "pick": "OAK",
+     "opp": "DEN",
+     "home": true,
+     "ml": -102.0,
+     "score": "DEN 20 @ OAK 30",
+     "pays": 198.04
+    }
+   ]
+  },
+  {
+   "group": "Favorites by venue",
+   "name": "home favorites",
+   "n": 3140,
+   "predicted": 0.676894485112753,
+   "actual": 0.6729299363057325,
+   "wins": 2113,
+   "losses": 1027,
+   "roi": -0.03639608873057065,
+   "winners": [
+    {
+     "season": 2010,
+     "week": 10,
+     "pick": "DEN",
+     "opp": "KC",
+     "home": true,
+     "ml": -101.0,
+     "score": "KC 29 @ DEN 49",
+     "pays": 199.01
+    },
+    {
+     "season": 2011,
+     "week": 15,
+     "pick": "SD",
+     "opp": "BAL",
+     "home": true,
+     "ml": -101.0,
+     "score": "BAL 14 @ SD 34",
+     "pays": 199.01
+    },
+    {
+     "season": 2013,
+     "week": 2,
+     "pick": "ARI",
+     "opp": "DET",
+     "home": true,
+     "ml": -101.0,
+     "score": "DET 21 @ ARI 25",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 1,
+     "pick": "BUF",
+     "opp": "IND",
+     "home": true,
+     "ml": -101.0,
+     "score": "IND 14 @ BUF 27",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 10,
+     "pick": "TB",
+     "opp": "DAL",
+     "home": true,
+     "ml": -101.0,
+     "score": "DAL 6 @ TB 10",
+     "pays": 199.01
+    },
+    {
+     "season": 2015,
+     "week": 12,
+     "pick": "WAS",
+     "opp": "NYG",
+     "home": true,
+     "ml": -101.0,
+     "score": "NYG 14 @ WAS 20",
+     "pays": 199.01
+    },
+    {
+     "season": 2022,
+     "week": 3,
+     "pick": "DEN",
+     "opp": "SF",
+     "home": true,
+     "ml": -101.0,
+     "score": "SF 10 @ DEN 11",
+     "pays": 199.01
+    },
+    {
+     "season": 2011,
+     "week": 1,
+     "pick": "JAX",
+     "opp": "TEN",
+     "home": true,
+     "ml": -102.0,
+     "score": "TEN 14 @ JAX 16",
+     "pays": 198.04
+    },
+    {
+     "season": 2013,
+     "week": 10,
+     "pick": "MIN",
+     "opp": "WAS",
+     "home": true,
+     "ml": -102.0,
+     "score": "WAS 27 @ MIN 34",
+     "pays": 198.04
+    },
+    {
+     "season": 2016,
+     "week": 9,
+     "pick": "OAK",
+     "opp": "DEN",
+     "home": true,
+     "ml": -102.0,
+     "score": "DEN 20 @ OAK 30",
+     "pays": 198.04
+    },
+    {
+     "season": 2019,
+     "week": 4,
+     "pick": "CHI",
+     "opp": "MIN",
+     "home": true,
+     "ml": -102.0,
+     "score": "MIN 6 @ CHI 16",
+     "pays": 198.04
+    },
+    {
+     "season": 2021,
+     "week": 16,
+     "pick": "LV",
+     "opp": "DEN",
+     "home": true,
+     "ml": -102.0,
+     "score": "DEN 13 @ LV 17",
+     "pays": 198.04
+    }
+   ]
+  },
+  {
+   "group": "Favorites by price",
+   "name": "-250 to -500",
+   "n": 1380,
+   "predicted": 0.7460602421006945,
+   "actual": 0.7565217391304347,
+   "wins": 1044,
+   "losses": 336,
+   "roi": -0.013336330222629074,
+   "winners": [
+    {
+     "season": 2007,
+     "week": 7,
+     "pick": "CIN",
+     "opp": "NYJ",
+     "home": true,
+     "ml": -250.0,
+     "score": "NYJ 31 @ CIN 38",
+     "pays": 140.0
+    },
+    {
+     "season": 2007,
+     "week": 9,
+     "pick": "TEN",
+     "opp": "CAR",
+     "home": true,
+     "ml": -250.0,
+     "score": "CAR 7 @ TEN 20",
+     "pays": 140.0
+    },
+    {
+     "season": 2009,
+     "week": 13,
+     "pick": "IND",
+     "opp": "TEN",
+     "home": true,
+     "ml": -250.0,
+     "score": "TEN 17 @ IND 27",
+     "pays": 140.0
+    },
+    {
+     "season": 2010,
+     "week": 17,
+     "pick": "PIT",
+     "opp": "CLE",
+     "home": false,
+     "ml": -250.0,
+     "score": "PIT 41 @ CLE 9",
+     "pays": 140.0
+    },
+    {
+     "season": 2011,
+     "week": 1,
+     "pick": "GB",
+     "opp": "NO",
+     "home": true,
+     "ml": -250.0,
+     "score": "NO 34 @ GB 42",
+     "pays": 140.0
+    },
+    {
+     "season": 2011,
+     "week": 11,
+     "pick": "ATL",
+     "opp": "TEN",
+     "home": true,
+     "ml": -250.0,
+     "score": "TEN 17 @ ATL 23",
+     "pays": 140.0
+    },
+    {
+     "season": 2012,
+     "week": 13,
+     "pick": "NYJ",
+     "opp": "ARI",
+     "home": true,
+     "ml": -250.0,
+     "score": "ARI 6 @ NYJ 7",
+     "pays": 140.0
+    },
+    {
+     "season": 2013,
+     "week": 2,
+     "pick": "BAL",
+     "opp": "CLE",
+     "home": true,
+     "ml": -250.0,
+     "score": "CLE 6 @ BAL 14",
+     "pays": 140.0
+    },
+    {
+     "season": 2013,
+     "week": 7,
+     "pick": "ATL",
+     "opp": "TB",
+     "home": true,
+     "ml": -250.0,
+     "score": "TB 23 @ ATL 31",
+     "pays": 140.0
+    },
+    {
+     "season": 2013,
+     "week": 12,
+     "pick": "SF",
+     "opp": "WAS",
+     "home": false,
+     "ml": -250.0,
+     "score": "SF 27 @ WAS 6",
+     "pays": 140.0
+    },
+    {
+     "season": 2013,
+     "week": 14,
+     "pick": "BAL",
+     "opp": "MIN",
+     "home": true,
+     "ml": -250.0,
+     "score": "MIN 26 @ BAL 29",
+     "pays": 140.0
+    },
+    {
+     "season": 2014,
+     "week": 17,
+     "pick": "DAL",
+     "opp": "WAS",
+     "home": false,
+     "ml": -250.0,
+     "score": "DAL 44 @ WAS 17",
+     "pays": 140.0
+    }
+   ]
+  },
+  {
+   "group": "Favorites by price",
+   "name": "-500 or bigger",
+   "n": 483,
+   "predicted": 0.8535277437710919,
+   "actual": 0.8840579710144928,
+   "wins": 427,
+   "losses": 56,
+   "roi": 0.006349706521631938,
+   "winners": [
+    {
+     "season": 2007,
+     "week": 8,
+     "pick": "NYG",
+     "opp": "MIA",
+     "home": false,
+     "ml": -500.0,
+     "score": "NYG 13 @ MIA 10",
+     "pays": 120.0
+    },
+    {
+     "season": 2009,
+     "week": 2,
+     "pick": "WAS",
+     "opp": "STL",
+     "home": true,
+     "ml": -500.0,
+     "score": "STL 7 @ WAS 9",
+     "pays": 120.0
+    },
+    {
+     "season": 2009,
+     "week": 4,
+     "pick": "CHI",
+     "opp": "DET",
+     "home": true,
+     "ml": -500.0,
+     "score": "DET 24 @ CHI 48",
+     "pays": 120.0
+    },
+    {
+     "season": 2009,
+     "week": 8,
+     "pick": "DAL",
+     "opp": "SEA",
+     "home": true,
+     "ml": -500.0,
+     "score": "SEA 17 @ DAL 38",
+     "pays": 120.0
+    },
+    {
+     "season": 2009,
+     "week": 11,
+     "pick": "NO",
+     "opp": "TB",
+     "home": false,
+     "ml": -500.0,
+     "score": "NO 38 @ TB 7",
+     "pays": 120.0
+    },
+    {
+     "season": 2010,
+     "week": 4,
+     "pick": "SD",
+     "opp": "ARI",
+     "home": true,
+     "ml": -500.0,
+     "score": "ARI 10 @ SD 41",
+     "pays": 120.0
+    },
+    {
+     "season": 2010,
+     "week": 6,
+     "pick": "NYG",
+     "opp": "DET",
+     "home": true,
+     "ml": -500.0,
+     "score": "DET 20 @ NYG 28",
+     "pays": 120.0
+    },
+    {
+     "season": 2011,
+     "week": 4,
+     "pick": "TB",
+     "opp": "IND",
+     "home": true,
+     "ml": -500.0,
+     "score": "IND 17 @ TB 24",
+     "pays": 120.0
+    },
+    {
+     "season": 2011,
+     "week": 8,
+     "pick": "NYG",
+     "opp": "MIA",
+     "home": true,
+     "ml": -500.0,
+     "score": "MIA 17 @ NYG 20",
+     "pays": 120.0
+    },
+    {
+     "season": 2011,
+     "week": 12,
+     "pick": "PIT",
+     "opp": "KC",
+     "home": false,
+     "ml": -500.0,
+     "score": "PIT 13 @ KC 9",
+     "pays": 120.0
+    },
+    {
+     "season": 2011,
+     "week": 14,
+     "pick": "DET",
+     "opp": "MIN",
+     "home": true,
+     "ml": -500.0,
+     "score": "MIN 28 @ DET 34",
+     "pays": 120.0
+    },
+    {
+     "season": 2012,
+     "week": 14,
+     "pick": "DEN",
+     "opp": "OAK",
+     "home": false,
+     "ml": -500.0,
+     "score": "DEN 26 @ OAK 13",
+     "pays": 120.0
+    }
+   ]
+  }
+ ],
+ "cost": [
+  {
+   "label": "Game spread",
+   "cut": 0.042,
+   "kind": "game"
+  },
+  {
+   "label": "Kalshi game",
+   "cut": 0.04420899999999994,
+   "kind": "game"
+  },
+  {
+   "label": "Game moneyline",
+   "cut": 0.045,
+   "kind": "game"
+  },
+  {
+   "label": "Division winner",
+   "cut": 0.07925113661772376,
+   "kind": "future"
+  },
+  {
+   "label": "2-leg parlay",
+   "cut": 0.08797500000000003,
+   "kind": "parlay"
+  },
+  {
+   "label": "3-leg parlay",
+   "cut": 0.12901612500000015,
+   "kind": "parlay"
+  },
+  {
+   "label": "Conference champ",
+   "cut": 0.1320682370130638,
+   "kind": "future"
+  },
+  {
+   "label": "Super Bowl",
+   "cut": 0.18394838353977527,
+   "kind": "future"
+  },
+  {
+   "label": "5-leg parlay",
+   "cut": 0.20564093140312512,
+   "kind": "parlay"
+  },
+  {
+   "label": "Most wins",
+   "cut": 0.22175009117743127,
+   "kind": "future"
+  },
+  {
+   "label": "MVP",
+   "cut": 0.3070461798236058,
+   "kind": "future"
+  },
+  {
+   "label": "Most rec. yards",
+   "cut": 0.36829024316401027,
+   "kind": "future"
+  }
+ ],
+ "weekly": {
+  "nfl": [
+   {
+    "week": 1,
+    "profit": 105.0905247730625,
+    "running": 105.0905247730625,
+    "bets": 16
+   },
+   {
+    "week": 2,
+    "profit": -189.60688753191565,
+    "running": -84.51636275885315,
+    "bets": 16
+   },
+   {
+    "week": 3,
+    "profit": -361.3453553303019,
+    "running": -445.86171808915503,
+    "bets": 16
+   }
+  ],
+  "cfb": [
+   {
+    "week": 1,
+    "profit": -225.34127218588236,
+    "running": -225.34127218588236,
+    "bets": 75
+   },
+   {
+    "week": 2,
+    "profit": 298.8928493047233,
+    "running": 73.55157711884095,
+    "bets": 69
+   },
+   {
+    "week": 3,
+    "profit": 653.5554725929419,
+    "running": 727.1070497117828,
+    "bets": 58
+   },
+   {
+    "week": 4,
+    "profit": 467.695143502106,
+    "running": 1194.8021932138888,
+    "bets": 64
+   }
+  ]
+ },
+ "bankroll": {
+  "flat": [
+   100.0,
+   172.34,
+   109.51,
+   165.78,
+   92.24,
+   134.81,
+   62.55,
+   104.83,
+   116.44,
+   75.81,
+   59.34,
+   105.95,
+   74.87,
+   12.62,
+   118.64,
+   97.625,
+   53.535,
+   83.12,
+   156.73
+  ],
+  "roll": [
+   100.0,
+   172.34,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "quarter": [
+   100.0,
+   118.08,
+   95.53,
+   109.22,
+   86.51,
+   96.11,
+   75.01,
+   84.71,
+   87.43,
+   74.48,
+   66.31,
+   74.05,
+   67.93,
+   53.26,
+   73.085,
+   64.13,
+   56.519999999999996,
+   58.115,
+   75.31
+  ]
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "asOf": "2026-11-28T08:55",
+ "checks": [
+  {
+   "area": "college",
+   "name": "cfb_fetch.py self-test",
+   "status": "ok",
+   "detail": "cfb_fetch.py: all checks passed"
+  },
+  {
+   "area": "college",
+   "name": "cfb.py self-test",
+   "status": "ok",
+   "detail": "cfb.py: all checks passed"
+  },
+  {
+   "area": "college",
+   "name": "conf.py self-test",
+   "status": "ok",
+   "detail": "conf.py: all checks passed"
+  },
+  {
+   "area": "college",
+   "name": "cfb_history.py self-test",
+   "status": "ok",
+   "detail": "cfb_history.py: all checks passed"
+  },
+  {
+   "area": "college",
+   "name": "kalshi_cfb.py self-test",
+   "status": "ok",
+   "detail": "kalshi_cfb.py: all checks passed"
+  },
+  {
+   "area": "shared",
+   "name": "today.py self-test",
+   "status": "ok",
+   "detail": "today.py: all checks passed"
+  },
+  {
+   "area": "shared",
+   "name": "teamstats.py self-test",
+   "status": "ok",
+   "detail": "teamstats.py: all checks passed"
+  },
+  {
+   "area": "shared",
+   "name": "parlay.js self-test",
+   "status": "ok",
+   "detail": "  3-leg: KC + SEA + DAL = +256 | hits 24.9% | $10 -> $35.56"
+  },
+  {
+   "area": "nba",
+   "name": "nba_fetch.py self-test",
+   "status": "ok",
+   "detail": "nba_fetch.py: all checks passed"
+  },
+  {
+   "area": "bots",
+   "name": "bots.py self-test",
+   "status": "ok",
+   "detail": "bots.py: all checks passed"
+  },
+  {
+   "area": "bots",
+   "name": "bots_backtest.py self-test",
+   "status": "ok",
+   "detail": "bots_backtest.py: all checks passed"
+  },
+  {
+   "area": "bots",
+   "name": "strategies.py self-test",
+   "status": "ok",
+   "detail": "strategies.py: all checks passed"
+  },
+  {
+   "area": "bots",
+   "name": "kalshi_hist.py self-test",
+   "status": "ok",
+   "detail": "kalshi_hist.py: all checks passed"
+  },
+  {
+   "area": "nba",
+   "name": "nba_backtest.py self-test",
+   "status": "ok",
+   "detail": "nba_backtest.py: all checks passed"
+  },
+  {
+   "area": "nfl",
+   "name": "backtest.py self-test",
+   "status": "ok",
+   "detail": "backtest.py: all checks passed"
+  },
+  {
+   "area": "nfl",
+   "name": "predict.py self-test",
+   "status": "ok",
+   "detail": "predict.py: all checks passed"
+  },
+  {
+   "area": "nfl",
+   "name": "ratings_test.py self-test",
+   "status": "ok",
+   "detail": "ratings_test.py: all checks passed"
+  },
+  {
+   "area": "nfl",
+   "name": "kalshi_props_snap.py self-test",
+   "status": "ok",
+   "detail": "kalshi_props_snap.py: all checks passed"
+  },
+  {
+   "area": "college",
+   "name": "this week's games",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "college",
+   "name": "odds on games",
+   "status": "ok",
+   "detail": "53 of 53 games priced"
+  },
+  {
+   "area": "college",
+   "name": "team ratings",
+   "status": "ok",
+   "detail": "53 of 53 game cards rated"
+  },
+  {
+   "area": "college",
+   "name": "Kalshi props",
+   "status": "ok",
+   "detail": "41 of 53 games have a priced prop"
+  },
+  {
+   "area": "college",
+   "name": "past weeks graded",
+   "status": "ok",
+   "detail": "graded through week 12"
+  },
+  {
+   "area": "college",
+   "name": "injury notes (hand-written)",
+   "status": "warn",
+   "detail": "last updated 2026-10-31, 28 days ago"
+  },
+  {
+   "area": "nfl",
+   "name": "today's picks",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nfl",
+   "name": "team stats",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nfl",
+   "name": "Kalshi prop prices",
+   "status": "ok",
+   "detail": "0.0 days old"
+  }
+ ]
+}

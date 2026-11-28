@@ -1,0 +1,512 @@
+{
+ "week": 8,
+ "season": 2026,
+ "label": "Week 8",
+ "detail": "Oct 28-Nov 3",
+ "games": [
+  {
+   "id": "401873023",
+   "date": "2026-10-30T00:15Z",
+   "name": "Carolina Panthers at Green Bay Packers",
+   "note": null,
+   "venue": "Lambeau Field",
+   "city": "Green Bay, WI",
+   "broadcast": [
+    "Prime Video"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "GB",
+    "name": "Packers",
+    "full": "Green Bay Packers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+    "color": "#204e32",
+    "record": "5-3"
+   },
+   "away": {
+    "abbr": "CAR",
+    "name": "Panthers",
+    "full": "Carolina Panthers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+    "color": "#0085ca",
+    "record": "3-4"
+   },
+   "spread": -7.0,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -325,
+   "mlAway": 260,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873026",
+   "date": "2026-11-01T18:00Z",
+   "name": "Baltimore Ravens at Buffalo Bills",
+   "note": null,
+   "venue": "Highmark Stadium",
+   "city": "Orchard Park, NY",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "BUF",
+    "name": "Bills",
+    "full": "Buffalo Bills",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+    "color": "#00338d",
+    "record": "6-1"
+   },
+   "away": {
+    "abbr": "BAL",
+    "name": "Ravens",
+    "full": "Baltimore Ravens",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+    "color": "#29126f",
+    "record": "4-4"
+   },
+   "spread": -2.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -135,
+   "mlAway": 114,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873031",
+   "date": "2026-11-01T18:00Z",
+   "name": "Tennessee Titans at Cincinnati Bengals",
+   "note": null,
+   "venue": "Paycor Stadium",
+   "city": "Cincinnati, OH",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "CIN",
+    "name": "Bengals",
+    "full": "Cincinnati Bengals",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+    "color": "#fb4f14",
+    "record": "5-2"
+   },
+   "away": {
+    "abbr": "TEN",
+    "name": "Titans",
+    "full": "Tennessee Titans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+    "color": "#4495d2",
+    "record": "1-7"
+   },
+   "spread": -6.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -270,
+   "mlAway": 220,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873024",
+   "date": "2026-11-01T18:00Z",
+   "name": "Arizona Cardinals at Dallas Cowboys",
+   "note": null,
+   "venue": "AT&T Stadium",
+   "city": "Arlington, TX",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "DAL",
+    "name": "Cowboys",
+    "full": "Dallas Cowboys",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+    "color": "#002a5c",
+    "record": "3-5"
+   },
+   "away": {
+    "abbr": "ARI",
+    "name": "Cardinals",
+    "full": "Arizona Cardinals",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+    "color": "#a40227",
+    "record": "3-5"
+   },
+   "spread": -10.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -500,
+   "mlAway": 380,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873030",
+   "date": "2026-11-01T18:00Z",
+   "name": "Minnesota Vikings at Detroit Lions",
+   "note": null,
+   "venue": "Ford Field",
+   "city": "Detroit, MI",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "DET",
+    "name": "Lions",
+    "full": "Detroit Lions",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+    "color": "#0076b6",
+    "record": "5-2"
+   },
+   "away": {
+    "abbr": "MIN",
+    "name": "Vikings",
+    "full": "Minnesota Vikings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+    "color": "#4f2683",
+    "record": "6-1"
+   },
+   "spread": -4.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -225,
+   "mlAway": 185,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873029",
+   "date": "2026-11-01T18:00Z",
+   "name": "Las Vegas Raiders at New York Jets",
+   "note": null,
+   "venue": "MetLife Stadium",
+   "city": "East Rutherford, NJ",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "NYJ",
+    "name": "Jets",
+    "full": "New York Jets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+    "color": "#115740",
+    "record": "2-6"
+   },
+   "away": {
+    "abbr": "LV",
+    "name": "Raiders",
+    "full": "Las Vegas Raiders",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+    "color": "#000000",
+    "record": "4-4"
+   },
+   "spread": -1.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -125,
+   "mlAway": 105,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873027",
+   "date": "2026-11-01T18:00Z",
+   "name": "Cleveland Browns at Pittsburgh Steelers",
+   "note": null,
+   "venue": "Acrisure Stadium",
+   "city": "Pittsburgh, PA",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "PIT",
+    "name": "Steelers",
+    "full": "Pittsburgh Steelers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+    "color": "#000000",
+    "record": "6-2"
+   },
+   "away": {
+    "abbr": "CLE",
+    "name": "Browns",
+    "full": "Cleveland Browns",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+    "color": "#472a08",
+    "record": "5-3"
+   },
+   "spread": -5.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -245,
+   "mlAway": 200,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873025",
+   "date": "2026-11-01T18:00Z",
+   "name": "Atlanta Falcons at Tampa Bay Buccaneers",
+   "note": null,
+   "venue": "Raymond James Stadium",
+   "city": "Tampa, FL",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "TB",
+    "name": "Buccaneers",
+    "full": "Tampa Bay Buccaneers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+    "color": "#bd1c36",
+    "record": "3-5"
+   },
+   "away": {
+    "abbr": "ATL",
+    "name": "Falcons",
+    "full": "Atlanta Falcons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+    "color": "#a71930",
+    "record": "3-5"
+   },
+   "spread": -4.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -225,
+   "mlAway": 185,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873028",
+   "date": "2026-11-01T18:00Z",
+   "name": "Indianapolis Colts at Jacksonville Jaguars",
+   "note": null,
+   "venue": "EverBank Stadium",
+   "city": "Jacksonville, FL",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "JAX",
+    "name": "Jaguars",
+    "full": "Jacksonville Jaguars",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+    "color": "#007487",
+    "record": "5-2"
+   },
+   "away": {
+    "abbr": "IND",
+    "name": "Colts",
+    "full": "Indianapolis Colts",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+    "color": "#003b75",
+    "record": "2-6"
+   },
+   "spread": -4.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -218,
+   "mlAway": 180,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873032",
+   "date": "2026-11-01T21:05Z",
+   "name": "Los Angeles Chargers at Los Angeles Rams",
+   "note": null,
+   "venue": "SoFi Stadium",
+   "city": "Inglewood, CA",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "LAR",
+    "name": "Rams",
+    "full": "Los Angeles Rams",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+    "color": "#003594",
+    "record": "4-4"
+   },
+   "away": {
+    "abbr": "LAC",
+    "name": "Chargers",
+    "full": "Los Angeles Chargers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+    "color": "#0080c6",
+    "record": "0-7"
+   },
+   "spread": -3.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -192,
+   "mlAway": 160,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873033",
+   "date": "2026-11-01T21:25Z",
+   "name": "Kansas City Chiefs at Denver Broncos",
+   "note": null,
+   "venue": "Empower Field at Mile High",
+   "city": "Denver, CO",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "DEN",
+    "name": "Broncos",
+    "full": "Denver Broncos",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+    "color": "#0a2343",
+    "record": "6-2"
+   },
+   "away": {
+    "abbr": "KC",
+    "name": "Chiefs",
+    "full": "Kansas City Chiefs",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+    "color": "#e31837",
+    "record": "5-2"
+   },
+   "spread": -1.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -118,
+   "mlAway": -102,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873034",
+   "date": "2026-11-01T21:25Z",
+   "name": "New England Patriots at Miami Dolphins",
+   "note": null,
+   "venue": "Hard Rock Stadium",
+   "city": "Miami Gardens, FL",
+   "broadcast": [
+    "CBS"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "MIA",
+    "name": "Dolphins",
+    "full": "Miami Dolphins",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+    "color": "#008e97",
+    "record": "1-6"
+   },
+   "away": {
+    "abbr": "NE",
+    "name": "Patriots",
+    "full": "New England Patriots",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+    "color": "#002a5c",
+    "record": "5-3"
+   },
+   "spread": 7.0,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": 260,
+   "mlAway": -325,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873035",
+   "date": "2026-11-02T01:20Z",
+   "name": "Philadelphia Eagles at Washington Commanders",
+   "note": null,
+   "venue": "Northwest Stadium",
+   "city": "Landover, MD",
+   "broadcast": [
+    "NBC"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "WSH",
+    "name": "Commanders",
+    "full": "Washington Commanders",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+    "color": "#5a1414",
+    "record": "2-4-1"
+   },
+   "away": {
+    "abbr": "PHI",
+    "name": "Eagles",
+    "full": "Philadelphia Eagles",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+    "color": "#06424d",
+    "record": "2-6"
+   },
+   "spread": 2.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": 114,
+   "mlAway": -135,
+   "provider": null,
+   "oddsFrom": "open"
+  },
+  {
+   "id": "401873036",
+   "date": "2026-11-03T01:15Z",
+   "name": "Chicago Bears at Seattle Seahawks",
+   "note": null,
+   "venue": "Lumen Field",
+   "city": "Seattle, WA",
+   "broadcast": [
+    "ESPN"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "SEA",
+    "name": "Seahawks",
+    "full": "Seattle Seahawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+    "color": "#002a5c",
+    "record": "4-4"
+   },
+   "away": {
+    "abbr": "CHI",
+    "name": "Bears",
+    "full": "Chicago Bears",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+    "color": "#0b1c3a",
+    "record": "6-2"
+   },
+   "spread": -4.5,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": -218,
+   "mlAway": 180,
+   "provider": null,
+   "oddsFrom": "open"
+  }
+ ]
+}

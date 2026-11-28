@@ -1,0 +1,12 @@
+{
+ "_about": "Hand-written injury notes from news checks (ESPN has no college injury feed). Key = team name as the site shows it. Update before each Saturday.",
+ "asOf": "2026-10-31",
+ "notes": {
+  "Ohio State": {"risk": true, "text": "Starting QB Julian Sayin out for weeks; true freshman Luke Fahey starts."},
+  "Oregon": {"risk": true, "text": "Starting QB Dante Moore out for the season; Dylan Raiola starts."},
+  "Oklahoma": {"risk": true, "text": "About 10 players out, incl. 3 offensive linemen and 2 cornerbacks."},
+  "Kansas": {"risk": true, "text": "Starting QB Isaiah Marshall questionable (helps TCU)."},
+  "South Carolina": {"risk": true, "text": "7 out, incl. 3 offensive linemen and their RB."},
+  "Florida St": {"risk": false, "text": "QB Malachi Marshall off the injury report."}
+ }
+}

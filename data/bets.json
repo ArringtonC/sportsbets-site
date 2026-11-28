@@ -1,0 +1,130 @@
+[
+ {
+  "key": "nfl-4-BAL+SEA",
+  "league": "nfl",
+  "week": 4,
+  "teams": [
+   "BAL",
+   "SEA"
+  ],
+  "odds": -232,
+  "stake": 100.0,
+  "placed": "2026-09-30T17:17:04+00:00",
+  "result": "won",
+  "back": 143.10344827586206,
+  "detail": [
+   "TEN 18 @ BAL 24",
+   "LAC 23 @ SEA 30"
+  ]
+ },
+ {
+  "key": "settled-1-HOU vs UTAH: Houston",
+  "league": "other",
+  "week": 0,
+  "teams": [
+   "HOU vs UTAH: Houston"
+  ],
+  "odds": null,
+  "stake": 30.0,
+  "placed": "2026-10-25T06:59:25+00:00",
+  "result": "lost",
+  "back": 0.0,
+  "backfilled": true,
+  "broke": [
+   "dog"
+  ]
+ },
+ {
+  "key": "settled-2-10-leg college combo",
+  "league": "other",
+  "week": 0,
+  "teams": [
+   "10-leg college combo"
+  ],
+  "odds": null,
+  "stake": 9.96,
+  "placed": "2026-10-25T06:59:25+00:00",
+  "result": "lost",
+  "back": 0.0,
+  "backfilled": true,
+  "broke": [
+   "legs"
+  ]
+ },
+ {
+  "key": "settled-3-2-leg baseball combo",
+  "league": "other",
+  "week": 0,
+  "teams": [
+   "2-leg baseball combo"
+  ],
+  "odds": null,
+  "stake": 5.0,
+  "placed": "2026-10-25T06:59:25+00:00",
+  "result": "lost",
+  "back": 0.0,
+  "backfilled": true,
+  "broke": [
+   "sport",
+   "offsite"
+  ]
+ },
+ {
+  "key": "settled-4-6-leg NBA combo",
+  "league": "other",
+  "week": 0,
+  "teams": [
+   "6-leg NBA combo"
+  ],
+  "odds": null,
+  "stake": 4.82,
+  "placed": "2026-10-25T06:59:26+00:00",
+  "result": "lost",
+  "back": 0.0,
+  "backfilled": true,
+  "broke": [
+   "legs",
+   "sport",
+   "offsite"
+  ]
+ },
+ {
+  "key": "settled-5-9-leg NE-CHI props",
+  "league": "other",
+  "week": 0,
+  "teams": [
+   "9-leg NE-CHI props"
+  ],
+  "odds": null,
+  "stake": 5.0,
+  "placed": "2026-10-25T06:59:26+00:00",
+  "result": "lost",
+  "back": 0.0,
+  "backfilled": true,
+  "broke": [
+   "legs",
+   "samegame",
+   "offsite"
+  ]
+ },
+ {
+  "key": "settled-6-13-leg mixed combo",
+  "league": "other",
+  "week": 0,
+  "teams": [
+   "13-leg mixed combo"
+  ],
+  "odds": null,
+  "stake": 9.98,
+  "placed": "2026-10-25T06:59:26+00:00",
+  "result": "lost",
+  "back": 0.0,
+  "backfilled": true,
+  "broke": [
+   "legs",
+   "sport",
+   "samegame",
+   "offsite"
+  ]
+ }
+]

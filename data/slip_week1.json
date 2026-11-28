@@ -1,0 +1,32 @@
+[
+ {
+  "week": 1,
+  "team": "Seahawks",
+  "opp": "NE",
+  "side": "home",
+  "ml": -180,
+  "fair": 0.6164383561643836,
+  "stake": 25,
+  "gameId": "401872656"
+ },
+ {
+  "week": 1,
+  "team": "Rams",
+  "opp": "SF",
+  "side": "home",
+  "ml": -185,
+  "fair": 0.6224665518611737,
+  "stake": 25,
+  "gameId": "401872657"
+ },
+ {
+  "week": 1,
+  "team": "Bengals",
+  "opp": "TB",
+  "side": "home",
+  "ml": -198,
+  "fair": 0.6369041816941223,
+  "stake": 25,
+  "gameId": "401872925"
+ }
+]

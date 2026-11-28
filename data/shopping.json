@@ -1,0 +1,12 @@
+{
+ "seasons": [
+  2022,
+  2023
+ ],
+ "games": 541,
+ "baseBook": "DraftKings",
+ "baseRoi": -0.011713856824327918,
+ "bestRoi": 0.0060645096243127,
+ "gain": 0.017778366448640618,
+ "medianBooks": 13
+}
