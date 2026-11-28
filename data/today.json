@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28T08:53",
+ "asOf": "2026-11-28T16:01",
  "week": 12,
  "legs": [
   {
@@ -261,34 +261,36 @@
   {
    "kind": "anytime TD",
    "line": "yes",
-   "player": "Mike Gesicki",
-   "pos": "TE",
-   "games": 10,
-   "over": 6,
-   "avg": 0.6,
-   "chance": 0.436,
-   "team": "CIN",
+   "player": "Audric Estime",
+   "pos": "RB",
+   "games": 3,
+   "over": 2,
+   "avg": 0.67,
+   "chance": 0.437,
+   "team": "NO",
    "game": "NO @ CIN",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Juwan Johnson (TE)"
+   ]
   },
   {
    "kind": "pass yds",
-   "line": 283.5,
+   "line": 281.5,
    "player": "Joe Burrow",
    "pos": "QB",
    "team": "CIN",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 10,
-   "over": 5,
+   "over": 6,
    "avg": 309.5,
-   "chance": 0.6,
+   "chance": 0.608,
    "game": "NO @ CIN",
    "ask": null
   },
   {
    "kind": "rec yds",
-   "line": 90.5,
+   "line": 92.5,
    "player": "Ja'Marr Chase",
    "pos": "WR",
    "team": "CIN",
@@ -297,7 +299,7 @@
    "games": 10,
    "over": 4,
    "avg": 90.9,
-   "chance": 0.502,
+   "chance": 0.491,
    "game": "NO @ CIN",
    "ask": null
   },
@@ -417,7 +419,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 73.5,
+   "line": 76.5,
    "player": "Cam Skattebo",
    "pos": "RB",
    "team": "NYG",
@@ -426,7 +428,7 @@
    "games": 9,
    "over": 3,
    "avg": 58.9,
-   "chance": 0.337,
+   "chance": 0.307,
    "game": "NYG @ IND"
   },
   {
@@ -550,7 +552,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 66.5,
+   "line": 68.5,
    "player": "Ollie Gordon II",
    "pos": "RB",
    "team": "MIA",
@@ -559,7 +561,7 @@
    "games": 10,
    "over": 6,
    "avg": 60.8,
-   "chance": 0.436,
+   "chance": 0.415,
    "game": "NYJ @ MIA"
   },
   {
@@ -689,7 +691,7 @@
   },
   {
    "kind": "rec yds",
-   "line": 84.5,
+   "line": 83.5,
    "player": "Justin Jefferson",
    "pos": "WR",
    "team": "MIN",
@@ -700,7 +702,7 @@
    "games": 9,
    "over": 2,
    "avg": 61.4,
-   "chance": 0.152,
+   "chance": 0.163,
    "game": "ATL @ MIN"
   },
   {
@@ -841,7 +843,7 @@
   },
   {
    "kind": "rec yds",
-   "line": 71.5,
+   "line": 70.5,
    "player": "Jakobi Meyers",
    "pos": "WR",
    "team": "JAX",
@@ -852,7 +854,7 @@
    "games": 10,
    "over": 2,
    "avg": 49.3,
-   "chance": 0.166,
+   "chance": 0.177,
    "game": "TEN @ JAX"
   },
   {
@@ -950,16 +952,16 @@
   },
   {
    "kind": "pass yds",
-   "line": 258.5,
+   "line": 261.5,
    "player": "C.J. Stroud",
    "pos": "QB",
    "team": "HOU",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 10,
-   "over": 6,
+   "over": 5,
    "avg": 265.6,
-   "chance": 0.532,
+   "chance": 0.519,
    "game": "BAL @ HOU"
   },
   {
@@ -979,7 +981,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 55.5,
+   "line": 56.5,
    "player": "Derrick Henry",
    "pos": "RB",
    "team": "BAL",
@@ -988,7 +990,7 @@
    "games": 11,
    "over": 8,
    "avg": 72.1,
-   "chance": 0.682,
+   "chance": 0.672,
    "game": "BAL @ HOU",
    "ask": null
   },
@@ -1078,7 +1080,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 175.5,
+   "line": 177.5,
    "player": "Tommy DeVito",
    "pos": "QB",
    "team": "NE",
@@ -1092,21 +1094,21 @@
   },
   {
    "kind": "rush yds",
-   "line": 64.5,
-   "player": "Omarion Hampton",
+   "line": 50.5,
+   "player": "Rhamondre Stevenson",
    "pos": "RB",
-   "team": "LAC",
+   "team": "NE",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 10,
    "over": 3,
-   "avg": 56.3,
-   "chance": 0.395,
+   "avg": 40.3,
+   "chance": 0.325,
    "game": "NE @ LAC"
   },
   {
    "kind": "rec yds",
-   "line": 36.5,
+   "line": 37.5,
    "player": "Ladd McConkey",
    "pos": "WR",
    "team": "LAC",
@@ -1115,9 +1117,9 @@
    ],
    "lift": 1.0,
    "games": 7,
-   "over": 4,
+   "over": 3,
    "avg": 46.1,
-   "chance": 0.616,
+   "chance": 0.604,
    "game": "NE @ LAC",
    "ask": null
   },
@@ -1222,7 +1224,7 @@
   },
   {
    "kind": "rec yds",
-   "line": 59.5,
+   "line": 62.5,
    "player": "Trey McBride",
    "pos": "TE",
    "team": "ARI",
@@ -1231,22 +1233,22 @@
    "games": 11,
    "over": 5,
    "avg": 62.6,
-   "chance": 0.551,
+   "chance": 0.502,
    "game": "WSH @ ARI",
    "ask": null
   },
   {
    "kind": "rush yds",
-   "line": 54.5,
+   "line": 51.5,
    "player": "Jacory Croskey-Merritt",
    "pos": "RB",
    "team": "WSH",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 6,
-   "over": 2,
+   "over": 3,
    "avg": 48.8,
-   "chance": 0.403,
+   "chance": 0.454,
    "game": "WSH @ ARI"
   },
   {
@@ -1354,7 +1356,7 @@
   },
   {
    "kind": "rec yds",
-   "line": 95.5,
+   "line": 96.5,
    "player": "Jaxon Smith-Njigba",
    "pos": "WR",
    "team": "SEA",
@@ -1363,13 +1365,13 @@
    "games": 10,
    "over": 8,
    "avg": 120.7,
-   "chance": 0.737,
+   "chance": 0.728,
    "game": "SEA @ SF",
    "ask": null
   },
   {
    "kind": "rush yds",
-   "line": 57.5,
+   "line": 56.5,
    "player": "Zach Charbonnet",
    "pos": "RB",
    "team": "SEA",
@@ -1378,7 +1380,7 @@
    "games": 3,
    "over": 2,
    "avg": 64.7,
-   "chance": 0.577,
+   "chance": 0.587,
    "game": "SEA @ SF"
   },
   {
@@ -1420,8 +1422,7 @@
    "chance": 0.503,
    "team": "LV",
    "game": "LV @ CLE",
-   "teammatesOut": [],
-   "ask": null
+   "teammatesOut": []
   },
   {
    "kind": "anytime TD",
@@ -1464,7 +1465,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 210.5,
+   "line": 208.5,
    "player": "Deshaun Watson",
    "pos": "QB",
    "team": "CLE",
@@ -1473,13 +1474,13 @@
    "games": 9,
    "over": 5,
    "avg": 235.3,
-   "chance": 0.625,
+   "chance": 0.635,
    "game": "LV @ CLE",
    "ask": null
   },
   {
    "kind": "rush yds",
-   "line": 60.5,
+   "line": 61.5,
    "player": "Quinshon Judkins",
    "pos": "RB",
    "team": "CLE",
@@ -1488,37 +1489,38 @@
    "games": 9,
    "over": 2,
    "avg": 47.0,
-   "chance": 0.283,
+   "chance": 0.269,
    "game": "LV @ CLE"
   },
   {
    "kind": "rec yds",
-   "line": 52.5,
-   "player": "KC Concepcion",
-   "pos": "WR",
-   "team": "CLE",
+   "line": 55.5,
+   "player": "Brock Bowers",
+   "pos": "TE",
+   "team": "LV",
    "teammatesOut": [],
    "lift": 1.0,
-   "games": 10,
-   "over": 3,
-   "avg": 45.8,
-   "chance": 0.43,
+   "games": 8,
+   "over": 7,
+   "avg": 84.5,
+   "chance": 0.818,
    "game": "LV @ CLE",
    "ask": null
   },
   {
    "kind": "receptions",
    "line": 4.5,
-   "player": "KC Concepcion",
-   "pos": "WR",
-   "team": "CLE",
+   "player": "Brock Bowers",
+   "pos": "TE",
+   "team": "LV",
    "teammatesOut": [],
    "lift": 1.0,
-   "games": 10,
-   "over": 3,
-   "avg": 4.0,
-   "chance": 0.401,
-   "game": "LV @ CLE"
+   "games": 8,
+   "over": 6,
+   "avg": 6.2,
+   "chance": 0.764,
+   "game": "LV @ CLE",
+   "ask": null
   },
   {
    "kind": "pass TDs",
@@ -1604,7 +1606,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 82.5,
+   "line": 81.5,
    "player": "Bucky Irving",
    "pos": "RB",
    "team": "TB",
@@ -1613,12 +1615,12 @@
    "games": 10,
    "over": 5,
    "avg": 89.3,
-   "chance": 0.558,
+   "chance": 0.566,
    "game": "CAR @ TB"
   },
   {
    "kind": "rec yds",
-   "line": 54.5,
+   "line": 55.5,
    "player": "Tetairoa McMillan",
    "pos": "WR",
    "team": "CAR",
@@ -1627,7 +1629,7 @@
    "games": 10,
    "over": 7,
    "avg": 73.1,
-   "chance": 0.649,
+   "chance": 0.641,
    "game": "CAR @ TB",
    "ask": null
   },
@@ -1692,6 +1694,12 @@
     "name": "Will Mallory",
     "team": "IND",
     "pos": "TE",
+    "status": "Out"
+   },
+   {
+    "name": "Elijah Campbell",
+    "team": "NYG",
+    "pos": "S",
     "status": "Out"
    },
    {
@@ -1859,12 +1867,6 @@
     "team": "LAC",
     "pos": "LB",
     "status": "Doubtful"
-   },
-   {
-    "name": "Carlton Davis III",
-    "team": "NE",
-    "pos": "CB",
-    "status": "Out"
    }
   ],
   "WSH @ ARI": [
@@ -1927,15 +1929,9 @@
     "status": "Out"
    },
    {
-    "name": "Tim Keenan III",
+    "name": "Darrell Luter Jr.",
     "team": "LV",
-    "pos": "DT",
-    "status": "Out"
-   },
-   {
-    "name": "Jackson Powers-Johnson",
-    "team": "LV",
-    "pos": "G",
+    "pos": "CB",
     "status": "Out"
    },
    {
@@ -1943,15 +1939,28 @@
     "team": "LV",
     "pos": "DT",
     "status": "Out"
-   },
-   {
-    "name": "Tonka Hemingway",
-    "team": "LV",
-    "pos": "DT",
-    "status": "Out"
    }
   ],
-  "CAR @ TB": []
+  "CAR @ TB": [
+   {
+    "name": "Antoine Winfield Jr.",
+    "team": "TB",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Patrick Jones II",
+    "team": "CAR",
+    "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Bobby Okereke",
+    "team": "CAR",
+    "pos": "LB",
+    "status": "Out"
+   }
+  ]
  },
  "boss": {
   "stake": 3400.0,
@@ -2384,72 +2393,72 @@
  "kalshi": {
   "snapshot": "2026-11-24_0039",
   "snaps": 7,
-  "graded": 20230,
+  "graded": 23265,
   "easy": [],
   "bands": [
    {
     "lo": 0.9,
     "hi": 1,
-    "n": 231,
-    "hit": 0.922077922077922,
-    "paid": 0.9258441558441559,
-    "roi": -0.0043289422662320795
+    "n": 283,
+    "hit": 0.9045936395759717,
+    "paid": 0.9257950530035336,
+    "roi": -0.023536180896075967
    },
    {
     "lo": 0.8,
     "hi": 0.9,
-    "n": 1175,
-    "hit": 0.7991489361702128,
-    "paid": 0.8429787234042553,
-    "roi": -0.05174540743437572
+    "n": 1385,
+    "hit": 0.7913357400722022,
+    "paid": 0.8428231046931407,
+    "roi": -0.060679341408262116
    },
    {
     "lo": 0.7,
     "hi": 0.8,
-    "n": 1258,
-    "hit": 0.7042925278219396,
-    "paid": 0.7452782193958664,
-    "roi": -0.05602189064072486
+    "n": 1451,
+    "hit": 0.7008959338387319,
+    "paid": 0.7455685733976567,
+    "roi": -0.060912227443421126
    },
    {
     "lo": 0.5,
     "hi": 0.7,
-    "n": 2759,
-    "hit": 0.5665096049293222,
-    "paid": 0.586756071040232,
-    "roi": -0.03438180434640556
+    "n": 3148,
+    "hit": 0.567979669631512,
+    "paid": 0.5866200762388819,
+    "roi": -0.03147600128705103
    },
    {
     "lo": 0.3,
     "hi": 0.5,
-    "n": 3471,
-    "hit": 0.3849034860270815,
-    "paid": 0.39391241717084413,
-    "roi": -0.017196472655063477
+    "n": 3966,
+    "hit": 0.38250126071608676,
+    "paid": 0.39364094805849725,
+    "roi": -0.023221772691112214
    },
    {
     "lo": 0.15,
     "hi": 0.3,
-    "n": 4147,
-    "hit": 0.18977574149987944,
-    "paid": 0.2130962141306969,
-    "roi": -0.10663120647540149
+    "n": 4745,
+    "hit": 0.1886195995785037,
+    "paid": 0.21307060063224448,
+    "roi": -0.11259245115016575
    },
    {
     "lo": 0.05,
     "hi": 0.15,
-    "n": 5816,
-    "hit": 0.06172627235213205,
-    "paid": 0.08744325997248968,
-    "roi": -0.322591715559391
+    "n": 6717,
+    "hit": 0.06863182968587167,
+    "paid": 0.08734256364448416,
+    "roi": -0.23229818830533436
    },
    {
     "lo": 0,
     "hi": 0.05,
-    "n": 1373,
-    "hit": 0.010924981791697014,
-    "paid": 0.026074289876183536,
-    "roi": -0.471959213401311
+    "n": 1570,
+    "hit": 0.01337579617834395,
+    "paid": 0.026082802547770702,
+    "roi": -0.4373673036093418
    }
   ]
  },
@@ -2509,22 +2518,22 @@
     },
     {
      "kind": "pass yds",
-     "line": 283.5,
+     "line": 281.5,
      "player": "Joe Burrow",
      "pos": "QB",
      "team": "CIN",
      "teammatesOut": [],
      "lift": 1.0,
      "games": 10,
-     "over": 5,
+     "over": 6,
      "avg": 309.5,
-     "chance": 0.6,
+     "chance": 0.608,
      "game": "NO @ CIN",
      "ask": null
     },
     {
      "kind": "rec yds",
-     "line": 90.5,
+     "line": 92.5,
      "player": "Ja'Marr Chase",
      "pos": "WR",
      "team": "CIN",
@@ -2533,7 +2542,7 @@
      "games": 10,
      "over": 4,
      "avg": 90.9,
-     "chance": 0.502,
+     "chance": 0.491,
      "game": "NO @ CIN",
      "ask": null
     }
@@ -2928,7 +2937,7 @@
    "props": [
     {
      "kind": "rush yds",
-     "line": 55.5,
+     "line": 56.5,
      "player": "Derrick Henry",
      "pos": "RB",
      "team": "BAL",
@@ -2937,7 +2946,7 @@
      "games": 11,
      "over": 8,
      "avg": 72.1,
-     "chance": 0.682,
+     "chance": 0.672,
      "game": "BAL @ HOU",
      "ask": null
     },
@@ -3013,7 +3022,7 @@
    "props": [
     {
      "kind": "rec yds",
-     "line": 36.5,
+     "line": 37.5,
      "player": "Ladd McConkey",
      "pos": "WR",
      "team": "LAC",
@@ -3022,9 +3031,9 @@
      ],
      "lift": 1.0,
      "games": 7,
-     "over": 4,
+     "over": 3,
      "avg": 46.1,
-     "chance": 0.616,
+     "chance": 0.604,
      "game": "NE @ LAC",
      "ask": null
     },
@@ -3117,21 +3126,6 @@
      "ask": null
     },
     {
-     "kind": "rec yds",
-     "line": 59.5,
-     "player": "Trey McBride",
-     "pos": "TE",
-     "team": "ARI",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 11,
-     "over": 5,
-     "avg": 62.6,
-     "chance": 0.551,
-     "game": "WSH @ ARI",
-     "ask": null
-    },
-    {
      "kind": "pass yds",
      "line": 222.5,
      "player": "Jayden Daniels",
@@ -3143,6 +3137,21 @@
      "over": 4,
      "avg": 223.5,
      "chance": 0.505,
+     "game": "WSH @ ARI",
+     "ask": null
+    },
+    {
+     "kind": "rec yds",
+     "line": 62.5,
+     "player": "Trey McBride",
+     "pos": "TE",
+     "team": "ARI",
+     "teammatesOut": [],
+     "lift": 1.0,
+     "games": 11,
+     "over": 5,
+     "avg": 62.6,
+     "chance": 0.502,
      "game": "WSH @ ARI",
      "ask": null
     }
@@ -3189,7 +3198,7 @@
    "props": [
     {
      "kind": "rec yds",
-     "line": 95.5,
+     "line": 96.5,
      "player": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
@@ -3198,7 +3207,7 @@
      "games": 10,
      "over": 8,
      "avg": 120.7,
-     "chance": 0.737,
+     "chance": 0.728,
      "game": "SEA @ SF",
      "ask": null
     },
@@ -3274,8 +3283,38 @@
    },
    "props": [
     {
+     "kind": "rec yds",
+     "line": 55.5,
+     "player": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "teammatesOut": [],
+     "lift": 1.0,
+     "games": 8,
+     "over": 7,
+     "avg": 84.5,
+     "chance": 0.818,
+     "game": "LV @ CLE",
+     "ask": null
+    },
+    {
+     "kind": "receptions",
+     "line": 4.5,
+     "player": "Brock Bowers",
+     "pos": "TE",
+     "team": "LV",
+     "teammatesOut": [],
+     "lift": 1.0,
+     "games": 8,
+     "over": 6,
+     "avg": 6.2,
+     "chance": 0.764,
+     "game": "LV @ CLE",
+     "ask": null
+    },
+    {
      "kind": "pass yds",
-     "line": 210.5,
+     "line": 208.5,
      "player": "Deshaun Watson",
      "pos": "QB",
      "team": "CLE",
@@ -3284,36 +3323,7 @@
      "games": 9,
      "over": 5,
      "avg": 235.3,
-     "chance": 0.625,
-     "game": "LV @ CLE",
-     "ask": null
-    },
-    {
-     "kind": "anytime TD",
-     "line": "yes",
-     "player": "Brock Bowers",
-     "pos": "TE",
-     "games": 8,
-     "over": 5,
-     "avg": 0.75,
-     "chance": 0.503,
-     "team": "LV",
-     "game": "LV @ CLE",
-     "teammatesOut": [],
-     "ask": null
-    },
-    {
-     "kind": "rec yds",
-     "line": 52.5,
-     "player": "KC Concepcion",
-     "pos": "WR",
-     "team": "CLE",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 10,
-     "over": 3,
-     "avg": 45.8,
-     "chance": 0.43,
+     "chance": 0.635,
      "game": "LV @ CLE",
      "ask": null
     }
@@ -3359,21 +3369,6 @@
    },
    "props": [
     {
-     "kind": "rec yds",
-     "line": 54.5,
-     "player": "Tetairoa McMillan",
-     "pos": "WR",
-     "team": "CAR",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 10,
-     "over": 7,
-     "avg": 73.1,
-     "chance": 0.649,
-     "game": "CAR @ TB",
-     "ask": null
-    },
-    {
      "kind": "anytime TD",
      "line": "yes",
      "player": "Chuba Hubbard",
@@ -3398,6 +3393,21 @@
      "games": 10,
      "over": 7,
      "avg": 265.1,
+     "chance": 0.641,
+     "game": "CAR @ TB",
+     "ask": null
+    },
+    {
+     "kind": "rec yds",
+     "line": 55.5,
+     "player": "Tetairoa McMillan",
+     "pos": "WR",
+     "team": "CAR",
+     "teammatesOut": [],
+     "lift": 1.0,
+     "games": 10,
+     "over": 7,
+     "avg": 73.1,
      "chance": 0.641,
      "game": "CAR @ TB",
      "ask": null
