@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28T16:01",
+ "asOf": "2026-11-28T16:34",
  "week": 12,
  "legs": [
   {
@@ -305,7 +305,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 47.5,
+   "line": 48.5,
    "player": "Travis Etienne Jr.",
    "pos": "RB",
    "team": "NO",
@@ -314,7 +314,7 @@
    "games": 5,
    "over": 2,
    "avg": 43.6,
-   "chance": 0.437,
+   "chance": 0.422,
    "game": "NO @ CIN"
   },
   {
@@ -433,7 +433,7 @@
   },
   {
    "kind": "rec yds",
-   "line": 65.5,
+   "line": 66.5,
    "player": "Malik Nabers",
    "pos": "WR",
    "team": "NYG",
@@ -442,7 +442,7 @@
    "games": 10,
    "over": 5,
    "avg": 74.7,
-   "chance": 0.572,
+   "chance": 0.564,
    "game": "NYG @ IND",
    "ask": null
   },
@@ -827,7 +827,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 77.5,
+   "line": 78.5,
    "player": "Chris Rodriguez Jr.",
    "pos": "RB",
    "team": "JAX",
@@ -838,7 +838,7 @@
    "games": 10,
    "over": 0,
    "avg": 26.1,
-   "chance": 0.095,
+   "chance": 0.089,
    "game": "TEN @ JAX"
   },
   {
@@ -1209,7 +1209,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 222.5,
+   "line": 221.5,
    "player": "Jayden Daniels",
    "pos": "QB",
    "team": "WSH",
@@ -1218,13 +1218,13 @@
    "games": 8,
    "over": 4,
    "avg": 223.5,
-   "chance": 0.505,
+   "chance": 0.511,
    "game": "WSH @ ARI",
    "ask": null
   },
   {
    "kind": "rec yds",
-   "line": 62.5,
+   "line": 61.5,
    "player": "Trey McBride",
    "pos": "TE",
    "team": "ARI",
@@ -1233,13 +1233,13 @@
    "games": 11,
    "over": 5,
    "avg": 62.6,
-   "chance": 0.502,
+   "chance": 0.518,
    "game": "WSH @ ARI",
    "ask": null
   },
   {
    "kind": "rush yds",
-   "line": 51.5,
+   "line": 52.5,
    "player": "Jacory Croskey-Merritt",
    "pos": "RB",
    "team": "WSH",
@@ -1248,7 +1248,7 @@
    "games": 6,
    "over": 3,
    "avg": 48.8,
-   "chance": 0.454,
+   "chance": 0.437,
    "game": "WSH @ ARI"
   },
   {
@@ -1342,21 +1342,21 @@
   },
   {
    "kind": "pass yds",
-   "line": 211.5,
-   "player": "Mac Jones",
+   "line": 221.5,
+   "player": "Sam Darnold",
    "pos": "QB",
-   "team": "SF",
+   "team": "SEA",
    "teammatesOut": [],
    "lift": 1.0,
-   "games": 5,
-   "over": 0,
-   "avg": 1.0,
-   "chance": 0.0,
+   "games": 7,
+   "over": 3,
+   "avg": 211.1,
+   "chance": 0.463,
    "game": "SEA @ SF"
   },
   {
    "kind": "rec yds",
-   "line": 96.5,
+   "line": 95.5,
    "player": "Jaxon Smith-Njigba",
    "pos": "WR",
    "team": "SEA",
@@ -1365,7 +1365,7 @@
    "games": 10,
    "over": 8,
    "avg": 120.7,
-   "chance": 0.728,
+   "chance": 0.737,
    "game": "SEA @ SF",
    "ask": null
   },
@@ -1665,10 +1665,40 @@
  "injuries": {
   "NO @ CIN": [
    {
+    "name": "Andrei Iosivas",
+    "team": "CIN",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Dalton Risner",
     "team": "CIN",
     "pos": "G",
     "status": "Out"
+   },
+   {
+    "name": "Tee Higgins",
+    "team": "CIN",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
+    "name": "Asim Richards",
+    "team": "NO",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Taliese Fuaga",
+    "team": "NO",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Noah Fant",
+    "team": "NO",
+    "pos": "TE",
+    "status": "Questionable"
    },
    {
     "name": "Juwan Johnson",
@@ -1691,6 +1721,18 @@
     "status": "Out"
    },
    {
+    "name": "Cam Taylor-Britt",
+    "team": "IND",
+    "pos": "CB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Drew Ogletree",
+    "team": "IND",
+    "pos": "TE",
+    "status": "Questionable"
+   },
+   {
     "name": "Will Mallory",
     "team": "IND",
     "pos": "TE",
@@ -1707,9 +1749,21 @@
     "team": "NYG",
     "pos": "DT",
     "status": "Out"
+   },
+   {
+    "name": "Dru Phillips",
+    "team": "NYG",
+    "pos": "CB",
+    "status": "Questionable"
    }
   ],
   "NYJ @ MIA": [
+   {
+    "name": "Ronnie Harrison Jr.",
+    "team": "MIA",
+    "pos": "LB",
+    "status": "Questionable"
+   },
    {
     "name": "Bradley Pinion",
     "team": "MIA",
@@ -1729,6 +1783,12 @@
     "status": "Out"
    },
    {
+    "name": "Harrison Phillips",
+    "team": "NYJ",
+    "pos": "DT",
+    "status": "Questionable"
+   },
+   {
     "name": "Omar Cooper Jr.",
     "team": "NYJ",
     "pos": "WR",
@@ -1737,10 +1797,22 @@
   ],
   "ATL @ MIN": [
    {
+    "name": "Blake Cashman",
+    "team": "MIN",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
     "name": "Christian Darrisaw",
     "team": "MIN",
     "pos": "OT",
     "status": "Out"
+   },
+   {
+    "name": "Harrison Smith",
+    "team": "MIN",
+    "pos": "S",
+    "status": "Questionable"
    },
    {
     "name": "Isaiah Rodgers",
@@ -1787,6 +1859,12 @@
   ],
   "TEN @ JAX": [
    {
+    "name": "Robert Hainsey",
+    "team": "JAX",
+    "pos": "C",
+    "status": "Questionable"
+   },
+   {
     "name": "Bhayshul Tuten",
     "team": "JAX",
     "pos": "RB",
@@ -1809,6 +1887,12 @@
     "team": "TEN",
     "pos": "CB",
     "status": "Out"
+   },
+   {
+    "name": "Dan Moore Jr.",
+    "team": "TEN",
+    "pos": "OT",
+    "status": "Questionable"
    }
   ],
   "BAL @ HOU": [
@@ -1837,6 +1921,12 @@
     "status": "Out"
    },
    {
+    "name": "Jake Hummel",
+    "team": "HOU",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
     "name": "Olaivavega Ioane",
     "team": "BAL",
     "pos": "G",
@@ -1853,9 +1943,27 @@
     "team": "BAL",
     "pos": "S",
     "status": "Out"
+   },
+   {
+    "name": "Adisa Isaac",
+    "team": "BAL",
+    "pos": "LB",
+    "status": "Questionable"
    }
   ],
   "NE @ LAC": [
+   {
+    "name": "Kendall Williamson",
+    "team": "LAC",
+    "pos": "S",
+    "status": "Questionable"
+   },
+   {
+    "name": "Tuli Tuipulotu",
+    "team": "LAC",
+    "pos": "LB",
+    "status": "Questionable"
+   },
    {
     "name": "Brenen Thompson",
     "team": "LAC",
@@ -1863,10 +1971,40 @@
     "status": "Doubtful"
    },
    {
+    "name": "Tarheeb Still",
+    "team": "LAC",
+    "pos": "CB",
+    "status": "Questionable"
+   },
+   {
     "name": "Akheem Mesidor",
     "team": "LAC",
     "pos": "LB",
     "status": "Doubtful"
+   },
+   {
+    "name": "Alijah Vera-Tucker",
+    "team": "NE",
+    "pos": "G",
+    "status": "Questionable"
+   },
+   {
+    "name": "Walter Rouse",
+    "team": "NE",
+    "pos": "OL",
+    "status": "Questionable"
+   },
+   {
+    "name": "Christian Barmore",
+    "team": "NE",
+    "pos": "DT",
+    "status": "Questionable"
+   },
+   {
+    "name": "Reggie Gilliam",
+    "team": "NE",
+    "pos": "FB",
+    "status": "Questionable"
    }
   ],
   "WSH @ ARI": [
@@ -1875,6 +2013,12 @@
     "team": "ARI",
     "pos": "G",
     "status": "Out"
+   },
+   {
+    "name": "Hunter Long",
+    "team": "ARI",
+    "pos": "TE",
+    "status": "Questionable"
    },
    {
     "name": "Carson Beck",
@@ -1891,10 +2035,22 @@
   ],
   "SEA @ SF": [
    {
+    "name": "Dre Greenlaw",
+    "team": "SF",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
     "name": "Jordan Watkins",
     "team": "SF",
     "pos": "WR",
     "status": "Out"
+   },
+   {
+    "name": "Mike Evans",
+    "team": "SF",
+    "pos": "WR",
+    "status": "Questionable"
    },
    {
     "name": "Brock Purdy",
@@ -1923,16 +2079,34 @@
   ],
   "LV @ CLE": [
    {
+    "name": "Austin Barber",
+    "team": "CLE",
+    "pos": "OT",
+    "status": "Questionable"
+   },
+   {
     "name": "Derek Barnett",
     "team": "CLE",
     "pos": "DE",
     "status": "Out"
    },
    {
+    "name": "Denzel Boston",
+    "team": "CLE",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
     "name": "Darrell Luter Jr.",
     "team": "LV",
     "pos": "CB",
     "status": "Out"
+   },
+   {
+    "name": "Patrick Johnson",
+    "team": "LV",
+    "pos": "DE",
+    "status": "Questionable"
    },
    {
     "name": "Adam Butler",
@@ -1949,16 +2123,40 @@
     "status": "Out"
    },
    {
+    "name": "Tez Johnson",
+    "team": "TB",
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
+    "name": "SirVocea Dennis",
+    "team": "TB",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
     "name": "Patrick Jones II",
     "team": "CAR",
     "pos": "LB",
     "status": "Out"
    },
    {
+    "name": "Feleipe Franks",
+    "team": "CAR",
+    "pos": "TE",
+    "status": "Questionable"
+   },
+   {
     "name": "Bobby Okereke",
     "team": "CAR",
     "pos": "LB",
     "status": "Out"
+   },
+   {
+    "name": "Jackson Kuwatch",
+    "team": "CAR",
+    "pos": "LB",
+    "status": "Questionable"
    }
   ]
  },
@@ -2547,7 +2745,51 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Andrei Iosivas",
+     "team": "CIN",
+     "pos": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Dalton Risner",
+     "team": "CIN",
+     "pos": "G",
+     "status": "Out"
+    },
+    {
+     "name": "Tee Higgins",
+     "team": "CIN",
+     "pos": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Asim Richards",
+     "team": "NO",
+     "pos": "OT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Taliese Fuaga",
+     "team": "NO",
+     "pos": "OT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Noah Fant",
+     "team": "NO",
+     "pos": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Juwan Johnson",
+     "team": "NO",
+     "pos": "TE",
+     "status": "Out"
+    }
+   ]
   },
   {
    "gid": "401873088",
@@ -2604,7 +2846,7 @@
     },
     {
      "kind": "rec yds",
-     "line": 65.5,
+     "line": 66.5,
      "player": "Malik Nabers",
      "pos": "WR",
      "team": "NYG",
@@ -2613,7 +2855,7 @@
      "games": 10,
      "over": 5,
      "avg": 74.7,
-     "chance": 0.572,
+     "chance": 0.564,
      "game": "NYG @ IND",
      "ask": null
     },
@@ -2634,7 +2876,57 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Jerry Tillery",
+     "team": "IND",
+     "pos": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Jalen Travis",
+     "team": "IND",
+     "pos": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Cam Taylor-Britt",
+     "team": "IND",
+     "pos": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Drew Ogletree",
+     "team": "IND",
+     "pos": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Will Mallory",
+     "team": "IND",
+     "pos": "TE",
+     "status": "Out"
+    },
+    {
+     "name": "Elijah Campbell",
+     "team": "NYG",
+     "pos": "S",
+     "status": "Out"
+    },
+    {
+     "name": "Shelby Harris",
+     "team": "NYG",
+     "pos": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Dru Phillips",
+     "team": "NYG",
+     "pos": "CB",
+     "status": "Questionable"
+    }
+   ]
   },
   {
    "gid": "401873089",
@@ -2724,7 +3016,45 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Ronnie Harrison Jr.",
+     "team": "MIA",
+     "pos": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Bradley Pinion",
+     "team": "MIA",
+     "pos": "P",
+     "status": "Out"
+    },
+    {
+     "name": "Jared Wayne",
+     "team": "MIA",
+     "pos": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "JuJu Brents",
+     "team": "MIA",
+     "pos": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Harrison Phillips",
+     "team": "NYJ",
+     "pos": "DT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Omar Cooper Jr.",
+     "team": "NYJ",
+     "pos": "WR",
+     "status": "Out"
+    }
+   ]
   },
   {
    "gid": "401873084",
@@ -2810,7 +3140,69 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Blake Cashman",
+     "team": "MIN",
+     "pos": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Christian Darrisaw",
+     "team": "MIN",
+     "pos": "OT",
+     "status": "Out"
+    },
+    {
+     "name": "Harrison Smith",
+     "team": "MIN",
+     "pos": "S",
+     "status": "Questionable"
+    },
+    {
+     "name": "Isaiah Rodgers",
+     "team": "MIN",
+     "pos": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Jordan Addison",
+     "team": "MIN",
+     "pos": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Matthew Bergeron",
+     "team": "ATL",
+     "pos": "G",
+     "status": "Out"
+    },
+    {
+     "name": "DeMarcco Hellams",
+     "team": "ATL",
+     "pos": "S",
+     "status": "Out"
+    },
+    {
+     "name": "Billy Bowman Jr.",
+     "team": "ATL",
+     "pos": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Zachariah Branch",
+     "team": "ATL",
+     "pos": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Jahan Dotson",
+     "team": "ATL",
+     "pos": "WR",
+     "status": "Out"
+    }
+   ]
   },
   {
    "gid": "401873090",
@@ -2895,7 +3287,45 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Robert Hainsey",
+     "team": "JAX",
+     "pos": "C",
+     "status": "Questionable"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "team": "JAX",
+     "pos": "RB",
+     "status": "Out"
+    },
+    {
+     "name": "Parker Washington",
+     "team": "JAX",
+     "pos": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Terrell Burgess",
+     "team": "TEN",
+     "pos": "S",
+     "status": "Out"
+    },
+    {
+     "name": "Cor'Dale Flott",
+     "team": "TEN",
+     "pos": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Dan Moore Jr.",
+     "team": "TEN",
+     "pos": "OT",
+     "status": "Questionable"
+    }
+   ]
   },
   {
    "gid": "401873085",
@@ -2980,7 +3410,63 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Keylan Rutledge",
+     "team": "HOU",
+     "pos": "G",
+     "status": "Out"
+    },
+    {
+     "name": "Danielle Hunter",
+     "team": "HOU",
+     "pos": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Brevin Jordan",
+     "team": "HOU",
+     "pos": "TE",
+     "status": "Out"
+    },
+    {
+     "name": "Kayshon Boutte",
+     "team": "HOU",
+     "pos": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Jake Hummel",
+     "team": "HOU",
+     "pos": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Olaivavega Ioane",
+     "team": "BAL",
+     "pos": "G",
+     "status": "Out"
+    },
+    {
+     "name": "Nnamdi Madubuike",
+     "team": "BAL",
+     "pos": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Jaylinn Hawkins",
+     "team": "BAL",
+     "pos": "S",
+     "status": "Out"
+    },
+    {
+     "name": "Adisa Isaac",
+     "team": "BAL",
+     "pos": "LB",
+     "status": "Questionable"
+    }
+   ]
   },
   {
    "gid": "401873093",
@@ -3070,7 +3556,63 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Kendall Williamson",
+     "team": "LAC",
+     "pos": "S",
+     "status": "Questionable"
+    },
+    {
+     "name": "Tuli Tuipulotu",
+     "team": "LAC",
+     "pos": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Brenen Thompson",
+     "team": "LAC",
+     "pos": "WR",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Tarheeb Still",
+     "team": "LAC",
+     "pos": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Akheem Mesidor",
+     "team": "LAC",
+     "pos": "LB",
+     "status": "Doubtful"
+    },
+    {
+     "name": "Alijah Vera-Tucker",
+     "team": "NE",
+     "pos": "G",
+     "status": "Questionable"
+    },
+    {
+     "name": "Walter Rouse",
+     "team": "NE",
+     "pos": "OL",
+     "status": "Questionable"
+    },
+    {
+     "name": "Christian Barmore",
+     "team": "NE",
+     "pos": "DT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Reggie Gilliam",
+     "team": "NE",
+     "pos": "FB",
+     "status": "Questionable"
+    }
+   ]
   },
   {
    "gid": "401873092",
@@ -3126,23 +3668,8 @@
      "ask": null
     },
     {
-     "kind": "pass yds",
-     "line": 222.5,
-     "player": "Jayden Daniels",
-     "pos": "QB",
-     "team": "WSH",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 8,
-     "over": 4,
-     "avg": 223.5,
-     "chance": 0.505,
-     "game": "WSH @ ARI",
-     "ask": null
-    },
-    {
      "kind": "rec yds",
-     "line": 62.5,
+     "line": 61.5,
      "player": "Trey McBride",
      "pos": "TE",
      "team": "ARI",
@@ -3151,12 +3678,53 @@
      "games": 11,
      "over": 5,
      "avg": 62.6,
-     "chance": 0.502,
+     "chance": 0.518,
+     "game": "WSH @ ARI",
+     "ask": null
+    },
+    {
+     "kind": "pass yds",
+     "line": 221.5,
+     "player": "Jayden Daniels",
+     "pos": "QB",
+     "team": "WSH",
+     "teammatesOut": [],
+     "lift": 1.0,
+     "games": 8,
+     "over": 4,
+     "avg": 223.5,
+     "chance": 0.511,
      "game": "WSH @ ARI",
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Jon Gaines II",
+     "team": "ARI",
+     "pos": "G",
+     "status": "Out"
+    },
+    {
+     "name": "Hunter Long",
+     "team": "ARI",
+     "pos": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Carson Beck",
+     "team": "ARI",
+     "pos": "QB",
+     "status": "Out"
+    },
+    {
+     "name": "Amik Robertson",
+     "team": "WSH",
+     "pos": "CB",
+     "status": "Out"
+    }
+   ]
   },
   {
    "gid": "401873091",
@@ -3198,7 +3766,7 @@
    "props": [
     {
      "kind": "rec yds",
-     "line": 96.5,
+     "line": 95.5,
      "player": "Jaxon Smith-Njigba",
      "pos": "WR",
      "team": "SEA",
@@ -3207,7 +3775,7 @@
      "games": 10,
      "over": 8,
      "avg": 120.7,
-     "chance": 0.728,
+     "chance": 0.737,
      "game": "SEA @ SF",
      "ask": null
     },
@@ -3242,7 +3810,51 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Dre Greenlaw",
+     "team": "SF",
+     "pos": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Jordan Watkins",
+     "team": "SF",
+     "pos": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "Mike Evans",
+     "team": "SF",
+     "pos": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Brock Purdy",
+     "team": "SF",
+     "pos": "QB",
+     "status": "Out"
+    },
+    {
+     "name": "Jarran Reed",
+     "team": "SEA",
+     "pos": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Quenton Nelson",
+     "team": "SEA",
+     "pos": "G",
+     "status": "Out"
+    },
+    {
+     "name": "Abraham Lucas",
+     "team": "SEA",
+     "pos": "OT",
+     "status": "Out"
+    }
+   ]
   },
   {
    "gid": "401873086",
@@ -3328,7 +3940,45 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Austin Barber",
+     "team": "CLE",
+     "pos": "OT",
+     "status": "Questionable"
+    },
+    {
+     "name": "Derek Barnett",
+     "team": "CLE",
+     "pos": "DE",
+     "status": "Out"
+    },
+    {
+     "name": "Denzel Boston",
+     "team": "CLE",
+     "pos": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Darrell Luter Jr.",
+     "team": "LV",
+     "pos": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Patrick Johnson",
+     "team": "LV",
+     "pos": "DE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Adam Butler",
+     "team": "LV",
+     "pos": "DT",
+     "status": "Out"
+    }
+   ]
   },
   {
    "gid": "401873094",
@@ -3413,7 +4063,51 @@
      "ask": null
     }
    ],
-   "kalshi": []
+   "kalshi": [],
+   "injuries": [
+    {
+     "name": "Antoine Winfield Jr.",
+     "team": "TB",
+     "pos": "S",
+     "status": "Out"
+    },
+    {
+     "name": "Tez Johnson",
+     "team": "TB",
+     "pos": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "SirVocea Dennis",
+     "team": "TB",
+     "pos": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Patrick Jones II",
+     "team": "CAR",
+     "pos": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Feleipe Franks",
+     "team": "CAR",
+     "pos": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Bobby Okereke",
+     "team": "CAR",
+     "pos": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Jackson Kuwatch",
+     "team": "CAR",
+     "pos": "LB",
+     "status": "Questionable"
+    }
+   ]
   }
  ]
 }

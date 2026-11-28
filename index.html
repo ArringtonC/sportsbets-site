@@ -341,6 +341,7 @@
   .confwarn { display: inline-block; font-size: 10px; font-weight: 800; padding: 1px 7px;
               border-radius: 8px; margin-left: 4px; background: #fff4e5; color: #9a5b00; }
   .outline { margin: 0; padding: 4px 16px 8px; font-size: 12px; color: var(--ink); }
+  .injline { padding: 10px 16px; line-height: 1.9; border-bottom: 1px solid var(--line); }
   .confnote { margin: 10px 0 0; padding: 9px 11px; background: #fff4e5; border-radius: 5px;
               font-size: 12px; color: #6b4300; line-height: 1.5; }
   .paybox { margin-top: 12px; padding-top: 10px; border-top: 2px solid var(--ink); }
@@ -886,6 +887,16 @@ function renderSlipInto(box) {
 }
 
 // One card per game: winner, ratings, best pick, best props, each with a checkbox for the slip.
+// Who is hurt in this game, worst first. Questionable players may still play.
+function injLine(list) {
+  if (!list?.length) return '';
+  const rank = { Out: 0, Doubtful: 1, Questionable: 2 };
+  const tag = { Out: 'bad', Doubtful: 'bad', Questionable: 'meh' };
+  return `<p class="outline injline"><b>Injuries:</b> ${list.slice().sort((a, b) => rank[a.status] - rank[b.status])
+    .map((o) => `${esc(o.name)} <span class="dim">${esc(o.team)} ${esc(o.pos)}</span> <span class="tag ${tag[o.status] || 'meh'}">${esc(o.status)}</span>`)
+    .join(' &middot; ')}</p>`;
+}
+
 function matchupCards(list, stake, note) {
   return !list.length ? '' : `<h4 class="grouphead">Game by game</h4>
     ${list.map((m) => {
@@ -904,6 +915,7 @@ function matchupCards(list, stake, note) {
         <table class="ladder bt"><thead><tr>
           <th>Team</th><th>Wins</th><th>Offense rating</th><th>Defense rating</th><th>Odds</th>
         </tr></thead><tbody>${row(m.away)}${row(m.home)}</tbody></table>
+        ${injLine(m.injuries)}
         <div class="pbody">
           <p>${tpick(m.gid + ':ml', pk.abbr + ' to win ' + fmtAmerican(pk.ml), toDecimal(pk.ml), pk.fair, m.gid)}<b>Best pick:</b> ${esc(pk.abbr)} to win ${fmtAmerican(pk.ml)} &middot; wins ${pct(pk.fair)}
             &middot; $${stake} pays <span class="green">${money(stake * toDecimal(pk.ml))}</span></p>
@@ -1062,7 +1074,7 @@ async function renderToday() {
           const outs = (d.injuries || {})[game] || [];
           return `
           <div class="gamehead">${esc(game)}</div>
-          ${outs.length ? `<p class="outline"><b>Out tonight:</b> ${outs.map((o) =>
+          ${outs.length ? `<p class="outline"><b>Injuries:</b> ${outs.map((o) =>
             `${esc(o.name)} <span class="dim">${esc(o.team)} ${esc(o.pos)}${o.status !== 'Out' ? ' · ' + esc(o.status.toLowerCase()) : ''}</span>`).join(', ')}</p>` : ''}
           <table class="ladder bt"><thead><tr>
             <th>Player</th><th>Stat</th><th>Line</th>
