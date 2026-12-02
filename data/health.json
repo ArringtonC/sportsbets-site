@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-28T08:55",
+ "asOf": "2026-12-01T18:56",
  "checks": [
   {
    "area": "college",
@@ -119,31 +119,31 @@
    "area": "college",
    "name": "odds on games",
    "status": "ok",
-   "detail": "53 of 53 games priced"
+   "detail": "10 of 10 games priced"
   },
   {
    "area": "college",
    "name": "team ratings",
    "status": "ok",
-   "detail": "53 of 53 game cards rated"
+   "detail": "10 of 10 game cards rated"
   },
   {
    "area": "college",
    "name": "Kalshi props",
    "status": "ok",
-   "detail": "41 of 53 games have a priced prop"
+   "detail": "2 of 10 games have a priced prop"
   },
   {
    "area": "college",
    "name": "past weeks graded",
    "status": "ok",
-   "detail": "graded through week 12"
+   "detail": "graded through week 13"
   },
   {
    "area": "college",
    "name": "injury notes (hand-written)",
    "status": "warn",
-   "detail": "last updated 2026-10-31, 28 days ago"
+   "detail": "last updated 2026-10-31, 31 days ago"
   },
   {
    "area": "nfl",
@@ -161,7 +161,7 @@
    "area": "nfl",
    "name": "Kalshi prop prices",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "3.4 days old"
   }
  ]
 }
