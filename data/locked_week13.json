@@ -1,0 +1,291 @@
+{
+ "season": 2026,
+ "week": 13,
+ "lockedAt": "2026-12-02T00:57:50+00:00",
+ "kickoff": "2026-12-04T01:15Z",
+ "parlays": {
+  "2": {
+   "legs": [
+    {
+     "gameId": "401873103",
+     "team": "Broncos",
+     "abbr": "DEN",
+     "opp": "MIA",
+     "side": "home",
+     "ml": -1540,
+     "fair": 0.9019842218503468
+    },
+    {
+     "gameId": "401873105",
+     "team": "Bills",
+     "abbr": "BUF",
+     "opp": "NE",
+     "side": "away",
+     "ml": -506,
+     "fair": 0.8029447725085195
+    }
+   ],
+   "decimal": 1.2753965402186744,
+   "american": -363,
+   "prob": 0.7242435158199007
+  },
+  "3": {
+   "legs": [
+    {
+     "gameId": "401873103",
+     "team": "Broncos",
+     "abbr": "DEN",
+     "opp": "MIA",
+     "side": "home",
+     "ml": -1540,
+     "fair": 0.9019842218503468
+    },
+    {
+     "gameId": "401873105",
+     "team": "Bills",
+     "abbr": "BUF",
+     "opp": "NE",
+     "side": "away",
+     "ml": -506,
+     "fair": 0.8029447725085195
+    },
+    {
+     "gameId": "401873101",
+     "team": "Buccaneers",
+     "abbr": "TB",
+     "opp": "LAC",
+     "side": "home",
+     "ml": -379,
+     "fair": 0.7603550147839444
+    }
+   ],
+   "decimal": 1.6119127777433906,
+   "american": -163,
+   "prob": 0.5506821891784164
+  },
+  "4": {
+   "legs": [
+    {
+     "gameId": "401873103",
+     "team": "Broncos",
+     "abbr": "DEN",
+     "opp": "MIA",
+     "side": "home",
+     "ml": -1540,
+     "fair": 0.9019842218503468
+    },
+    {
+     "gameId": "401873105",
+     "team": "Bills",
+     "abbr": "BUF",
+     "opp": "NE",
+     "side": "away",
+     "ml": -506,
+     "fair": 0.8029447725085195
+    },
+    {
+     "gameId": "401873101",
+     "team": "Buccaneers",
+     "abbr": "TB",
+     "opp": "LAC",
+     "side": "home",
+     "ml": -379,
+     "fair": 0.7603550147839444
+    },
+    {
+     "gameId": "401873097",
+     "team": "Bengals",
+     "abbr": "CIN",
+     "opp": "CLE",
+     "side": "away",
+     "ml": -306,
+     "fair": 0.7245478106300121
+    }
+   ],
+   "decimal": 2.1386816593588778,
+   "american": 114,
+   "prob": 0.3989955745221637
+  },
+  "5": {
+   "legs": [
+    {
+     "gameId": "401873103",
+     "team": "Broncos",
+     "abbr": "DEN",
+     "opp": "MIA",
+     "side": "home",
+     "ml": -1540,
+     "fair": 0.9019842218503468
+    },
+    {
+     "gameId": "401873105",
+     "team": "Bills",
+     "abbr": "BUF",
+     "opp": "NE",
+     "side": "away",
+     "ml": -506,
+     "fair": 0.8029447725085195
+    },
+    {
+     "gameId": "401873101",
+     "team": "Buccaneers",
+     "abbr": "TB",
+     "opp": "LAC",
+     "side": "home",
+     "ml": -379,
+     "fair": 0.7603550147839444
+    },
+    {
+     "gameId": "401873097",
+     "team": "Bengals",
+     "abbr": "CIN",
+     "opp": "CLE",
+     "side": "away",
+     "ml": -306,
+     "fair": 0.7245478106300121
+    },
+    {
+     "gameId": "401873108",
+     "team": "Seahawks",
+     "abbr": "SEA",
+     "opp": "DAL",
+     "side": "home",
+     "ml": -299,
+     "fair": 0.7199154832686354
+    }
+   ],
+   "decimal": 2.8539598063016465,
+   "american": 185,
+   "prob": 0.28724309185417035
+  }
+ },
+ "slip": [],
+ "singles": [
+  {
+   "gameId": "401873103",
+   "team": "Broncos",
+   "abbr": "DEN",
+   "opp": "MIA",
+   "side": "home",
+   "ml": -1540,
+   "fair": 0.9019842218503468
+  },
+  {
+   "gameId": "401873105",
+   "team": "Bills",
+   "abbr": "BUF",
+   "opp": "NE",
+   "side": "away",
+   "ml": -506,
+   "fair": 0.8029447725085195
+  },
+  {
+   "gameId": "401873101",
+   "team": "Buccaneers",
+   "abbr": "TB",
+   "opp": "LAC",
+   "side": "home",
+   "ml": -379,
+   "fair": 0.7603550147839444
+  },
+  {
+   "gameId": "401873097",
+   "team": "Bengals",
+   "abbr": "CIN",
+   "opp": "CLE",
+   "side": "away",
+   "ml": -306,
+   "fair": 0.7245478106300121
+  },
+  {
+   "gameId": "401873108",
+   "team": "Seahawks",
+   "abbr": "SEA",
+   "opp": "DAL",
+   "side": "home",
+   "ml": -299,
+   "fair": 0.7199154832686354
+  },
+  {
+   "gameId": "401873099",
+   "team": "Packers",
+   "abbr": "GB",
+   "opp": "NO",
+   "side": "away",
+   "ml": -296,
+   "fair": 0.7182216656230431
+  },
+  {
+   "gameId": "401873095",
+   "team": "49ers",
+   "abbr": "SF",
+   "opp": "NYG",
+   "side": "away",
+   "ml": -289,
+   "fair": 0.713979000617629
+  },
+  {
+   "gameId": "401873106",
+   "team": "Vikings",
+   "abbr": "MIN",
+   "opp": "CAR",
+   "side": "home",
+   "ml": -280,
+   "fair": 0.7085889570552146
+  },
+  {
+   "gameId": "401873098",
+   "team": "Lions",
+   "abbr": "DET",
+   "opp": "ATL",
+   "side": "away",
+   "ml": -264,
+   "fair": 0.696221124315663
+  },
+  {
+   "gameId": "401873102",
+   "team": "Commanders",
+   "abbr": "WSH",
+   "opp": "TEN",
+   "side": "away",
+   "ml": -257,
+   "fair": 0.6919333126229678
+  },
+  {
+   "gameId": "401873104",
+   "team": "Eagles",
+   "abbr": "PHI",
+   "opp": "ARI",
+   "side": "away",
+   "ml": -211,
+   "fair": 0.6518760634010925
+  },
+  {
+   "gameId": "401873100",
+   "team": "Bears",
+   "abbr": "CHI",
+   "opp": "JAX",
+   "side": "home",
+   "ml": -192,
+   "fair": 0.6318337704256606
+  },
+  {
+   "gameId": "401873107",
+   "team": "Texans",
+   "abbr": "HOU",
+   "opp": "PIT",
+   "side": "away",
+   "ml": -137,
+   "fair": 0.5564206704224298
+  },
+  {
+   "gameId": "401873096",
+   "team": "Chiefs",
+   "abbr": "KC",
+   "opp": "LAR",
+   "side": "away",
+   "ml": -128,
+   "fair": 0.5386856587892521
+  }
+ ]
+}
