@@ -1,4 +1,5 @@
 {
+ "league": "NBA",
  "date": "2026-12-05",
  "label": "Sat Dec 5",
  "games": [
@@ -19,7 +20,8 @@
     "name": "Pistons",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
     "record": "14-7",
-    "rank": null
+    "rank": null,
+    "last5": "4-1"
    },
    "away": {
     "id": "2",
@@ -27,7 +29,8 @@
     "name": "Celtics",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
     "record": "14-8",
-    "rank": null
+    "rank": null,
+    "last5": "3-2"
    },
    "spread": 5.5,
    "spreadDetails": "BOS -5.5",
@@ -53,7 +56,8 @@
     "name": "Trail Blazers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
     "record": "15-7",
-    "rank": null
+    "rank": null,
+    "last5": "4-1"
    },
    "away": {
     "id": "29",
@@ -61,7 +65,8 @@
     "name": "Grizzlies",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
     "record": "15-8",
-    "rank": null
+    "rank": null,
+    "last5": "2-3"
    },
    "spread": -4.5,
    "spreadDetails": "POR -4.5",
@@ -88,7 +93,8 @@
     "name": "Rockets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
     "record": "17-5",
-    "rank": null
+    "rank": null,
+    "last5": "5-0"
    },
    "away": {
     "id": "21",
@@ -96,7 +102,8 @@
     "name": "Suns",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
     "record": "10-11",
-    "rank": null
+    "rank": null,
+    "last5": "1-4"
    },
    "spread": -9.5,
    "spreadDetails": "HOU -9.5",
@@ -125,7 +132,8 @@
     "name": "Jazz",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
     "record": "5-18",
-    "rank": null
+    "rank": null,
+    "last5": "2-3"
    },
    "away": {
     "id": "15",
@@ -133,7 +141,8 @@
     "name": "Bucks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
     "record": "5-18",
-    "rank": null
+    "rank": null,
+    "last5": "3-2"
    },
    "spread": -3.5,
    "spreadDetails": "UTAH -3.5",
@@ -159,7 +168,8 @@
     "name": "Cavaliers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
     "record": "10-12",
-    "rank": null
+    "rank": null,
+    "last5": "1-4"
    },
    "away": {
     "id": "19",
@@ -167,7 +177,8 @@
     "name": "Magic",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
     "record": "10-10",
-    "rank": null
+    "rank": null,
+    "last5": "3-2"
    },
    "spread": -3.5,
    "spreadDetails": "CLE -3.5",
@@ -193,7 +204,8 @@
     "name": "Knicks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
     "record": "12-10",
-    "rank": null
+    "rank": null,
+    "last5": "1-4"
    },
    "away": {
     "id": "27",
@@ -201,7 +213,8 @@
     "name": "Wizards",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
     "record": "7-15",
-    "rank": null
+    "rank": null,
+    "last5": "1-4"
    },
    "spread": -12.5,
    "spreadDetails": "NY -12.5",
@@ -228,7 +241,8 @@
     "name": "Timberwolves",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
     "record": "17-6",
-    "rank": null
+    "rank": null,
+    "last5": "4-1"
    },
    "away": {
     "id": "12",
@@ -236,7 +250,8 @@
     "name": "Clippers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
     "record": "5-16",
-    "rank": null
+    "rank": null,
+    "last5": "1-4"
    },
    "spread": -7.5,
    "spreadDetails": "MIN -7.5",
@@ -265,7 +280,8 @@
     "name": "Thunder",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
     "record": "11-11",
-    "rank": null
+    "rank": null,
+    "last5": "1-4"
    },
    "away": {
     "id": "13",
@@ -273,7 +289,8 @@
     "name": "Lakers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
     "record": "17-5",
-    "rank": null
+    "rank": null,
+    "last5": "3-2"
    },
    "spread": 2.5,
    "spreadDetails": "LAL -2.5",
@@ -297,7 +314,8 @@
     "name": "Nuggets",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
     "record": "11-9",
-    "rank": null
+    "rank": null,
+    "last5": "1-4"
    },
    "away": {
     "id": "23",
@@ -305,7 +323,8 @@
     "name": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
     "record": "2-19",
-    "rank": null
+    "rank": null,
+    "last5": "0-5"
    },
    "spread": -14.5,
    "spreadDetails": "DEN -14.5",
@@ -332,7 +351,8 @@
     "off": 38,
     "def": 97,
     "ptsFor": 111.47619,
-    "ptsAgainst": 105.57143
+    "ptsAgainst": 105.57143,
+    "last5": "4-1"
    },
    "away": {
     "abbr": "BOS",
@@ -344,7 +364,8 @@
     "off": 34,
     "def": 100,
     "ptsFor": 111.045456,
-    "ptsAgainst": 102.954544
+    "ptsAgainst": 102.954544,
+    "last5": "3-2"
    },
    "winner": "BOS",
    "winChance": 0.6582776333039609,
@@ -355,6 +376,18 @@
    },
    "props": [],
    "kalshi": [
+    {
+     "title": "John Collins: 2+ rebounds",
+     "yes_ask": 0.96,
+     "kind": "rebounds",
+     "ticker": "KXNBAREB-26DEC05BOSDET-DETJCOLLINS20-2",
+     "game": "KXNBAREB-26DEC05BOSDET",
+     "kickoff": "2026-12-06T00:30Z",
+     "espn_teams": [
+      "8",
+      "2"
+     ]
+    },
     {
      "title": "Mitchell Robinson: 2+ rebounds",
      "yes_ask": 0.96,
@@ -368,23 +401,11 @@
      ]
     },
     {
-     "title": "Paul George: 2+ rebounds",
-     "yes_ask": 0.95,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC05BOSDET-BOSPGEORGE13-2",
-     "game": "KXNBAREB-26DEC05BOSDET",
-     "kickoff": "2026-12-06T00:30Z",
-     "espn_teams": [
-      "8",
-      "2"
-     ]
-    },
-    {
-     "title": "Over 180.5 points",
-     "yes_ask": 0.95,
-     "kind": "total",
-     "ticker": "KXNBATOTAL-26DEC05BOSDET-181",
-     "game": "KXNBATOTAL-26DEC05BOSDET",
+     "title": "Daniss Jenkins: 2+ assists",
+     "yes_ask": 0.96,
+     "kind": "assists",
+     "ticker": "KXNBAAST-26DEC05BOSDET-DETDJENKINS24-2",
+     "game": "KXNBAAST-26DEC05BOSDET",
      "kickoff": "2026-12-06T00:30Z",
      "espn_teams": [
       "8",
@@ -392,7 +413,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": 5.5,
+    "homeOdds": -109.0,
+    "awayOdds": -111.0,
+    "book": "DraftKings"
+   },
    "ourMargin": -1.1
   },
   {
@@ -411,7 +437,8 @@
     "off": 76,
     "def": 76,
     "ptsFor": 116.0,
-    "ptsAgainst": 109.63636
+    "ptsAgainst": 109.63636,
+    "last5": "4-1"
    },
    "away": {
     "abbr": "MEM",
@@ -423,7 +450,8 @@
     "off": 83,
     "def": 79,
     "ptsFor": 116.347824,
-    "ptsAgainst": 109.347824
+    "ptsAgainst": 109.347824,
+    "last5": "2-3"
    },
    "winner": "POR",
    "winChance": 0.617381798305548,
@@ -435,8 +463,20 @@
    "props": [],
    "kalshi": [
     {
+     "title": "Cam Spencer: 2+ assists",
+     "yes_ask": 0.96,
+     "kind": "assists",
+     "ticker": "KXNBAAST-26DEC05MEMPOR-MEMCSPENCER24-2",
+     "game": "KXNBAAST-26DEC05MEMPOR",
+     "kickoff": "2026-12-06T03:00Z",
+     "espn_teams": [
+      "22",
+      "29"
+     ]
+    },
+    {
      "title": "Toumani Camara: 2+ rebounds",
-     "yes_ask": 0.95,
+     "yes_ask": 0.94,
      "kind": "rebounds",
      "ticker": "KXNBAREB-26DEC05MEMPOR-PORTCAMARA33-2",
      "game": "KXNBAREB-26DEC05MEMPOR",
@@ -457,21 +497,14 @@
       "22",
       "29"
      ]
-    },
-    {
-     "title": "Deni Avdija: 4+ rebounds",
-     "yes_ask": 0.92,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC05MEMPOR-PORDAVDIJA8-4",
-     "game": "KXNBAREB-26DEC05MEMPOR",
-     "kickoff": "2026-12-06T03:00Z",
-     "espn_teams": [
-      "22",
-      "29"
-     ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -4.5,
+    "homeOdds": -102.0,
+    "awayOdds": -118.0,
+    "book": "DraftKings"
+   },
    "ourMargin": -0.3
   },
   {
@@ -490,7 +523,8 @@
     "off": 97,
     "def": 83,
     "ptsFor": 118.27273,
-    "ptsAgainst": 109.09091
+    "ptsAgainst": 109.09091,
+    "last5": "5-0"
    },
    "away": {
     "abbr": "PHX",
@@ -502,7 +536,8 @@
     "off": 48,
     "def": 41,
     "ptsFor": 112.333336,
-    "ptsAgainst": 113.61905
+    "ptsAgainst": 113.61905,
+    "last5": "1-4"
    },
    "winner": "HOU",
    "winChance": 0.7667734640030155,
@@ -526,7 +561,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -9.5,
+    "homeOdds": -108.0,
+    "awayOdds": -112.0,
+    "book": "DraftKings"
+   },
    "ourMargin": 5.2
   },
   {
@@ -545,7 +585,8 @@
     "off": 10,
     "def": 34,
     "ptsFor": 108.304344,
-    "ptsAgainst": 115.0
+    "ptsAgainst": 115.0,
+    "last5": "2-3"
    },
    "away": {
     "abbr": "MIL",
@@ -557,7 +598,8 @@
     "off": 24,
     "def": 10,
     "ptsFor": 110.21739,
-    "ptsAgainst": 118.95652
+    "ptsAgainst": 118.95652,
+    "last5": "3-2"
    },
    "winner": "UTAH",
    "winChance": 0.5713889081696397,
@@ -568,7 +610,12 @@
    },
    "props": [],
    "kalshi": [],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -3.5,
+    "homeOdds": -105.0,
+    "awayOdds": -115.0,
+    "book": "DraftKings"
+   },
    "ourMargin": 1.0
   },
   {
@@ -587,7 +634,8 @@
     "off": 86,
     "def": 21,
     "ptsFor": 116.90909,
-    "ptsAgainst": 117.045456
+    "ptsAgainst": 117.045456,
+    "last5": "1-4"
    },
    "away": {
     "abbr": "ORL",
@@ -599,7 +647,8 @@
     "off": 7,
     "def": 72,
     "ptsFor": 107.7,
-    "ptsAgainst": 109.9
+    "ptsAgainst": 109.9,
+    "last5": "3-2"
    },
    "winner": "CLE",
    "winChance": 0.5731497418244406,
@@ -623,7 +672,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -3.5,
+    "homeOdds": -105.0,
+    "awayOdds": -115.0,
+    "book": "DraftKings"
+   },
    "ourMargin": 1.0
   },
   {
@@ -642,7 +696,8 @@
     "off": 14,
     "def": 93,
     "ptsFor": 109.36364,
-    "ptsAgainst": 106.09091
+    "ptsAgainst": 106.09091,
+    "last5": "1-4"
    },
    "away": {
     "abbr": "WSH",
@@ -654,7 +709,8 @@
     "off": 21,
     "def": 24,
     "ptsFor": 109.86364,
-    "ptsAgainst": 116.545456
+    "ptsAgainst": 116.545456,
+    "last5": "1-4"
    },
    "winner": "NY",
    "winChance": 0.7960637510301575,
@@ -678,7 +734,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -12.5,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
+    "book": "DraftKings"
+   },
    "ourMargin": 5.0
   },
   {
@@ -697,7 +758,8 @@
     "off": 79,
     "def": 90,
     "ptsFor": 116.08696,
-    "ptsAgainst": 106.434784
+    "ptsAgainst": 106.434784,
+    "last5": "4-1"
    },
    "away": {
     "abbr": "LAC",
@@ -709,7 +771,8 @@
     "off": 17,
     "def": 28,
     "ptsFor": 109.57143,
-    "ptsAgainst": 115.38095
+    "ptsAgainst": 115.38095,
+    "last5": "1-4"
    },
    "winner": "MIN",
    "winChance": 0.7125755600331872,
@@ -733,7 +796,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -7.5,
+    "homeOdds": -115.0,
+    "awayOdds": -105.0,
+    "book": "DraftKings"
+   },
    "ourMargin": 7.7
   },
   {
@@ -752,7 +820,8 @@
     "off": 55,
     "def": 66,
     "ptsFor": 112.63636,
-    "ptsAgainst": 110.72727
+    "ptsAgainst": 110.72727,
+    "last5": "1-4"
    },
    "away": {
     "abbr": "LAL",
@@ -764,7 +833,8 @@
     "off": 90,
     "def": 52,
     "ptsFor": 117.36364,
-    "ptsAgainst": 111.63636
+    "ptsAgainst": 111.63636,
+    "last5": "3-2"
    },
    "winner": "LAL",
    "winChance": 0.5533686601059804,
@@ -788,7 +858,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": 2.5,
+    "homeOdds": -115.0,
+    "awayOdds": -105.0,
+    "book": "DraftKings"
+   },
    "ourMargin": -1.9
   },
   {
@@ -807,7 +882,8 @@
     "off": 62,
     "def": 31,
     "ptsFor": 114.15,
-    "ptsAgainst": 115.2
+    "ptsAgainst": 115.2,
+    "last5": "1-4"
    },
    "away": {
     "abbr": "SAC",
@@ -819,7 +895,8 @@
     "off": 3,
     "def": 7,
     "ptsFor": 106.190475,
-    "ptsAgainst": 119.190475
+    "ptsAgainst": 119.190475,
+    "last5": "0-5"
    },
    "winner": "DEN",
    "winChance": 0.8530528679457121,
@@ -830,7 +907,12 @@
    },
    "props": [],
    "kalshi": [],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -14.5,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
+    "book": "DraftKings"
+   },
    "ourMargin": 6.0
   }
  ]

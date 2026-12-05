@@ -479,6 +479,7 @@
   <button class="tab" data-view="parlays">Parlays</button>
   <button class="tab" data-view="college">College</button>
   <button class="tab" data-view="nba">NBA</button>
+  <button class="tab" data-view="cbb">College Hoops</button>
   <button class="tab" data-view="bots">Bots</button>
   <button class="tab" data-view="bands">Bands</button>
   <button class="tab" data-view="stats">Stats</button>
@@ -506,6 +507,7 @@
 <div class="wrap todaywrap" id="view-college" hidden><aside class="rail tslip"></aside><main id="college"></main></div>
 <div class="wrap solo" id="view-bots" hidden><main id="bots"></main></div>
 <div class="wrap todaywrap" id="view-nba" hidden><aside class="rail tslip"></aside><main id="nba"></main></div>
+<div class="wrap todaywrap" id="view-cbb" hidden><aside class="rail tslip"></aside><main id="cbb"></main></div>
 <div class="wrap solo" id="view-bands" hidden><main id="bands"></main></div>
 <div class="wrap solo" id="view-stats" hidden><main id="stats"></main></div>
 <div class="wrap solo" id="view-matchup" hidden><main id="matchup"></main></div>
@@ -550,8 +552,9 @@ function togglePick(game, side) {
     // Store the de-vigged probability now, while both sides' prices are in hand.
     // On its own a single price tells you nothing: impliedProb * decimal is always 1.
     const fair = devig(game.mlHome, game.mlAway);
-    const wk = (state.view === 'college' && collegeData)
-      ? 'C' + collegeData.week : state.week;
+    const B = BOARDS[state.view];
+    // Football boards are weekly; basketball boards are daily, so they use the game's local date.
+    const wk = B?.data ? B.tag + (B.data.week ?? new Date(game.date).toLocaleDateString('en-CA')) : state.week;
     slip.push({
       key, gameId: game.id, week: wk, side, date: game.date,
       team: team.name, abbr: team.abbr, logo: team.logo, opp: opp.abbr,
@@ -782,9 +785,9 @@ function renderPlanner() {
   const weeks = [...byWeek].sort((a, b) => String(a[0]).localeCompare(String(b[0])))
     .map(([wk, picks]) => {
     const sub = picks.reduce((s, p) => s + p.stake, 0);
-    return `<section class="panel">
-      <h3>${String(wk).startsWith('C') ? 'College week ' + String(wk).slice(1)
-                                        : 'Week ' + wk} <span class="sub">${picks.length} pick${picks.length > 1 ? 's' : ''}
+    const lbl = { C: 'College week ', N: 'NBA ', B: 'College basketball ' }[String(wk)[0]];
+    return `<section class="panel" data-wk="${esc(wk)}">
+      <h3>${lbl ? lbl + String(wk).slice(1) : 'Week ' + wk} <span class="sub">${picks.length} pick${picks.length > 1 ? 's' : ''}
         &middot; ${money(sub)} staked</span></h3>
       <table class="plan"><tbody>
       ${picks.map((p) => `<tr>
@@ -865,7 +868,7 @@ function renderTodaySlip() {
 }
 
 function renderSlipInto(box) {
-  const stake = state.view === 'college' ? collegeStake : todayStake;
+  const stake = BOARDS[state.view]?.stake ?? todayStake;
   const legs = [...todayPicked].map((k) => todaySel[k]).filter(Boolean);
   box.classList.toggle('has', legs.length > 0);   // phones: the slip is a bottom bar, shown only with legs
   if (!legs.length) {
@@ -1921,14 +1924,21 @@ async function renderStats() {
 // ------------------------------------------------------------ college
 // Same math as the pro side. Kept on its own page because the prices live in
 // a different world: college favorites are much bigger, and much shorter.
-let collegeData = null;
-let collegeSize = 3;
-let collegeStake = 100;
-let splitBudget = 10;
+// One page layout, three boards. Each keeps its own data, stake, parlay size and budget.
+// tag: the slip's week prefix. bt: the basketball backtest (graded record).
+const BOARDS = {
+  college: { url: 'data/cfb_upcoming.json', tag: 'C', title: 'College Football',
+             data: null, size: 3, stake: 100, budget: 10 },
+  nba: { url: 'data/nba_today.json', tag: 'N', title: 'NBA', bt: 'data/nba_backtest.json',
+         data: null, size: 3, stake: 100, budget: 10 },
+  cbb: { url: 'data/cbb_today.json', tag: 'B', title: 'College Basketball', bt: 'data/cbb_backtest.json',
+         data: null, size: 3, stake: 100, budget: 10 },
+};
 let cfbNotes = {};
 // Last-5 record and any injury note for a team, as small inline tags.
+// Notes are football only: "Georgia" is a basketball team too.
 const teamTags = (t) => `${t.last5 ? `<span class="dim">last 5: ${esc(t.last5)}</span>` : ''}
-  ${cfbNotes[t.name] ? `<span class="${cfbNotes[t.name].risk ? 'confwarn' : 'conftag'}"
+  ${state.view === 'college' && cfbNotes[t.name] ? `<span class="${cfbNotes[t.name].risk ? 'confwarn' : 'conftag'}"
     title="${esc(cfbNotes[t.name].text)}">${cfbNotes[t.name].risk ? '⚠ ' : ''}${esc(cfbNotes[t.name].text)}</span>` : ''}`;
 
 // Spread one budget evenly over a list of bets. Each bet: {label, decimal, prob}.
@@ -1951,7 +1961,7 @@ function splitPlan(budget, bets) {
   };
 }
 let confStats = null;
-const bigConf = (l) => l.game.conf && l.prob >= 0.75;
+const bigConf = (l) => state.view === 'college' && l.game.conf && l.prob >= 0.75;   // a football finding
 
 // Plain payout: what you put in, what comes back, what you make, how often.
 function payoutBox(stake, decimal, prob) {
@@ -1970,25 +1980,36 @@ function payoutBox(stake, decimal, prob) {
   </div>`;
 }
 
-async function renderCollege() {
-  const box = document.getElementById('college');
-  if (!collegeData) {
+const FETCHER = { college: 'cfb_fetch.py', nba: 'nba_fetch.py', cbb: 'cbb_fetch.py' };
+
+async function renderBoard(sport) {
+  const B = BOARDS[sport];
+  const box = document.getElementById(sport);
+  if (!B.data) {
     box.innerHTML = '<div class="panel"><div class="msg">Loading…</div></div>';
     try {
-      collegeData = await (await fetch('data/cfb_upcoming.json')).json();
-      try { confStats = await (await fetch('data/conf.json')).json(); } catch { confStats = null; }
-      try { cfbNotes = (await (await fetch('data/cfb_notes.json')).json()).notes; } catch { cfbNotes = {}; }
+      B.data = await (await fetch(B.url)).json();
+      if (sport === 'college') {
+        try { confStats = await (await fetch('data/conf.json')).json(); } catch { confStats = null; }
+        try { cfbNotes = (await (await fetch('data/cfb_notes.json')).json()).notes; } catch { cfbNotes = {}; }
+      }
+      if (B.bt) { try { B.btData = await (await fetch(B.bt)).json(); } catch { B.btData = null; } }
     } catch {
-      box.innerHTML = `<div class="panel"><div class="msg">No college week yet.<br>
-        Run <code>python3 cfb_fetch.py</code>.</div></div>`;
+      box.innerHTML = `<div class="panel"><div class="msg">No ${esc(B.title)} games yet.<br>
+        Run <code>python3 ${FETCHER[sport]}</code>.</div></div>`;
       return;
     }
   }
-  const d = collegeData;
+  const d = B.data;
+  const bt = B.btData;
+  // A big slate (college basketball has 100+ games) puts the cards after the picks, not before.
+  const cards = matchupCards(d.matchups || [], B.stake, CARD_NOTE[sport]);
+  const cardsFirst = (d.matchups || []).length <= 20;
+  const sweetBand = bt?.bands?.find((b) => b.name.startsWith('favorite 60-'));
   const priced = d.games.filter((g) => g.mlHome != null && g.mlAway != null);
   // Picks only from games that have not kicked off; the cards below show everything.
   const legs = buildLegs(priced.filter((g) => new Date(g.date) > new Date()));
-  const p = bestParlay(legs, collegeSize);
+  const p = bestParlay(legs, B.size);
   const safest = legs.filter((l, i, arr) =>
     arr.findIndex((x) => x.game.id === l.game.id) === i).slice(0, 10);
 
@@ -2017,7 +2038,7 @@ async function renderCollege() {
       <th>You put in</th><th>You get back</th><th>You make</th>
     </tr></thead><tbody>
     ${rows.map((l) => {
-      const back = collegeStake * toDecimal(l.odds);
+      const back = B.stake * toDecimal(l.odds);
       return `<tr>
         <td class="l"><b>${esc(l.team.name)}</b>
           <span class="dim">${l.side === 'home' ? 'vs' : '@'} ${esc(l.opp.abbr)}</span>
@@ -2026,28 +2047,28 @@ async function renderCollege() {
           <div>${teamTags(l.team)} <span class="dim">vs</span> ${teamTags(l.opp)}</div></td>
         <td class="od">${fmtAmerican(l.odds)}</td>
         <td><b>${pct(l.prob)}</b></td>
-        <td class="dim">${money(collegeStake)}</td>
+        <td class="dim">${money(B.stake)}</td>
         <td>${money(back)}</td>
-        <td class="green"><b>+${money(back - collegeStake)}</b></td>
+        <td class="green"><b>+${money(back - B.stake)}</b></td>
       </tr>`;
     }).join('')}
     </tbody></table>`;
 
   box.innerHTML = `
     <div class="panel verdict">
-      <h3>College Football <span class="sub">${esc(d.label)} &middot;
+      <h3>${esc(B.title)} <span class="sub">${esc(d.label)} &middot;
         ${priced.length} games priced</span></h3>
-      <div class="pbody">
+      <div class="pbody">${sport !== 'college' ? hoopsVerdict(bt, cut, B.stake) : `
         <p class="big">Favorites here win ${pct(0.857)}. In the pro game it is ${pct(0.604)}.</p>
         <p>Bigger talent gaps mean bigger favorites, so the board looks nothing
         like Sunday's. The early-season "+4.5%" for favorites did not last: by
         week 8, sweet-spot favorites (−150 to −240) were 50–33 and down about 6%.</p>
         <p class="warn soft">The house takes ${pct(cut)} a game here.</p>
-        <p><a href="whiteboard.html">How the college system works, and its health &rarr;</a></p>
+        <p><a href="whiteboard.html">How the college system works, and its health &rarr;</a></p>`}
       </div>
     </div>
 
-    ${matchupCards(d.matchups || [], collegeStake, "Ratings are 0–100 from each team's rank against the other teams playing this week (100 = best). Win chance is the market's price with the house cut removed. Props are Kalshi's priced spread and total bets; Kalshi has no college player props.")}
+    ${cardsFirst ? cards : ''}
 
     ${(() => {
       const sweet = singles.filter((l) => l.odds <= -150 && l.odds >= -240)
@@ -2059,13 +2080,13 @@ async function renderCollege() {
       if (two) bets.push({ label: `2-leg: ${two.legs.map((l) => l.team.name).join(' + ')}`,
                            odds: two.american, decimal: two.decimal, prob: two.prob });
       if (!bets.length) return '';
-      const plan = splitPlan(splitBudget, bets);
+      const plan = splitPlan(B.budget, bets);
       return `<section class="panel">
         <h3>Split My Money <span class="sub">same amount on every pick below</span></h3>
         <div class="pbody">
           <label class="stake">My budget today
             <span class="dollar">$</span>
-            <input id="cbudget" type="number" min="1" step="5" value="${splitBudget}">
+            <input id="${sport}-budget" type="number" min="1" step="5" value="${B.budget}">
           </label>
         </div>
         <table class="ladder bt"><thead><tr>
@@ -2078,19 +2099,21 @@ async function renderCollege() {
           <td class="green">${money(plan.stake * b.decimal)}</td>
         </tr>`).join('')}</tbody></table>
         <div class="paybox">
-          <div class="payrow"><span>You put in</span><b>${money(splitBudget)}</b></div>
+          <div class="payrow"><span>You put in</span><b>${money(B.budget)}</b></div>
           <div class="payrow"><span>If every bet wins</span><b class="green">${money(plan.best)}</b></div>
           <div class="payrow"><span>If every bet loses</span><b class="red">${money(0)}</b></div>
           <div class="payrow big"><span>Chance you end the day ahead</span><b>${pct(plan.ahead)}</b></div>
           <p class="warn soft">On average this comes back as ${money(plan.avg)}. The
-            ${money(splitBudget - plan.avg)} gap is the book's cut. This season these
-            sweet-spot picks went 50–33 and lost about 6%.</p>
+            ${money(B.budget - plan.avg)} gap is the book's cut. ${sport === 'college'
+              ? 'This season these sweet-spot picks went 50–33 and lost about 6%.'
+              : sweetBand?.roi != null ? `In past seasons, ${sweetBand.n} favorites at 60–70% returned
+                ${(sweetBand.roi * 100).toFixed(1)}% per bet.` : ''}</p>
         </div>
       </section>`;
     })()}
 
 
-    ${confStats && confStats.conf ? `<div class="panel">
+    ${sport === 'college' && confStats && confStats.conf ? `<div class="panel">
       <h3>Conference Games <span class="sub">${confStats.games} games, weeks
         ${confStats.weeks[0]}–${confStats.weeks[1]}</span></h3>
       <table class="ladder bt"><thead><tr>
@@ -2116,7 +2139,7 @@ async function renderCollege() {
       <div class="pbody">
         <label class="stake">You put in
           <span class="dollar">$</span>
-          <input id="cstake" type="number" min="1" step="5" value="${collegeStake}">
+          <input id="${sport}-stake" type="number" min="1" step="5" value="${B.stake}">
         </label>
         <p class="warn soft">Every number on this page updates to this amount.</p>
       </div>
@@ -2126,7 +2149,7 @@ async function renderCollege() {
       <h3>Easiest Parlay <span class="sub">${esc(d.label)}</span></h3>
       <div class="pbody">
         <div class="sizes">${[2, 3, 4, 5].map((n) => `
-          <button data-csize="${n}" class="${n === collegeSize ? 'on' : ''}">${n} legs</button>`).join('')}
+          <button data-bsize="${n}" class="${n === B.size ? 'on' : ''}">${n} legs</button>`).join('')}
         </div>
         ${!p ? '<div class="msg">Not enough priced games.</div>' : `
         <div class="rank">${p.legs.map((l) => legRow(l)).join('')}</div>
@@ -2135,7 +2158,7 @@ async function renderCollege() {
             ? 'are each big favorites in conference games' : 'is a big favorite in a conference game'}.
           Temple and Georgia both lost that way on Oct 17. But tested across
           the whole season, the price already handles this. It is not a reason to skip.</p>` : ''}
-        ${payoutBox(collegeStake, p.decimal, p.prob)}`}
+        ${payoutBox(B.stake, p.decimal, p.prob)}`}
       </div>
     </div>
 
@@ -2160,6 +2183,8 @@ async function renderCollege() {
       <div class="pbody rank">${safest.map((l) => legRow(l)).join('')}</div>
     </div>
 
+    ${cardsFirst ? '' : cards}
+
     ${[...byDay].map(([day, gs], i) => `
       <section class="day">
         <h2>${esc(day)}${i === 0 && d.games[0].provider
@@ -2179,12 +2204,13 @@ async function renderBots() {
     box.innerHTML = '<div class="panel"><div class="msg">No bots yet.<br>Run <code>python3 bots.py pick</code>.</div></div>';
     return;
   }
-  const CAT = { nfl_winner: 'NFL winner', nfl_props: 'NFL props', cfb_winner: 'College winner', cfb_extras: 'College spread/total' };
+  const CAT = { nfl_winner: 'NFL winner', nfl_props: 'NFL props', cfb_winner: 'College winner', cfb_extras: 'College spread/total',
+                nba_winner: 'NBA winner', nba_props: 'NBA props', cbb_winner: 'College hoops winner', cbb_extras: 'College hoops spread/total' };
   const sign = (v) => (v >= 0 ? '+' : '−') + money(Math.abs(v));
   const status = (b) => b.status === 'open' ? '<span class="dim">open</span>'
     : b.status === 'won' ? '<b class="green">won</b>' : b.status === 'lost' ? '<b>lost</b>' : '<span class="dim">void</span>';
   box.innerHTML = `<div class="panel verdict"><h3>Bot league <span class="sub">paper money only &middot; updated ${esc(new Date(d.asOf).toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' }))}</span></h3>
-    <div class="pbody"><p>Each bot starts with ${money(d.bankroll)} and bets a flat ${money(d.stake)}. Each week it takes its ${d.perCategory} best bets in each of 4 categories, by its own idea of "best". Kamari picks at random: a bot must beat Kamari before its idea means anything.</p></div></div>
+    <div class="pbody"><p>Each bot starts with ${money(d.bankroll)} and bets a flat ${money(d.stake)}. Each week it takes its ${d.perCategory} best bets in each of ${Object.keys(d.standings[0]?.byCategory || CAT).length} categories, by its own idea of "best". Kamari picks at random: a bot must beat Kamari before its idea means anything.</p></div></div>
     <section class="panel"><h3>Standings</h3><table class="ladder bt"><thead><tr>
       <th>Bot</th><th>Cash</th><th>Open</th><th>Won–lost</th><th>Profit</th><th>ROI</th></tr></thead><tbody>
       ${d.standings.map((r) => `<tr><td class="l" style="white-space:normal"><b>${esc(r.bot)}</b><div class="dim">${esc(r.idea)}</div></td>
@@ -2202,57 +2228,52 @@ async function renderBots() {
     }).join('')}`;
 }
 
-// ------------------------------------------------------------ nba
-let nbaData = null;
+// ------------------------------------------------------------ basketball
+const CARD_NOTE = {
+  college: "Ratings are 0–100 from each team's rank against the other teams playing this week (100 = best). Win chance is the market's price with the house cut removed. Props are Kalshi's priced spread and total bets; Kalshi has no college player props.",
+  nba: "Ratings are 0–100 from each team's league rank (100 = best): offense on points scored per game, defense on points allowed. Win chance is the market's price with the house cut removed. Props are Kalshi's priced player and game bets.",
+  cbb: "Ratings are 0–100 from each team's rank among all 365 Division I teams (100 = best): offense on points scored per game, defense on points allowed. Win chance is the market's price with the house cut removed. Props are Kalshi's priced spread and total bets; Kalshi has no college basketball player props.",
+};
 
-async function renderNba() {
-  const box = document.getElementById('nba');
-  if (!nbaData) {
-    try { nbaData = await (await fetch('data/nba_today.json')).json(); }
-    catch {
-      box.innerHTML = '<div class="panel"><div class="msg">No NBA games yet.<br>Run <code>python3 nba_fetch.py</code>.</div></div>';
-      return;
-    }
-  }
-  const d = nbaData;
-  box.innerHTML = `<div class="panel verdict"><h3>NBA <span class="sub">${esc(d.label)} &middot; ${d.matchups.length} games</span></h3>
-    <div class="pbody"><p>New and untested: no NBA backtest yet. Treat these as a first look.</p></div></div>
-    ${matchupCards(d.matchups, todayStake, "Ratings are 0–100 from each team's league rank (100 = best): offense on points scored per game, defense on points allowed. Win chance is the market's price with the house cut removed. Props are Kalshi's priced player and game bets.")}`;
-  wirePicks(box);
+// What the backtest says, in plain words: past seasons, then this season so far.
+function hoopsVerdict(bt, cut, stake) {
+  const f = bt?.favorite;
+  if (!f || f.roi == null) return `<p>No backtest yet. Treat these as a first look.</p>
+    <p class="warn soft">The house takes ${pct(cut)} a game here.</p>`;
+  const yr = (s) => `${s - 1}-${String(s).slice(2)}`;
+  const ts = bt.thisSeason;
+  return `<p class="big">Favorites win ${pct(f.won)}. The price said ${pct(f.priced)}.</p>
+    <p>Tested on ${f.n.toLocaleString()} games, ${yr(bt.seasons[0])} to ${yr(bt.seasons.at(-1))}.
+      Betting every favorite returned ${(f.roi * 100).toFixed(1)}% per bet${f.real ? '' : ' (not proven either way)'}.
+      The price already knows who is better. No rule here has beaten it.</p>
+    ${ts && ts.won + ts.lost ? `<p>This season the favorite is ${ts.won}–${ts.lost}.
+      ${money(stake)} on every one would be ${ts.profit >= 0 ? 'up' : 'down'} ${money(Math.abs(ts.profit * stake))}.</p>` : ''}
+    <p class="warn soft">The house takes ${pct(cut)} a game here.</p>`;
 }
 
-document.getElementById('college').addEventListener('input', (e) => {
-  if (e.target.id === 'cbudget') {
+for (const sport of Object.keys(BOARDS)) {
+  const main = document.getElementById(sport);
+  // Re-render, then put the cursor back in the box being typed in.
+  // (No setSelectionRange: number inputs throw on it.)
+  const keep = (id) => renderBoard(sport).then(() => document.getElementById(id).focus());
+  main.addEventListener('input', (e) => {
     const v = Number(e.target.value);
-    if (v > 0) {
-      splitBudget = v;
-      renderCollege().then(() => {
-        const i = document.getElementById('cbudget');
-        i.focus(); i.setSelectionRange(i.value.length, i.value.length);
-      });
-    }
-    return;
-  }
-  if (e.target.id !== 'cstake') return;
-  const v = Number(e.target.value);
-  if (v > 0) {
-    collegeStake = v;
-    renderCollege().then(() => {
-      const i = document.getElementById('cstake');
-      i.focus(); i.setSelectionRange(i.value.length, i.value.length);
-    });
-  }
-});
-
-document.getElementById('college').addEventListener('click', (e) => {
-  const b = e.target.closest('button[data-csize]');
-  if (b) { collegeSize = Number(b.dataset.csize); renderCollege(); return; }
-  // Pick buttons render on these cards too, so they have to work here.
-  const pick = e.target.closest('button[data-game]');
-  if (!pick || !collegeData) return;
-  const g = collegeData.games.find((x) => x.id === pick.dataset.game);
-  if (g) { togglePick(g, pick.dataset.side); renderCollege(); }
-});
+    if (!(v > 0)) return;
+    const B = BOARDS[sport];
+    if (e.target.id === `${sport}-budget`) { B.budget = v; keep(e.target.id); }
+    if (e.target.id === `${sport}-stake`) { B.stake = v; keep(e.target.id); }
+  });
+  main.addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-bsize]');
+    if (b) { BOARDS[sport].size = Number(b.dataset.bsize); renderBoard(sport); return; }
+    // Pick buttons render on these cards too, so they have to work here.
+    const pick = e.target.closest('button[data-game]');
+    const d = BOARDS[sport].data;
+    if (!pick || !d) return;
+    const g = d.games.find((x) => x.id === pick.dataset.game);
+    if (g) { togglePick(g, pick.dataset.side); renderBoard(sport); }
+  });
+}
 
 // ------------------------------------------------------------ bands
 // A price IS a hit rate. This flow puts the two next to each other so the
@@ -2814,9 +2835,9 @@ function updatePlannerTotals() {
   document.querySelectorAll('#planner .panel > h3 .sub').forEach((el) => {
     const m = el.textContent.match(/^(\d+) pick/);
     if (!m) return;
-    const h = el.closest('.panel').querySelector('h3').textContent;
-    const coll = /College week (\d+)/.exec(h);
-    const wk = coll ? 'C' + coll[1] : Number(/Week (\d+)/.exec(h)[1]);
+    const raw = el.closest('.panel').dataset.wk;
+    if (raw === undefined) return;   // the "Your Plan" summary panel, not a week
+    const wk = /^\d+$/.test(raw) ? Number(raw) : raw;
     const sub = slip.filter((p) => p.week === wk).reduce((s, p) => s + p.stake, 0);
     el.innerHTML = `${m[1]} pick${m[1] > 1 ? 's' : ''} &middot; ${money(sub)} staked`;
   });
@@ -2835,7 +2856,7 @@ document.getElementById('rail').addEventListener('input', (e) => {
   renderLadder();
 });
 
-const VIEWS = ['today', 'scores', 'parlays', 'college', 'nba', 'bots', 'bands', 'stats', 'matchup', 'futures', 'planner', 'history'];
+const VIEWS = ['today', 'scores', 'parlays', 'college', 'nba', 'cbb', 'bots', 'bands', 'stats', 'matchup', 'futures', 'planner', 'history'];
 
 function setView(name) {
   state.view = name;
@@ -2848,14 +2869,13 @@ function setView(name) {
   }
   document.getElementById('weekbar').hidden =
     (name === 'history' || name === 'futures' || name === 'bands'
-     || name === 'college' || name === 'nba' || name === 'bots' || name === 'stats' || name === 'matchup'
+     || name in BOARDS || name === 'bots' || name === 'stats' || name === 'matchup'
      || name === 'today');
   if (name === 'planner') renderPlanner();
   if (name === 'history') renderHistory();
   if (name === 'futures') { renderFutures(); renderFuturesRail(); }
   if (name === 'bands') renderBands();
-  if (name === 'college') renderCollege();
-  if (name === 'nba') renderNba();
+  if (name in BOARDS) renderBoard(name);
   if (name === 'bots') renderBots();
   if (name === 'stats') renderStats();
   if (name === 'matchup') renderMatchup();

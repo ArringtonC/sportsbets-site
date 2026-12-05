@@ -237,7 +237,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -3.0,
+    "homeOdds": -108.0,
+    "awayOdds": -112.0,
+    "book": "DraftKings"
+   },
    "ourMargin": -2.0
   },
   {
@@ -281,7 +286,7 @@
    "kalshi": [
     {
      "title": "Over 29.5 points",
-     "yes_ask": 0.93,
+     "yes_ask": 0.92,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC05TOLBUFF-30",
      "game": "KXNCAAFTOTAL-26DEC05TOLBUFF",
@@ -292,7 +297,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": 7.5,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
+    "book": "DraftKings"
+   },
    "ourMargin": -4.8
   },
   {
@@ -347,7 +357,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -8.5,
+    "homeOdds": -105.0,
+    "awayOdds": -115.0,
+    "book": "DraftKings"
+   },
    "ourMargin": 7.8
   },
   {
@@ -389,7 +404,12 @@
    },
    "props": [],
    "kalshi": [],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -14.0,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
+    "book": "DraftKings"
+   },
    "ourMargin": 3.0
   },
   {
@@ -444,7 +464,12 @@
      ]
     }
    ],
-   "spreadBet": null,
+   "spreadBet": {
+    "home": -4.5,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
+    "book": "DraftKings"
+   },
    "ourMargin": -2.5
   }
  ]

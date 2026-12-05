@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05T09:22",
+ "asOf": "2026-12-05T09:34",
  "checks": [
   {
    "area": "college",
@@ -54,6 +54,18 @@
    "name": "nba_fetch.py self-test",
    "status": "ok",
    "detail": "nba_fetch.py: all checks passed"
+  },
+  {
+   "area": "cbb",
+   "name": "cbb_fetch.py self-test",
+   "status": "ok",
+   "detail": "cbb_fetch.py: all checks passed"
+  },
+  {
+   "area": "cbb",
+   "name": "nba_backtest.py self-test",
+   "status": "ok",
+   "detail": "nba_backtest.py: all checks passed"
   },
   {
    "area": "bots",
@@ -160,6 +172,66 @@
   {
    "area": "nfl",
    "name": "Kalshi prop prices",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nba",
+   "name": "tonight's games",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nba",
+   "name": "odds on games",
+   "status": "ok",
+   "detail": "9 of 9 games priced (run python3 nba_fetch.py)"
+  },
+  {
+   "area": "nba",
+   "name": "team ratings",
+   "status": "ok",
+   "detail": "9 of 9 game cards rated"
+  },
+  {
+   "area": "nba",
+   "name": "Kalshi props",
+   "status": "ok",
+   "detail": "7 of 9 games have a priced bet"
+  },
+  {
+   "area": "nba",
+   "name": "season graded (backtest)",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "cbb",
+   "name": "tonight's games",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "cbb",
+   "name": "odds on games",
+   "status": "ok",
+   "detail": "111 of 162 games priced (run python3 cbb_fetch.py)"
+  },
+  {
+   "area": "cbb",
+   "name": "team ratings",
+   "status": "ok",
+   "detail": "111 of 111 game cards rated"
+  },
+  {
+   "area": "cbb",
+   "name": "Kalshi props",
+   "status": "ok",
+   "detail": "68 of 111 games have a priced bet"
+  },
+  {
+   "area": "cbb",
+   "name": "season graded (backtest)",
    "status": "ok",
    "detail": "0.0 days old"
   }
