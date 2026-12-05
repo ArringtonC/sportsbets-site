@@ -1,290 +1,15 @@
 {
- "date": "2026-12-01",
- "label": "Tue Dec 1",
+ "date": "2026-12-05",
+ "label": "Sat Dec 5",
  "games": [
   {
-   "id": "401910068",
-   "date": "2026-12-02T00:00Z",
-   "name": "Indiana Pacers at Cleveland Cavaliers",
-   "venue": "Rocket Arena",
-   "city": "Cleveland, OH",
-   "broadcast": [
-    "DAZN CLE",
-    "DAZN IND"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "5",
-    "abbr": "CLE",
-    "name": "Cavaliers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-    "record": "9-11",
-    "rank": null
-   },
-   "away": {
-    "id": "11",
-    "abbr": "IND",
-    "name": "Pacers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-    "record": "6-14",
-    "rank": null
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401910069",
-   "date": "2026-12-02T00:00Z",
-   "name": "Memphis Grizzlies at Philadelphia 76ers",
-   "venue": "Xfinity Mobile Arena",
-   "city": "Philadelphia, PA",
-   "broadcast": [
-    "DAZN MEM"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "20",
-    "abbr": "PHI",
-    "name": "76ers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-    "record": "16-5",
-    "rank": null
-   },
-   "away": {
-    "id": "29",
-    "abbr": "MEM",
-    "name": "Grizzlies",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-    "record": "15-6",
-    "rank": null
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401910070",
-   "date": "2026-12-02T00:30Z",
-   "name": "Atlanta Hawks at Miami Heat",
-   "venue": "Kaseya Center",
-   "city": "Miami, FL",
-   "broadcast": [],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "14",
-    "abbr": "MIA",
-    "name": "Heat",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
-    "record": "12-7",
-    "rank": null
-   },
-   "away": {
-    "id": "1",
-    "abbr": "ATL",
-    "name": "Hawks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-    "record": "13-6",
-    "rank": null
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401910071",
-   "date": "2026-12-02T01:00Z",
-   "name": "New York Knicks at Chicago Bulls",
-   "venue": "United Center",
-   "city": "Chicago, IL",
-   "broadcast": [
-    "NBC"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "4",
-    "abbr": "CHI",
-    "name": "Bulls",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-    "record": "7-12",
-    "rank": null
-   },
-   "away": {
-    "id": "18",
-    "abbr": "NY",
-    "name": "Knicks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-    "record": "12-8",
-    "rank": null
-   },
-   "spread": 8.5,
-   "spreadDetails": "NY -8.5",
-   "total": 220.5,
-   "mlHome": 261,
-   "mlAway": -324,
-   "provider": "DraftKings"
-  },
-  {
-   "id": "401910072",
-   "date": "2026-12-02T01:30Z",
-   "name": "Toronto Raptors at Houston Rockets",
-   "venue": "Toyota Center (Houston)",
-   "city": "Houston, TX",
-   "broadcast": [],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "10",
-    "abbr": "HOU",
-    "name": "Rockets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-    "record": "16-5",
-    "rank": null
-   },
-   "away": {
-    "id": "28",
-    "abbr": "TOR",
-    "name": "Raptors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "record": "8-11",
-    "rank": null
-   },
-   "spread": -5.5,
-   "spreadDetails": "HOU -5.5",
-   "total": 215.5,
-   "mlHome": -217,
-   "mlAway": 180,
-   "provider": null
-  },
-  {
-   "id": "401910073",
-   "date": "2026-12-02T02:00Z",
-   "name": "LA Clippers at Phoenix Suns",
-   "venue": "Mortgage Matchup Center",
-   "city": "Phoenix, AZ",
-   "broadcast": [
-    "Suns Live",
-    "Arizona's Family 3TV",
-    "ClipperVision"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "21",
-    "abbr": "PHX",
-    "name": "Suns",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-    "record": "9-10",
-    "rank": null
-   },
-   "away": {
-    "id": "12",
-    "abbr": "LAC",
-    "name": "Clippers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-    "record": "4-15",
-    "rank": null
-   },
-   "spread": -6.5,
-   "spreadDetails": "PHX -6.5",
-   "total": 222.5,
-   "mlHome": -249,
-   "mlAway": 205,
-   "provider": null
-  },
-  {
-   "id": "401910075",
-   "date": "2026-12-02T03:00Z",
-   "name": "Utah Jazz at Golden State Warriors",
-   "venue": "Chase Center",
-   "city": "San Francisco, CA",
-   "broadcast": [
-    "KJZZ-TV",
-    "Jazz+"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "9",
-    "abbr": "GS",
-    "name": "Warriors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-    "record": "11-9",
-    "rank": null
-   },
-   "away": {
-    "id": "26",
-    "abbr": "UTAH",
-    "name": "Jazz",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-    "record": "4-17",
-    "rank": null
-   },
-   "spread": -4.5,
-   "spreadDetails": "GS -4.5",
-   "total": 216.5,
-   "mlHome": -191,
-   "mlAway": 160,
-   "provider": null
-  },
-  {
-   "id": "401910074",
-   "date": "2026-12-02T04:00Z",
-   "name": "Minnesota Timberwolves at Portland Trail Blazers",
-   "venue": "Moda Center",
-   "city": "Portland, OR",
-   "broadcast": [
-    "NBC",
-    "KUNP 16",
-    "BlazerVision",
-    "DAZN MIN"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "22",
-    "abbr": "POR",
-    "name": "Trail Blazers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-    "record": "14-6",
-    "rank": null
-   },
-   "away": {
-    "id": "16",
-    "abbr": "MIN",
-    "name": "Timberwolves",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-    "record": "15-6",
-    "rank": null
-   },
-   "spread": -2.5,
-   "spreadDetails": "POR -2.5",
-   "total": 217.5,
-   "mlHome": -142,
-   "mlAway": 120,
-   "provider": null
-  },
-  {
-   "id": "401910076",
-   "date": "2026-12-03T00:00Z",
-   "name": "Memphis Grizzlies at Detroit Pistons",
+   "id": "401909452",
+   "date": "2026-12-06T00:30Z",
+   "name": "Boston Celtics at Detroit Pistons",
    "venue": "Little Caesars Arena",
    "city": "Detroit, MI",
    "broadcast": [
-    "DAZN MEM"
+    "Prime Video"
    ],
    "neutral": false,
    "conf": false,
@@ -293,7 +18,41 @@
     "abbr": "DET",
     "name": "Pistons",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
-    "record": "13-7",
+    "record": "14-7",
+    "rank": null
+   },
+   "away": {
+    "id": "2",
+    "abbr": "BOS",
+    "name": "Celtics",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "record": "14-8",
+    "rank": null
+   },
+   "spread": 5.5,
+   "spreadDetails": "BOS -5.5",
+   "total": 207.5,
+   "mlHome": 181,
+   "mlAway": -218,
+   "provider": "DraftKings"
+  },
+  {
+   "id": "401909453",
+   "date": "2026-12-06T03:00Z",
+   "name": "Memphis Grizzlies at Portland Trail Blazers",
+   "venue": "Moda Center",
+   "city": "Portland, OR",
+   "broadcast": [
+    "Prime Video"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "22",
+    "abbr": "POR",
+    "name": "Trail Blazers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "record": "15-7",
     "rank": null
    },
    "away": {
@@ -301,100 +60,105 @@
     "abbr": "MEM",
     "name": "Grizzlies",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-    "record": "15-6",
+    "record": "15-8",
     "rank": null
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -4.5,
+   "spreadDetails": "POR -4.5",
+   "total": 224.5,
+   "mlHome": -180,
+   "mlAway": 151,
    "provider": null
   },
   {
-   "id": "401910077",
-   "date": "2026-12-03T00:00Z",
-   "name": "Denver Nuggets at Philadelphia 76ers",
-   "venue": "Xfinity Mobile Arena",
-   "city": "Philadelphia, PA",
+   "id": "401937096",
+   "date": "2026-12-06T20:30Z",
+   "name": "Phoenix Suns at Houston Rockets",
+   "venue": "Toyota Center (Houston)",
+   "city": "Houston, TX",
    "broadcast": [
-    "NBA TV"
+    "Arizona's Family 3TV",
+    "Suns Live"
    ],
    "neutral": false,
    "conf": false,
    "home": {
-    "id": "20",
-    "abbr": "PHI",
-    "name": "76ers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-    "record": "16-5",
+    "id": "10",
+    "abbr": "HOU",
+    "name": "Rockets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "record": "17-5",
     "rank": null
    },
    "away": {
-    "id": "7",
-    "abbr": "DEN",
-    "name": "Nuggets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-    "record": "11-8",
+    "id": "21",
+    "abbr": "PHX",
+    "name": "Suns",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "record": "10-11",
     "rank": null
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401910078",
-   "date": "2026-12-03T00:30Z",
-   "name": "Charlotte Hornets at Boston Celtics",
-   "venue": "TD Garden",
-   "city": "Boston, MA",
-   "broadcast": [],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "2",
-    "abbr": "BOS",
-    "name": "Celtics",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-    "record": "13-8",
-    "rank": null
-   },
-   "away": {
-    "id": "30",
-    "abbr": "CHA",
-    "name": "Hornets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-    "record": "5-14",
-    "rank": null
-   },
-   "spread": -13.5,
-   "spreadDetails": "BOS -13.5",
-   "total": 204.5,
-   "mlHome": -569,
-   "mlAway": 426,
+   "spread": -9.5,
+   "spreadDetails": "HOU -9.5",
+   "total": 220.5,
+   "mlHome": -395,
+   "mlAway": 312,
    "provider": "DraftKings"
   },
   {
-   "id": "401910079",
-   "date": "2026-12-03T01:00Z",
-   "name": "Orlando Magic at Dallas Mavericks",
-   "venue": "American Airlines Center",
-   "city": "Dallas, TX",
+   "id": "401937097",
+   "date": "2026-12-06T22:00Z",
+   "name": "Milwaukee Bucks at Utah Jazz",
+   "venue": "Delta Center",
+   "city": "Salt Lake City, UT",
    "broadcast": [
-    "KFAA-TV",
-    "MavsTV"
+    "KJZZ-TV",
+    "Jazz+",
+    "MyMi",
+    "Bucks App"
    ],
    "neutral": false,
    "conf": false,
    "home": {
-    "id": "6",
-    "abbr": "DAL",
-    "name": "Mavericks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-    "record": "12-8",
+    "id": "26",
+    "abbr": "UTAH",
+    "name": "Jazz",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+    "record": "5-18",
+    "rank": null
+   },
+   "away": {
+    "id": "15",
+    "abbr": "MIL",
+    "name": "Bucks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+    "record": "5-18",
+    "rank": null
+   },
+   "spread": -3.5,
+   "spreadDetails": "UTAH -3.5",
+   "total": 232.5,
+   "mlHome": -147,
+   "mlAway": 124,
+   "provider": null
+  },
+  {
+   "id": "401937098",
+   "date": "2026-12-06T23:00Z",
+   "name": "Orlando Magic at Cleveland Cavaliers",
+   "venue": "Rocket Arena",
+   "city": "Cleveland, OH",
+   "broadcast": [
+    "DAZN CLE"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "5",
+    "abbr": "CLE",
+    "name": "Cavaliers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "record": "10-12",
     "rank": null
    },
    "away": {
@@ -402,98 +166,96 @@
     "abbr": "ORL",
     "name": "Magic",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-    "record": "9-10",
+    "record": "10-10",
     "rank": null
    },
-   "spread": 1.5,
-   "spreadDetails": "ORL -1.5",
-   "total": 220.5,
-   "mlHome": -109,
-   "mlAway": -109,
+   "spread": -3.5,
+   "spreadDetails": "CLE -3.5",
+   "total": 221.5,
+   "mlHome": -148,
+   "mlAway": 125,
    "provider": null
   },
   {
-   "id": "401910080",
-   "date": "2026-12-03T01:00Z",
-   "name": "New York Knicks at Milwaukee Bucks",
-   "venue": "Fiserv Forum",
-   "city": "Milwaukee, WI",
+   "id": "401937099",
+   "date": "2026-12-06T23:00Z",
+   "name": "Washington Wizards at New York Knicks",
+   "venue": "Madison Square Garden",
+   "city": "New York, NY",
    "broadcast": [
-    "MyMi",
-    "Bucks App"
+    "MNMT"
    ],
    "neutral": false,
    "conf": false,
    "home": {
-    "id": "15",
-    "abbr": "MIL",
-    "name": "Bucks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
-    "record": "4-18",
-    "rank": null
-   },
-   "away": {
     "id": "18",
     "abbr": "NY",
     "name": "Knicks",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-    "record": "12-8",
+    "record": "12-10",
     "rank": null
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "away": {
+    "id": "27",
+    "abbr": "WSH",
+    "name": "Wizards",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "record": "7-15",
+    "rank": null
+   },
+   "spread": -12.5,
+   "spreadDetails": "NY -12.5",
+   "total": 215.5,
+   "mlHome": -484,
+   "mlAway": 371,
    "provider": null
   },
   {
-   "id": "401910081",
-   "date": "2026-12-03T01:00Z",
-   "name": "Los Angeles Lakers at New Orleans Pelicans",
-   "venue": "Smoothie King Center",
-   "city": "New Orleans, LA",
+   "id": "401937100",
+   "date": "2026-12-07T00:00Z",
+   "name": "LA Clippers at Minnesota Timberwolves",
+   "venue": "Target Center",
+   "city": "Minneapolis, MN",
    "broadcast": [
-    "Spectrum Sports Net",
-    "Spectrum Sports Net +",
-    "GCSEN",
-    "Pelicans.com"
+    "DAZN MIN",
+    "ClipperVision"
    ],
    "neutral": false,
    "conf": false,
    "home": {
-    "id": "3",
-    "abbr": "NO",
-    "name": "Pelicans",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
-    "record": "7-15",
+    "id": "16",
+    "abbr": "MIN",
+    "name": "Timberwolves",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "record": "17-6",
     "rank": null
    },
    "away": {
-    "id": "13",
-    "abbr": "LAL",
-    "name": "Lakers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-    "record": "16-5",
+    "id": "12",
+    "abbr": "LAC",
+    "name": "Clippers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "record": "5-16",
     "rank": null
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -7.5,
+   "spreadDetails": "MIN -7.5",
+   "total": 221.5,
+   "mlHome": -288,
+   "mlAway": 234,
    "provider": null
   },
   {
-   "id": "401910082",
-   "date": "2026-12-03T01:00Z",
-   "name": "Brooklyn Nets at Oklahoma City Thunder",
+   "id": "401937101",
+   "date": "2026-12-07T00:00Z",
+   "name": "Los Angeles Lakers at Oklahoma City Thunder",
    "venue": "Paycom Center",
    "city": "Oklahoma City, OK",
    "broadcast": [
     "KSBI",
     "Thunder App",
-    "DAZN (YES)"
+    "Spectrum Sports Net",
+    "Spectrum Sports Net +"
    ],
    "neutral": false,
    "conf": false,
@@ -502,106 +264,39 @@
     "abbr": "OKC",
     "name": "Thunder",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-    "record": "11-10",
+    "record": "11-11",
     "rank": null
    },
    "away": {
-    "id": "17",
-    "abbr": "BKN",
-    "name": "Nets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-    "record": "5-15",
-    "rank": null
-   },
-   "spread": -11.5,
-   "spreadDetails": "OKC -11.5",
-   "total": 222.5,
-   "mlHome": -486,
-   "mlAway": 373,
-   "provider": null
-  },
-  {
-   "id": "401910085",
-   "date": "2026-12-03T01:00Z",
-   "name": "Indiana Pacers at Atlanta Hawks",
-   "venue": "State Farm Arena",
-   "city": "Atlanta, GA",
-   "broadcast": [],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "1",
-    "abbr": "ATL",
-    "name": "Hawks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-    "record": "13-6",
-    "rank": null
-   },
-   "away": {
-    "id": "11",
-    "abbr": "IND",
-    "name": "Pacers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
-    "record": "6-14",
-    "rank": null
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401910088",
-   "date": "2026-12-03T01:00Z",
-   "name": "Toronto Raptors at San Antonio Spurs",
-   "venue": "Frost Bank Center",
-   "city": "San Antonio, TX",
-   "broadcast": [],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "24",
-    "abbr": "SA",
-    "name": "Spurs",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+    "id": "13",
+    "abbr": "LAL",
+    "name": "Lakers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
     "record": "17-5",
     "rank": null
    },
-   "away": {
-    "id": "28",
-    "abbr": "TOR",
-    "name": "Raptors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "record": "8-11",
-    "rank": null
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": 2.5,
+   "spreadDetails": "LAL -2.5",
+   "total": 223.5,
+   "mlHome": 115,
+   "mlAway": -136,
    "provider": null
   },
   {
-   "id": "401910083",
-   "date": "2026-12-03T02:00Z",
-   "name": "Sacramento Kings at Phoenix Suns",
-   "venue": "Mortgage Matchup Center",
-   "city": "Phoenix, AZ",
-   "broadcast": [
-    "Arizona's Family 3TV",
-    "Suns Live"
-   ],
+   "id": "401937102",
+   "date": "2026-12-07T02:00Z",
+   "name": "Sacramento Kings at Denver Nuggets",
+   "venue": "Ball Arena",
+   "city": "Denver, CO",
+   "broadcast": [],
    "neutral": false,
    "conf": false,
    "home": {
-    "id": "21",
-    "abbr": "PHX",
-    "name": "Suns",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-    "record": "9-10",
+    "id": "7",
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "record": "11-9",
     "rank": null
    },
    "away": {
@@ -609,574 +304,534 @@
     "abbr": "SAC",
     "name": "Kings",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
-    "record": "2-18",
+    "record": "2-19",
     "rank": null
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401910084",
-   "date": "2026-12-03T03:30Z",
-   "name": "Minnesota Timberwolves at LA Clippers",
-   "venue": "Intuit Dome",
-   "city": "Inglewood, CA",
-   "broadcast": [
-    "NBA TV",
-    "ClipperVision",
-    "DAZN MIN"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "12",
-    "abbr": "LAC",
-    "name": "Clippers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-    "record": "4-15",
-    "rank": null
-   },
-   "away": {
-    "id": "16",
-    "abbr": "MIN",
-    "name": "Timberwolves",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-    "record": "15-6",
-    "rank": null
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -14.5,
+   "spreadDetails": "DEN -14.5",
+   "total": 228.5,
+   "mlHome": -790,
+   "mlAway": 554,
    "provider": null
   }
  ],
  "matchups": [
   {
-   "gid": "401910071",
-   "game": "NY @ CHI",
-   "date": "2026-12-02T01:00Z",
-   "spread": "NY -8.5",
-   "total": 220.5,
+   "gid": "401909452",
+   "game": "BOS @ DET",
+   "date": "2026-12-06T00:30Z",
+   "spread": "BOS -5.5",
+   "total": 207.5,
    "home": {
-    "abbr": "CHI",
-    "name": "Bulls",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-    "record": "7-12",
-    "ml": 261,
-    "fair": 0.26605757887603226,
-    "off": 76,
-    "def": 0,
-    "ptsFor": 115.947365,
-    "ptsAgainst": 121.73684
-   },
-   "away": {
-    "abbr": "NY",
-    "name": "Knicks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
-    "record": "12-8",
-    "ml": -324,
-    "fair": 0.7339424211239679,
-    "off": 17,
+    "abbr": "DET",
+    "name": "Pistons",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+    "record": "14-7",
+    "ml": 181,
+    "fair": 0.34172236669603906,
+    "off": 38,
     "def": 97,
-    "ptsFor": 109.3,
-    "ptsAgainst": 104.85
-   },
-   "winner": "NY",
-   "winChance": 0.7339424211239679,
-   "pick": {
-    "abbr": "NY",
-    "ml": -324,
-    "fair": 0.7339424211239679
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Over 192.5 points",
-     "yes_ask": 0.96,
-     "kind": "total",
-     "ticker": "KXNBATOTAL-26DEC01NYKCHI-193",
-     "game": "KXNBATOTAL-26DEC01NYKCHI",
-     "kickoff": "2026-12-02T01:00Z",
-     "espn_teams": [
-      "4",
-      "18"
-     ]
-    },
-    {
-     "title": "Matas Buzelis: 2+ rebounds",
-     "yes_ask": 0.95,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01NYKCHI-CHIMBUZELIS14-2",
-     "game": "KXNBAREB-26DEC01NYKCHI",
-     "kickoff": "2026-12-02T01:00Z",
-     "espn_teams": [
-      "4",
-      "18"
-     ]
-    },
-    {
-     "title": "OG Anunoby: 2+ rebounds",
-     "yes_ask": 0.95,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01NYKCHI-NYKOANUNOBY8-2",
-     "game": "KXNBAREB-26DEC01NYKCHI",
-     "kickoff": "2026-12-02T01:00Z",
-     "espn_teams": [
-      "4",
-      "18"
-     ]
-    }
-   ],
-   "spreadBet": null,
-   "ourMargin": -5.1
-  },
-  {
-   "gid": "401910072",
-   "game": "TOR @ HOU",
-   "date": "2026-12-02T01:30Z",
-   "spread": "HOU -5.5",
-   "total": 215.5,
-   "home": {
-    "abbr": "HOU",
-    "name": "Rockets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
-    "record": "16-5",
-    "ml": -217,
-    "fair": 0.6571490374215877,
-    "off": 93,
-    "def": 83,
-    "ptsFor": 118.2381,
-    "ptsAgainst": 108.85714
+    "ptsFor": 111.47619,
+    "ptsAgainst": 105.57143
    },
    "away": {
-    "abbr": "TOR",
-    "name": "Raptors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "record": "8-11",
-    "ml": 180,
-    "fair": 0.3428509625784123,
-    "off": 48,
-    "def": 62,
-    "ptsFor": 112.52631,
-    "ptsAgainst": 110.68421
-   },
-   "winner": "HOU",
-   "winChance": 0.6571490374215877,
-   "pick": {
-    "abbr": "HOU",
-    "ml": -217,
-    "fair": 0.6571490374215877
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Scottie Barnes: 2+ assists",
-     "yes_ask": 0.96,
-     "kind": "assists",
-     "ticker": "KXNBAAST-26DEC01TORHOU-TORSBARNES4-2",
-     "game": "KXNBAAST-26DEC01TORHOU",
-     "kickoff": "2026-12-02T01:30Z",
-     "espn_teams": [
-      "10",
-      "28"
-     ]
-    },
-    {
-     "title": "Kevin Durant: 2+ rebounds",
-     "yes_ask": 0.95,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01TORHOU-HOUKDURANT7-2",
-     "game": "KXNBAREB-26DEC01TORHOU",
-     "kickoff": "2026-12-02T01:30Z",
-     "espn_teams": [
-      "10",
-      "28"
-     ]
-    },
-    {
-     "title": "Alperen Sengun: 4+ rebounds",
-     "yes_ask": 0.95,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01TORHOU-HOUASENGUN28-4",
-     "game": "KXNBAREB-26DEC01TORHOU",
-     "kickoff": "2026-12-02T01:30Z",
-     "espn_teams": [
-      "10",
-      "28"
-     ]
-    }
-   ],
-   "spreadBet": null,
-   "ourMargin": 3.8
-  },
-  {
-   "gid": "401910073",
-   "game": "LAC @ PHX",
-   "date": "2026-12-02T02:00Z",
-   "spread": "PHX -6.5",
-   "total": 222.5,
-   "home": {
-    "abbr": "PHX",
-    "name": "Suns",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-    "record": "9-10",
-    "ml": -249,
-    "fair": 0.6851459244891515,
-    "off": 55,
-    "def": 41,
-    "ptsFor": 113.10526,
-    "ptsAgainst": 114.789474
-   },
-   "away": {
-    "abbr": "LAC",
-    "name": "Clippers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-    "record": "4-15",
-    "ml": 205,
-    "fair": 0.31485407551084843,
-    "off": 14,
-    "def": 28,
-    "ptsFor": 109.210526,
-    "ptsAgainst": 116.052635
-   },
-   "winner": "PHX",
-   "winChance": 0.6851459244891515,
-   "pick": {
-    "abbr": "PHX",
-    "ml": -249,
-    "fair": 0.6851459244891515
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Oso Ighodaro: 2+ rebounds",
-     "yes_ask": 0.96,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01LACPHX-PHXOIGHODARO11-2",
-     "game": "KXNBAREB-26DEC01LACPHX",
-     "kickoff": "2026-12-02T02:00Z",
-     "espn_teams": [
-      "21",
-      "12"
-     ]
-    },
-    {
-     "title": "Rui Hachimura: 2+ rebounds",
-     "yes_ask": 0.96,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01LACPHX-LACRHACHIMURA28-2",
-     "game": "KXNBAREB-26DEC01LACPHX",
-     "kickoff": "2026-12-02T02:00Z",
-     "espn_teams": [
-      "21",
-      "12"
-     ]
-    },
-    {
-     "title": "Over 195.5 points",
-     "yes_ask": 0.96,
-     "kind": "total",
-     "ticker": "KXNBATOTAL-26DEC01LACPHX-196",
-     "game": "KXNBATOTAL-26DEC01LACPHX",
-     "kickoff": "2026-12-02T02:00Z",
-     "espn_teams": [
-      "21",
-      "12"
-     ]
-    }
-   ],
-   "spreadBet": null,
-   "ourMargin": 2.6
-  },
-  {
-   "gid": "401910075",
-   "game": "UTAH @ GS",
-   "date": "2026-12-02T03:00Z",
-   "spread": "GS -4.5",
-   "total": 216.5,
-   "home": {
-    "abbr": "GS",
-    "name": "Warriors",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
-    "record": "11-9",
-    "ml": -191,
-    "fair": 0.6305231081767394,
+    "abbr": "BOS",
+    "name": "Celtics",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "record": "14-8",
+    "ml": -218,
+    "fair": 0.6582776333039609,
     "off": 34,
-    "def": 55,
-    "ptsFor": 110.95,
-    "ptsAgainst": 111.7
+    "def": 100,
+    "ptsFor": 111.045456,
+    "ptsAgainst": 102.954544
    },
-   "away": {
-    "abbr": "UTAH",
-    "name": "Jazz",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-    "record": "4-17",
-    "ml": 160,
-    "fair": 0.36947689182326054,
-    "off": 10,
-    "def": 34,
-    "ptsFor": 108.0,
-    "ptsAgainst": 115.09524
-   },
-   "winner": "GS",
-   "winChance": 0.6305231081767394,
+   "winner": "BOS",
+   "winChance": 0.6582776333039609,
    "pick": {
-    "abbr": "GS",
-    "ml": -191,
-    "fair": 0.6305231081767394
+    "abbr": "BOS",
+    "ml": -218,
+    "fair": 0.6582776333039609
    },
    "props": [],
    "kalshi": [
     {
-     "title": "Ace Bailey: 2+ rebounds",
+     "title": "Mitchell Robinson: 2+ rebounds",
+     "yes_ask": 0.96,
+     "kind": "rebounds",
+     "ticker": "KXNBAREB-26DEC05BOSDET-BOSMROBINSON4-2",
+     "game": "KXNBAREB-26DEC05BOSDET",
+     "kickoff": "2026-12-06T00:30Z",
+     "espn_teams": [
+      "8",
+      "2"
+     ]
+    },
+    {
+     "title": "Paul George: 2+ rebounds",
      "yes_ask": 0.95,
      "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01UTAGSW-UTAABAILEY19-2",
-     "game": "KXNBAREB-26DEC01UTAGSW",
-     "kickoff": "2026-12-02T03:00Z",
+     "ticker": "KXNBAREB-26DEC05BOSDET-BOSPGEORGE13-2",
+     "game": "KXNBAREB-26DEC05BOSDET",
+     "kickoff": "2026-12-06T00:30Z",
      "espn_teams": [
-      "9",
-      "26"
+      "8",
+      "2"
      ]
     },
     {
-     "title": "Over 190.5 points",
+     "title": "Over 180.5 points",
      "yes_ask": 0.95,
      "kind": "total",
-     "ticker": "KXNBATOTAL-26DEC01UTAGSW-191",
-     "game": "KXNBATOTAL-26DEC01UTAGSW",
-     "kickoff": "2026-12-02T03:00Z",
+     "ticker": "KXNBATOTAL-26DEC05BOSDET-181",
+     "game": "KXNBATOTAL-26DEC05BOSDET",
+     "kickoff": "2026-12-06T00:30Z",
      "espn_teams": [
-      "9",
-      "26"
-     ]
-    },
-    {
-     "title": "Yaxel Lendeborg: 10+ points",
-     "yes_ask": 0.94,
-     "kind": "points",
-     "ticker": "KXNBAPTS-26DEC01UTAGSW-GSWYLENDEBORG1-10",
-     "game": "KXNBAPTS-26DEC01UTAGSW",
-     "kickoff": "2026-12-02T03:00Z",
-     "espn_teams": [
-      "9",
-      "26"
+      "8",
+      "2"
      ]
     }
    ],
    "spreadBet": null,
-   "ourMargin": 3.2
+   "ourMargin": -1.1
   },
   {
-   "gid": "401910074",
-   "game": "MIN @ POR",
-   "date": "2026-12-02T04:00Z",
-   "spread": "POR -2.5",
-   "total": 217.5,
+   "gid": "401909453",
+   "game": "MEM @ POR",
+   "date": "2026-12-06T03:00Z",
+   "spread": "POR -4.5",
+   "total": 224.5,
    "home": {
     "abbr": "POR",
     "name": "Trail Blazers",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-    "record": "14-6",
-    "ml": -142,
-    "fair": 0.5634920634920635,
-    "off": 79,
-    "def": 79,
-    "ptsFor": 116.5,
-    "ptsAgainst": 109.5
+    "record": "15-7",
+    "ml": -180,
+    "fair": 0.617381798305548,
+    "off": 76,
+    "def": 76,
+    "ptsFor": 116.0,
+    "ptsAgainst": 109.63636
    },
    "away": {
-    "abbr": "MIN",
-    "name": "Timberwolves",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
-    "record": "15-6",
-    "ml": 120,
-    "fair": 0.43650793650793646,
-    "off": 69,
-    "def": 93,
-    "ptsFor": 115.85714,
-    "ptsAgainst": 105.809525
+    "abbr": "MEM",
+    "name": "Grizzlies",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "record": "15-8",
+    "ml": 151,
+    "fair": 0.382618201694452,
+    "off": 83,
+    "def": 79,
+    "ptsFor": 116.347824,
+    "ptsAgainst": 109.347824
    },
    "winner": "POR",
-   "winChance": 0.5634920634920635,
+   "winChance": 0.617381798305548,
    "pick": {
     "abbr": "POR",
-    "ml": -142,
-    "fair": 0.5634920634920635
+    "ml": -180,
+    "fair": 0.617381798305548
    },
    "props": [],
    "kalshi": [
     {
-     "title": "Jonathan Kuminga: 2+ rebounds",
-     "yes_ask": 0.96,
-     "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01MINPOR-MINJKUMINGA0-2",
-     "game": "KXNBAREB-26DEC01MINPOR",
-     "kickoff": "2026-12-02T04:00Z",
-     "espn_teams": [
-      "22",
-      "16"
-     ]
-    },
-    {
-     "title": "Deni Avdija: 2+ assists",
-     "yes_ask": 0.95,
-     "kind": "assists",
-     "ticker": "KXNBAAST-26DEC01MINPOR-PORDAVDIJA8-2",
-     "game": "KXNBAAST-26DEC01MINPOR",
-     "kickoff": "2026-12-02T04:00Z",
-     "espn_teams": [
-      "22",
-      "16"
-     ]
-    },
-    {
      "title": "Toumani Camara: 2+ rebounds",
-     "yes_ask": 0.93,
+     "yes_ask": 0.95,
      "kind": "rebounds",
-     "ticker": "KXNBAREB-26DEC01MINPOR-PORTCAMARA33-2",
-     "game": "KXNBAREB-26DEC01MINPOR",
-     "kickoff": "2026-12-02T04:00Z",
+     "ticker": "KXNBAREB-26DEC05MEMPOR-PORTCAMARA33-2",
+     "game": "KXNBAREB-26DEC05MEMPOR",
+     "kickoff": "2026-12-06T03:00Z",
      "espn_teams": [
       "22",
-      "16"
+      "29"
+     ]
+    },
+    {
+     "title": "Over 198.5 points",
+     "yes_ask": 0.94,
+     "kind": "total",
+     "ticker": "KXNBATOTAL-26DEC05MEMPOR-199",
+     "game": "KXNBATOTAL-26DEC05MEMPOR",
+     "kickoff": "2026-12-06T03:00Z",
+     "espn_teams": [
+      "22",
+      "29"
+     ]
+    },
+    {
+     "title": "Deni Avdija: 4+ rebounds",
+     "yes_ask": 0.92,
+     "kind": "rebounds",
+     "ticker": "KXNBAREB-26DEC05MEMPOR-PORDAVDIJA8-4",
+     "game": "KXNBAREB-26DEC05MEMPOR",
+     "kickoff": "2026-12-06T03:00Z",
+     "espn_teams": [
+      "22",
+      "29"
      ]
     }
    ],
    "spreadBet": null,
-   "ourMargin": -1.5
+   "ourMargin": -0.3
   },
   {
-   "gid": "401910078",
-   "game": "CHA @ BOS",
-   "date": "2026-12-03T00:30Z",
-   "spread": "BOS -13.5",
-   "total": 204.5,
+   "gid": "401937096",
+   "game": "PHX @ HOU",
+   "date": "2026-12-06T20:30Z",
+   "spread": "HOU -9.5",
+   "total": 220.5,
    "home": {
-    "abbr": "BOS",
-    "name": "Celtics",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
-    "record": "13-8",
-    "ml": -569,
-    "fair": 0.8173099504634156,
-    "off": 38,
-    "def": 100,
-    "ptsFor": 111.333336,
-    "ptsAgainst": 103.14286
+    "abbr": "HOU",
+    "name": "Rockets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+    "record": "17-5",
+    "ml": -395,
+    "fair": 0.7667734640030155,
+    "off": 97,
+    "def": 83,
+    "ptsFor": 118.27273,
+    "ptsAgainst": 109.09091
    },
    "away": {
-    "abbr": "CHA",
-    "name": "Hornets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
-    "record": "5-14",
-    "ml": 426,
-    "fair": 0.1826900495365844,
-    "off": 0,
-    "def": 69,
-    "ptsFor": 102.42105,
-    "ptsAgainst": 110.63158
+    "abbr": "PHX",
+    "name": "Suns",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "record": "10-11",
+    "ml": 312,
+    "fair": 0.23322653599698456,
+    "off": 48,
+    "def": 41,
+    "ptsFor": 112.333336,
+    "ptsAgainst": 113.61905
    },
-   "winner": "BOS",
-   "winChance": 0.8173099504634156,
+   "winner": "HOU",
+   "winChance": 0.7667734640030155,
    "pick": {
-    "abbr": "BOS",
-    "ml": -569,
-    "fair": 0.8173099504634156
+    "abbr": "HOU",
+    "ml": -395,
+    "fair": 0.7667734640030155
+   },
+   "props": [],
+   "kalshi": [
+    {
+     "title": "Over 193.5 points",
+     "yes_ask": 0.94,
+     "kind": "total",
+     "ticker": "KXNBATOTAL-26DEC06PHXHOU-194",
+     "game": "KXNBATOTAL-26DEC06PHXHOU",
+     "kickoff": "2026-12-06T20:30Z",
+     "espn_teams": [
+      "10",
+      "21"
+     ]
+    }
+   ],
+   "spreadBet": null,
+   "ourMargin": 5.2
+  },
+  {
+   "gid": "401937097",
+   "game": "MIL @ UTAH",
+   "date": "2026-12-06T22:00Z",
+   "spread": "UTAH -3.5",
+   "total": 232.5,
+   "home": {
+    "abbr": "UTAH",
+    "name": "Jazz",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+    "record": "5-18",
+    "ml": -147,
+    "fair": 0.5713889081696397,
+    "off": 10,
+    "def": 34,
+    "ptsFor": 108.304344,
+    "ptsAgainst": 115.0
+   },
+   "away": {
+    "abbr": "MIL",
+    "name": "Bucks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+    "record": "5-18",
+    "ml": 124,
+    "fair": 0.4286110918303603,
+    "off": 24,
+    "def": 10,
+    "ptsFor": 110.21739,
+    "ptsAgainst": 118.95652
+   },
+   "winner": "UTAH",
+   "winChance": 0.5713889081696397,
+   "pick": {
+    "abbr": "UTAH",
+    "ml": -147,
+    "fair": 0.5713889081696397
    },
    "props": [],
    "kalshi": [],
    "spreadBet": null,
-   "ourMargin": 8.2
+   "ourMargin": 1.0
   },
   {
-   "gid": "401910079",
-   "game": "ORL @ DAL",
-   "date": "2026-12-03T01:00Z",
-   "spread": "ORL -1.5",
-   "total": 220.5,
+   "gid": "401937098",
+   "game": "ORL @ CLE",
+   "date": "2026-12-06T23:00Z",
+   "spread": "CLE -3.5",
+   "total": 221.5,
    "home": {
-    "abbr": "DAL",
-    "name": "Mavericks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-    "record": "12-8",
-    "ml": -109,
-    "fair": 0.5,
-    "off": 45,
-    "def": 48,
-    "ptsFor": 112.25,
-    "ptsAgainst": 112.35
+    "abbr": "CLE",
+    "name": "Cavaliers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "record": "10-12",
+    "ml": -148,
+    "fair": 0.5731497418244406,
+    "off": 86,
+    "def": 21,
+    "ptsFor": 116.90909,
+    "ptsAgainst": 117.045456
    },
    "away": {
     "abbr": "ORL",
     "name": "Magic",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-    "record": "9-10",
-    "ml": -109,
-    "fair": 0.5,
+    "record": "10-10",
+    "ml": 125,
+    "fair": 0.4268502581755593,
     "off": 7,
-    "def": 66,
-    "ptsFor": 107.89474,
-    "ptsAgainst": 110.63158
+    "def": 72,
+    "ptsFor": 107.7,
+    "ptsAgainst": 109.9
    },
-   "winner": "DAL",
-   "winChance": 0.5,
+   "winner": "CLE",
+   "winChance": 0.5731497418244406,
    "pick": {
-    "abbr": "DAL",
-    "ml": -109,
-    "fair": 0.5
+    "abbr": "CLE",
+    "ml": -148,
+    "fair": 0.5731497418244406
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 194.5 points",
+     "yes_ask": 0.95,
+     "kind": "total",
+     "ticker": "KXNBATOTAL-26DEC06ORLCLE-195",
+     "game": "KXNBATOTAL-26DEC06ORLCLE",
+     "kickoff": "2026-12-06T23:00Z",
+     "espn_teams": [
+      "5",
+      "19"
+     ]
+    }
+   ],
    "spreadBet": null,
-   "ourMargin": 1.3
+   "ourMargin": 1.0
   },
   {
-   "gid": "401910082",
-   "game": "BKN @ OKC",
-   "date": "2026-12-03T01:00Z",
-   "spread": "OKC -11.5",
-   "total": 222.5,
+   "gid": "401937099",
+   "game": "WSH @ NY",
+   "date": "2026-12-06T23:00Z",
+   "spread": "NY -12.5",
+   "total": 215.5,
+   "home": {
+    "abbr": "NY",
+    "name": "Knicks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "record": "12-10",
+    "ml": -484,
+    "fair": 0.7960637510301575,
+    "off": 14,
+    "def": 93,
+    "ptsFor": 109.36364,
+    "ptsAgainst": 106.09091
+   },
+   "away": {
+    "abbr": "WSH",
+    "name": "Wizards",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "record": "7-15",
+    "ml": 371,
+    "fair": 0.2039362489698426,
+    "off": 21,
+    "def": 24,
+    "ptsFor": 109.86364,
+    "ptsAgainst": 116.545456
+   },
+   "winner": "NY",
+   "winChance": 0.7960637510301575,
+   "pick": {
+    "abbr": "NY",
+    "ml": -484,
+    "fair": 0.7960637510301575
+   },
+   "props": [],
+   "kalshi": [
+    {
+     "title": "Over 186.5 points",
+     "yes_ask": 0.96,
+     "kind": "total",
+     "ticker": "KXNBATOTAL-26DEC06WASNYK-187",
+     "game": "KXNBATOTAL-26DEC06WASNYK",
+     "kickoff": "2026-12-06T23:00Z",
+     "espn_teams": [
+      "18",
+      "27"
+     ]
+    }
+   ],
+   "spreadBet": null,
+   "ourMargin": 5.0
+  },
+  {
+   "gid": "401937100",
+   "game": "LAC @ MIN",
+   "date": "2026-12-07T00:00Z",
+   "spread": "MIN -7.5",
+   "total": 221.5,
+   "home": {
+    "abbr": "MIN",
+    "name": "Timberwolves",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/min.png",
+    "record": "17-6",
+    "ml": -288,
+    "fair": 0.7125755600331872,
+    "off": 79,
+    "def": 90,
+    "ptsFor": 116.08696,
+    "ptsAgainst": 106.434784
+   },
+   "away": {
+    "abbr": "LAC",
+    "name": "Clippers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "record": "5-16",
+    "ml": 234,
+    "fair": 0.28742443996681283,
+    "off": 17,
+    "def": 28,
+    "ptsFor": 109.57143,
+    "ptsAgainst": 115.38095
+   },
+   "winner": "MIN",
+   "winChance": 0.7125755600331872,
+   "pick": {
+    "abbr": "MIN",
+    "ml": -288,
+    "fair": 0.7125755600331872
+   },
+   "props": [],
+   "kalshi": [
+    {
+     "title": "Over 193.5 points",
+     "yes_ask": 0.95,
+     "kind": "total",
+     "ticker": "KXNBATOTAL-26DEC06LACMIN-194",
+     "game": "KXNBATOTAL-26DEC06LACMIN",
+     "kickoff": "2026-12-07T00:00Z",
+     "espn_teams": [
+      "16",
+      "12"
+     ]
+    }
+   ],
+   "spreadBet": null,
+   "ourMargin": 7.7
+  },
+  {
+   "gid": "401937101",
+   "game": "LAL @ OKC",
+   "date": "2026-12-07T00:00Z",
+   "spread": "LAL -2.5",
+   "total": 223.5,
    "home": {
     "abbr": "OKC",
     "name": "Thunder",
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
-    "record": "11-10",
-    "ml": -486,
-    "fair": 0.7968649255749138,
-    "off": 52,
-    "def": 72,
-    "ptsFor": 112.71429,
-    "ptsAgainst": 110.333336
+    "record": "11-11",
+    "ml": 115,
+    "fair": 0.4466313398940197,
+    "off": 55,
+    "def": 66,
+    "ptsFor": 112.63636,
+    "ptsAgainst": 110.72727
    },
    "away": {
-    "abbr": "BKN",
-    "name": "Nets",
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
-    "record": "5-15",
-    "ml": 373,
-    "fair": 0.20313507442508613,
-    "off": 28,
-    "def": 14,
-    "ptsFor": 110.1,
-    "ptsAgainst": 118.5
+    "abbr": "LAL",
+    "name": "Lakers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "record": "17-5",
+    "ml": -136,
+    "fair": 0.5533686601059804,
+    "off": 90,
+    "def": 52,
+    "ptsFor": 117.36364,
+    "ptsAgainst": 111.63636
    },
-   "winner": "OKC",
-   "winChance": 0.7968649255749138,
+   "winner": "LAL",
+   "winChance": 0.5533686601059804,
    "pick": {
-    "abbr": "OKC",
-    "ml": -486,
-    "fair": 0.7968649255749138
+    "abbr": "LAL",
+    "ml": -136,
+    "fair": 0.5533686601059804
+   },
+   "props": [],
+   "kalshi": [
+    {
+     "title": "Over 195.5 points",
+     "yes_ask": 0.95,
+     "kind": "total",
+     "ticker": "KXNBATOTAL-26DEC06LALOKC-196",
+     "game": "KXNBATOTAL-26DEC06LALOKC",
+     "kickoff": "2026-12-07T00:00Z",
+     "espn_teams": [
+      "25",
+      "13"
+     ]
+    }
+   ],
+   "spreadBet": null,
+   "ourMargin": -1.9
+  },
+  {
+   "gid": "401937102",
+   "game": "SAC @ DEN",
+   "date": "2026-12-07T02:00Z",
+   "spread": "DEN -14.5",
+   "total": 228.5,
+   "home": {
+    "abbr": "DEN",
+    "name": "Nuggets",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+    "record": "11-9",
+    "ml": -790,
+    "fair": 0.8530528679457121,
+    "off": 62,
+    "def": 31,
+    "ptsFor": 114.15,
+    "ptsAgainst": 115.2
+   },
+   "away": {
+    "abbr": "SAC",
+    "name": "Kings",
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+    "record": "2-19",
+    "ml": 554,
+    "fair": 0.1469471320542879,
+    "off": 3,
+    "def": 7,
+    "ptsFor": 106.190475,
+    "ptsAgainst": 119.190475
+   },
+   "winner": "DEN",
+   "winChance": 0.8530528679457121,
+   "pick": {
+    "abbr": "DEN",
+    "ml": -790,
+    "fair": 0.8530528679457121
    },
    "props": [],
    "kalshi": [],
    "spreadBet": null,
-   "ourMargin": 5.4
+   "ourMargin": 6.0
   }
  ]
 }

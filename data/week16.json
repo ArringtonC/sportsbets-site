@@ -14,7 +14,7 @@
    "broadcast": [
     "Prime Video"
    ],
-   "tickets": "Tickets as low as $58",
+   "tickets": "Tickets as low as $55",
    "neutral": false,
    "home": {
     "abbr": "PHI",
@@ -84,7 +84,7 @@
    "broadcast": [
     "Netflix"
    ],
-   "tickets": "Tickets as low as $214",
+   "tickets": "Tickets as low as $209",
    "neutral": false,
    "home": {
     "abbr": "DEN",
@@ -119,7 +119,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $271",
+   "tickets": "Tickets as low as $278",
    "neutral": false,
    "home": {
     "abbr": "SEA",
@@ -135,7 +135,7 @@
     "full": "Los Angeles Rams",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
     "color": "#003594",
-    "record": "7-4"
+    "record": "7-5"
    },
    "spread": null,
    "spreadDetails": null,
@@ -152,7 +152,7 @@
    "venue": "Mercedes-Benz Stadium",
    "city": "Atlanta, GA",
    "broadcast": [],
-   "tickets": "Tickets as low as $31",
+   "tickets": "Tickets as low as $32",
    "neutral": false,
    "home": {
     "abbr": "ATL",
@@ -185,7 +185,7 @@
    "venue": "Lucas Oil Stadium",
    "city": "Indianapolis, IN",
    "broadcast": [],
-   "tickets": "Tickets as low as $63",
+   "tickets": "Tickets as low as $78",
    "neutral": false,
    "home": {
     "abbr": "IND",
@@ -218,7 +218,7 @@
    "venue": "U.S. Bank Stadium",
    "city": "Minneapolis, MN",
    "broadcast": [],
-   "tickets": "Tickets as low as $87",
+   "tickets": "Tickets as low as $80",
    "neutral": false,
    "home": {
     "abbr": "MIN",
@@ -251,7 +251,7 @@
    "venue": "Acrisure Stadium",
    "city": "Pittsburgh, PA",
    "broadcast": [],
-   "tickets": "Tickets as low as $75",
+   "tickets": "Tickets as low as $74",
    "neutral": false,
    "home": {
     "abbr": "PIT",
@@ -286,7 +286,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $46",
+   "tickets": "Tickets as low as $48",
    "neutral": false,
    "home": {
     "abbr": "MIA",
@@ -321,7 +321,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $36",
+   "tickets": "Tickets as low as $33",
    "neutral": false,
    "home": {
     "abbr": "NO",
@@ -356,7 +356,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $74",
+   "tickets": "Tickets as low as $76",
    "neutral": false,
    "home": {
     "abbr": "NYJ",
@@ -391,7 +391,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $39",
+   "tickets": "Tickets as low as $46",
    "neutral": false,
    "home": {
     "abbr": "BAL",
@@ -426,7 +426,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $182",
+   "tickets": "Tickets as low as $177",
    "neutral": false,
    "home": {
     "abbr": "LV",
@@ -461,7 +461,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $318",
+   "tickets": "Tickets as low as $323",
    "neutral": false,
    "home": {
     "abbr": "KC",
@@ -469,7 +469,7 @@
     "full": "Kansas City Chiefs",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
     "color": "#e31837",
-    "record": "8-3"
+    "record": "9-3"
    },
    "away": {
     "abbr": "SF",
@@ -496,7 +496,7 @@
    "broadcast": [
     "NBC"
    ],
-   "tickets": "Tickets as low as $43",
+   "tickets": "Tickets as low as $44",
    "neutral": false,
    "home": {
     "abbr": "DAL",
@@ -529,7 +529,8 @@
    "venue": "Ford Field",
    "city": "Detroit, MI",
    "broadcast": [
-    "ESPN"
+    "ESPN",
+    "ABC"
    ],
    "tickets": "Tickets as low as $218",
    "neutral": false,

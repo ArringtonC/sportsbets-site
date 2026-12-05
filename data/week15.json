@@ -14,7 +14,7 @@
    "broadcast": [
     "Prime Video"
    ],
-   "tickets": "Tickets as low as $168",
+   "tickets": "Tickets as low as $179",
    "neutral": false,
    "home": {
     "abbr": "LAC",
@@ -49,7 +49,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $50",
+   "tickets": "Tickets as low as $66",
    "neutral": false,
    "home": {
     "abbr": "PHI",
@@ -84,7 +84,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $440",
+   "tickets": "Tickets as low as $390",
    "neutral": false,
    "home": {
     "abbr": "BUF",
@@ -119,7 +119,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $182",
+   "tickets": "Tickets as low as $180",
    "neutral": false,
    "home": {
     "abbr": "GB",
@@ -154,7 +154,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $14",
+   "tickets": "Tickets as low as $15",
    "neutral": false,
    "home": {
     "abbr": "TEN",
@@ -189,7 +189,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $88",
+   "tickets": "Tickets as low as $97",
    "neutral": false,
    "home": {
     "abbr": "NYG",
@@ -224,7 +224,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $131",
+   "tickets": "Tickets as low as $130",
    "neutral": false,
    "home": {
     "abbr": "PIT",
@@ -259,7 +259,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $47",
+   "tickets": "Tickets as low as $52",
    "neutral": false,
    "home": {
     "abbr": "TB",
@@ -294,7 +294,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $80",
+   "tickets": "Tickets as low as $87",
    "neutral": false,
    "home": {
     "abbr": "WSH",
@@ -329,7 +329,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $106",
+   "tickets": "Tickets as low as $92",
    "neutral": false,
    "home": {
     "abbr": "CAR",
@@ -364,7 +364,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $84",
+   "tickets": "Tickets as low as $86",
    "neutral": false,
    "home": {
     "abbr": "HOU",
@@ -399,7 +399,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $31",
+   "tickets": "Tickets as low as $25",
    "neutral": false,
    "home": {
     "abbr": "ARI",
@@ -434,7 +434,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $273",
+   "tickets": "Tickets as low as $263",
    "neutral": false,
    "home": {
     "abbr": "LV",
@@ -469,7 +469,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $211",
+   "tickets": "Tickets as low as $174",
    "neutral": false,
    "home": {
     "abbr": "LAR",
@@ -477,7 +477,7 @@
     "full": "Los Angeles Rams",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
     "color": "#003594",
-    "record": "7-4"
+    "record": "7-5"
    },
    "away": {
     "abbr": "DAL",
@@ -504,7 +504,7 @@
    "broadcast": [
     "NBC"
    ],
-   "tickets": "Tickets as low as $182",
+   "tickets": "Tickets as low as $204",
    "neutral": false,
    "home": {
     "abbr": "MIN",
@@ -540,7 +540,7 @@
     "ESPN",
     "ABC"
    ],
-   "tickets": "Tickets as low as $150",
+   "tickets": "Tickets as low as $144",
    "neutral": false,
    "home": {
     "abbr": "KC",
@@ -548,7 +548,7 @@
     "full": "Kansas City Chiefs",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
     "color": "#e31837",
-    "record": "8-3"
+    "record": "9-3"
    },
    "away": {
     "abbr": "NE",

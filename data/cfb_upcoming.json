@@ -4,186 +4,6 @@
  "label": "Week 14",
  "games": [
   {
-   "id": "401869535",
-   "date": "2026-12-04T23:00Z",
-   "name": "Jacksonville State Gamecocks at Liberty Flames",
-   "venue": "Williams Stadium (VA)",
-   "city": "Lynchburg, VA",
-   "broadcast": [
-    "CBSSN"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "2335",
-    "abbr": "LIB",
-    "name": "Liberty",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-    "record": "11-1",
-    "rank": 99,
-    "last5": "5-0"
-   },
-   "away": {
-    "id": "55",
-    "abbr": "JXST",
-    "name": "Jax State",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-    "record": "9-3",
-    "rank": 99,
-    "last5": "4-1"
-   },
-   "spread": -13.5,
-   "spreadDetails": "LIB -13.5",
-   "total": 51.5,
-   "mlHome": -550,
-   "mlAway": 410,
-   "provider": "DraftKings"
-  },
-  {
-   "id": "401869546",
-   "date": "2026-12-05T00:00Z",
-   "name": "Louisiana Tech Bulldogs at Georgia Southern Eagles",
-   "venue": "Allen E. Paulson Stadium",
-   "city": "Statesboro, GA",
-   "broadcast": [
-    "ESPN"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "290",
-    "abbr": "GASO",
-    "name": "GA Southern",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-    "record": "8-4",
-    "rank": 99,
-    "last5": "5-0"
-   },
-   "away": {
-    "id": "2348",
-    "abbr": "LT",
-    "name": "Louisiana Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-    "record": "9-3",
-    "rank": 99,
-    "last5": "4-1"
-   },
-   "spread": -2.5,
-   "spreadDetails": "GASO -2.5",
-   "total": 52.5,
-   "mlHome": -142,
-   "mlAway": 120,
-   "provider": null
-  },
-  {
-   "id": "401869533",
-   "date": "2026-12-05T01:00Z",
-   "name": "Texas Tech Red Raiders at Utah Utes",
-   "venue": "AT&T Stadium",
-   "city": "Arlington, TX",
-   "broadcast": [
-    "ABC"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "254",
-    "abbr": "UTAH",
-    "name": "Utah",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-    "record": "12-0",
-    "rank": 2,
-    "last5": "5-0"
-   },
-   "away": {
-    "id": "2641",
-    "abbr": "TTU",
-    "name": "Texas Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-    "record": "11-1",
-    "rank": 9,
-    "last5": "5-0"
-   },
-   "spread": -2.5,
-   "spreadDetails": "UTAH -2.5",
-   "total": 61.5,
-   "mlHome": -148,
-   "mlAway": 124,
-   "provider": null
-  },
-  {
-   "id": "401869542",
-   "date": "2026-12-05T01:00Z",
-   "name": "San Diego State Aztecs at Boise State Broncos",
-   "venue": "Albertsons Stadium",
-   "city": "Boise, ID",
-   "broadcast": [
-    "CBS"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "68",
-    "abbr": "BOIS",
-    "name": "Boise St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-    "record": "10-2",
-    "rank": 99,
-    "last5": "4-1"
-   },
-   "away": {
-    "id": "21",
-    "abbr": "SDSU",
-    "name": "San Diego St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-    "record": "6-6",
-    "rank": 99,
-    "last5": "3-2"
-   },
-   "spread": -16.5,
-   "spreadDetails": "BOIS -16.5",
-   "total": 57.5,
-   "mlHome": -800,
-   "mlAway": 550,
-   "provider": null
-  },
-  {
-   "id": "401874049",
-   "date": "2026-12-05T02:00Z",
-   "name": "North Dakota State Bison at New Mexico Lobos",
-   "venue": "University Stadium (NM)",
-   "city": "Albuquerque, NM",
-   "broadcast": [
-    "Fox"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "167",
-    "abbr": "UNM",
-    "name": "New Mexico",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-    "record": "10-2",
-    "rank": 99,
-    "last5": "4-1"
-   },
-   "away": {
-    "id": "2449",
-    "abbr": "NDSU",
-    "name": "N Dakota St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
-    "record": "10-2",
-    "rank": 99,
-    "last5": "4-1"
-   },
-   "spread": -7.0,
-   "spreadDetails": "UNM -7",
-   "total": 39.5,
-   "mlHome": -285,
-   "mlAway": 230,
-   "provider": null
-  },
-  {
    "id": "401858318",
    "date": "2026-12-05T17:00Z",
    "name": "Wake Forest Demon Deacons at Miami Hurricanes",
@@ -212,12 +32,12 @@
     "rank": 7,
     "last5": "5-0"
    },
-   "spread": -3.5,
-   "spreadDetails": "MIA -3.5",
-   "total": 57.5,
-   "mlHome": -166,
-   "mlAway": 140,
-   "provider": null
+   "spread": -3.0,
+   "spreadDetails": "MIA -3",
+   "total": 58.5,
+   "mlHome": -155,
+   "mlAway": 130,
+   "provider": "DraftKings"
   },
   {
    "id": "401869536",
@@ -251,8 +71,8 @@
    "spread": 7.5,
    "spreadDetails": "TOL -7.5",
    "total": 48.5,
-   "mlHome": 235,
-   "mlAway": -290,
+   "mlHome": 245,
+   "mlAway": -305,
    "provider": null
   },
   {
@@ -284,11 +104,11 @@
     "rank": 3,
     "last5": "5-0"
    },
-   "spread": -9.5,
-   "spreadDetails": "UGA -9.5",
-   "total": 44.5,
-   "mlHome": -375,
-   "mlAway": 295,
+   "spread": -8.5,
+   "spreadDetails": "UGA -8.5",
+   "total": 43.5,
+   "mlHome": -345,
+   "mlAway": 275,
    "provider": null
   },
   {
@@ -356,253 +176,30 @@
     "rank": 99,
     "last5": "3-2"
    },
-   "spread": -7.0,
-   "spreadDetails": "UTSA -7",
-   "total": 54.5,
-   "mlHome": -278,
-   "mlAway": 225,
+   "spread": -4.5,
+   "spreadDetails": "UTSA -4.5",
+   "total": 57.5,
+   "mlHome": -205,
+   "mlAway": 170,
    "provider": null
   }
  ],
  "matchups": [
   {
-   "gid": "401869535",
-   "game": "JXST @ LIB",
-   "date": "2026-12-04T23:00Z",
-   "spread": "LIB -13.5",
-   "total": 51.5,
-   "home": {
-    "abbr": "LIB",
-    "name": "Liberty",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2335.png",
-    "record": "11-1",
-    "ml": -550,
-    "fair": 0.8118668596237336,
-    "off": 75,
-    "def": 62,
-    "ptsFor": 35.417,
-    "ptsAgainst": 15.667
-   },
-   "away": {
-    "abbr": "JXST",
-    "name": "Jax State",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
-    "record": "9-3",
-    "ml": 410,
-    "fair": 0.18813314037626627,
-    "off": 31,
-    "def": 44,
-    "ptsFor": 28.25,
-    "ptsAgainst": 20.083
-   },
-   "winner": "LIB",
-   "winChance": 0.8118668596237336,
-   "pick": {
-    "abbr": "LIB",
-    "ml": -550,
-    "fair": 0.8118668596237336
-   },
-   "props": [],
-   "kalshi": [],
-   "spreadBet": null,
-   "ourMargin": 5.8
-  },
-  {
-   "gid": "401869546",
-   "game": "LT @ GASO",
-   "date": "2026-12-05T00:00Z",
-   "spread": "GASO -2.5",
-   "total": 52.5,
-   "home": {
-    "abbr": "GASO",
-    "name": "GA Southern",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
-    "record": "8-4",
-    "ml": -142,
-    "fair": 0.5634920634920635,
-    "off": 34,
-    "def": 57,
-    "ptsFor": 29.917,
-    "ptsAgainst": 17.0
-   },
-   "away": {
-    "abbr": "LT",
-    "name": "Louisiana Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
-    "record": "9-3",
-    "ml": 120,
-    "fair": 0.43650793650793646,
-    "off": 39,
-    "def": 44,
-    "ptsFor": 34.667,
-    "ptsAgainst": 21.583
-   },
-   "winner": "GASO",
-   "winChance": 0.5634920634920635,
-   "pick": {
-    "abbr": "GASO",
-    "ml": -142,
-    "fair": 0.5634920634920635
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Over 33.5 points",
-     "yes_ask": 0.88,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC04LTGASO-34",
-     "game": "KXNCAAFTOTAL-26DEC04LTGASO",
-     "kickoff": "2026-12-05T00:00Z",
-     "espn_teams": [
-      "290",
-      "2348"
-     ]
-    }
-   ],
-   "spreadBet": null,
-   "ourMargin": -0.1
-  },
-  {
-   "gid": "401869533",
-   "game": "TTU @ UTAH",
-   "date": "2026-12-05T01:00Z",
-   "spread": "UTAH -2.5",
-   "total": 61.5,
-   "home": {
-    "abbr": "UTAH",
-    "name": "Utah",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
-    "record": "12-0",
-    "ml": -148,
-    "fair": 0.5720596355604638,
-    "off": 78,
-    "def": 41,
-    "ptsFor": 39.083,
-    "ptsAgainst": 19.25
-   },
-   "away": {
-    "abbr": "TTU",
-    "name": "Texas Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2641.png",
-    "record": "11-1",
-    "ml": 124,
-    "fair": 0.42794036443953615,
-    "off": 64,
-    "def": 35,
-    "ptsFor": 38.167,
-    "ptsAgainst": 23.417
-   },
-   "winner": "UTAH",
-   "winChance": 0.5720596355604638,
-   "pick": {
-    "abbr": "UTAH",
-    "ml": -148,
-    "fair": 0.5720596355604638
-   },
-   "props": [],
-   "kalshi": [],
-   "spreadBet": null,
-   "ourMargin": 2.5
-  },
-  {
-   "gid": "401869542",
-   "game": "SDSU @ BOIS",
-   "date": "2026-12-05T01:00Z",
-   "spread": "BOIS -16.5",
-   "total": 57.5,
-   "home": {
-    "abbr": "BOIS",
-    "name": "Boise St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/68.png",
-    "record": "10-2",
-    "ml": -800,
-    "fair": 0.8524590163934427,
-    "off": 81,
-    "def": 16,
-    "ptsFor": 38.833,
-    "ptsAgainst": 26.5
-   },
-   "away": {
-    "abbr": "SDSU",
-    "name": "San Diego St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
-    "record": "6-6",
-    "ml": 550,
-    "fair": 0.1475409836065574,
-    "off": 11,
-    "def": 17,
-    "ptsFor": 25.333,
-    "ptsAgainst": 30.167
-   },
-   "winner": "BOIS",
-   "winChance": 0.8524590163934427,
-   "pick": {
-    "abbr": "BOIS",
-    "ml": -800,
-    "fair": 0.8524590163934427
-   },
-   "props": [],
-   "kalshi": [],
-   "spreadBet": null,
-   "ourMargin": 8.6
-  },
-  {
-   "gid": "401874049",
-   "game": "NDSU @ UNM",
-   "date": "2026-12-05T02:00Z",
-   "spread": "UNM -7",
-   "total": 39.5,
-   "home": {
-    "abbr": "UNM",
-    "name": "New Mexico",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/167.png",
-    "record": "10-2",
-    "ml": -285,
-    "fair": 0.7095435684647302,
-    "off": 41,
-    "def": 85,
-    "ptsFor": 32.833,
-    "ptsAgainst": 12.917
-   },
-   "away": {
-    "abbr": "NDSU",
-    "name": "N Dakota St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
-    "record": "10-2",
-    "ml": 230,
-    "fair": 0.2904564315352697,
-    "off": 16,
-    "def": 74,
-    "ptsFor": 28.583,
-    "ptsAgainst": 14.667
-   },
-   "winner": "UNM",
-   "winChance": 0.7095435684647302,
-   "pick": {
-    "abbr": "UNM",
-    "ml": -285,
-    "fair": 0.7095435684647302
-   },
-   "props": [],
-   "kalshi": [],
-   "spreadBet": null,
-   "ourMargin": 3.0
-  },
-  {
    "gid": "401858318",
    "game": "WAKE @ MIA",
    "date": "2026-12-05T17:00Z",
-   "spread": "MIA -3.5",
-   "total": 57.5,
+   "spread": "MIA -3",
+   "total": 58.5,
    "home": {
     "abbr": "MIA",
     "name": "Miami",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
     "record": "11-1",
-    "ml": -166,
-    "fair": 0.5996387718242023,
-    "off": 81,
-    "def": 56,
+    "ml": -155,
+    "fair": 0.5829926410466066,
+    "off": 78,
+    "def": 53,
     "ptsFor": 42.833,
     "ptsAgainst": 19.083
    },
@@ -611,25 +208,25 @@
     "name": "Wake Forest",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
     "record": "11-1",
-    "ml": 140,
-    "fair": 0.4003612281757977,
+    "ml": 130,
+    "fair": 0.4170073589533933,
     "off": 85,
-    "def": 51,
+    "def": 44,
     "ptsFor": 43.333,
     "ptsAgainst": 15.5
    },
    "winner": "MIA",
-   "winChance": 0.5996387718242023,
+   "winChance": 0.5829926410466066,
    "pick": {
     "abbr": "MIA",
-    "ml": -166,
-    "fair": 0.5996387718242023
+    "ml": -155,
+    "fair": 0.5829926410466066
    },
    "props": [],
    "kalshi": [
     {
      "title": "Over 37.5 points",
-     "yes_ask": 0.94,
+     "yes_ask": 0.93,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC05WAKEMIA-38",
      "game": "KXNCAAFTOTAL-26DEC05WAKEMIA",
@@ -654,10 +251,10 @@
     "name": "Buffalo",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2084.png",
     "record": "9-3",
-    "ml": 235,
-    "fair": 0.28644876973925815,
-    "off": 12,
-    "def": 20,
+    "ml": 245,
+    "fair": 0.27792074112197634,
+    "off": 11,
+    "def": 18,
     "ptsFor": 25.0,
     "ptsAgainst": 22.583
    },
@@ -666,22 +263,35 @@
     "name": "Toledo",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
     "record": "10-2",
-    "ml": -290,
-    "fair": 0.7135512302607419,
-    "off": 53,
-    "def": 53,
+    "ml": -305,
+    "fair": 0.7220792588780237,
+    "off": 54,
+    "def": 44,
     "ptsFor": 33.0,
     "ptsAgainst": 20.917
    },
    "winner": "TOL",
-   "winChance": 0.7135512302607419,
+   "winChance": 0.7220792588780237,
    "pick": {
     "abbr": "TOL",
-    "ml": -290,
-    "fair": 0.7135512302607419
+    "ml": -305,
+    "fair": 0.7220792588780237
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 29.5 points",
+     "yes_ask": 0.93,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-26DEC05TOLBUFF-30",
+     "game": "KXNCAAFTOTAL-26DEC05TOLBUFF",
+     "kickoff": "2026-12-05T17:00Z",
+     "espn_teams": [
+      "2084",
+      "2649"
+     ]
+    }
+   ],
    "spreadBet": null,
    "ourMargin": -4.8
   },
@@ -689,15 +299,15 @@
    "gid": "401869545",
    "game": "TEX @ UGA",
    "date": "2026-12-05T21:00Z",
-   "spread": "UGA -9.5",
-   "total": 44.5,
+   "spread": "UGA -8.5",
+   "total": 43.5,
    "home": {
     "abbr": "UGA",
     "name": "Georgia",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/61.png",
     "record": "11-1",
-    "ml": -375,
-    "fair": 0.7571884984025559,
+    "ml": -345,
+    "fair": 0.7440690150970525,
     "off": 85,
     "def": 83,
     "ptsFor": 42.917,
@@ -708,22 +318,35 @@
     "name": "Texas",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
     "record": "10-2",
-    "ml": 295,
-    "fair": 0.2428115015974441,
-    "off": 18,
-    "def": 77,
+    "ml": 275,
+    "fair": 0.2559309849029475,
+    "off": 15,
+    "def": 76,
     "ptsFor": 30.25,
     "ptsAgainst": 15.583
    },
    "winner": "UGA",
-   "winChance": 0.7571884984025559,
+   "winChance": 0.7440690150970525,
    "pick": {
     "abbr": "UGA",
-    "ml": -375,
-    "fair": 0.7571884984025559
+    "ml": -345,
+    "fair": 0.7440690150970525
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 24.5 points",
+     "yes_ask": 0.93,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-26DEC05TEXUGA-25",
+     "game": "KXNCAAFTOTAL-26DEC05TEXUGA",
+     "kickoff": "2026-12-05T21:00Z",
+     "espn_teams": [
+      "61",
+      "251"
+     ]
+    }
+   ],
    "spreadBet": null,
    "ourMargin": 7.8
   },
@@ -740,8 +363,8 @@
     "record": "10-2",
     "ml": -650,
     "fair": 0.8316498316498315,
-    "off": 54,
-    "def": 79,
+    "off": 46,
+    "def": 81,
     "ptsFor": 32.0,
     "ptsAgainst": 13.833
    },
@@ -752,8 +375,8 @@
     "record": "10-2",
     "ml": 470,
     "fair": 0.16835016835016833,
-    "off": 31,
-    "def": 72,
+    "off": 22,
+    "def": 68,
     "ptsFor": 29.167,
     "ptsAgainst": 17.0
    },
@@ -773,17 +396,17 @@
    "gid": "401869532",
    "game": "UNT @ UTSA",
    "date": "2026-12-06T01:00Z",
-   "spread": "UTSA -7",
-   "total": 54.5,
+   "spread": "UTSA -4.5",
+   "total": 57.5,
    "home": {
     "abbr": "UTSA",
     "name": "UTSA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2636.png",
     "record": "10-2",
-    "ml": -278,
-    "fair": 0.705033164260632,
-    "off": 38,
-    "def": 18,
+    "ml": -205,
+    "fair": 0.644729178800233,
+    "off": 33,
+    "def": 17,
     "ptsFor": 31.583,
     "ptsAgainst": 26.917
    },
@@ -792,22 +415,35 @@
     "name": "North Texas",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
     "record": "8-4",
-    "ml": 225,
-    "fair": 0.2949668357393679,
-    "off": 75,
+    "ml": 170,
+    "fair": 0.35527082119976705,
+    "off": 70,
     "def": 15,
     "ptsFor": 38.75,
     "ptsAgainst": 29.083
    },
    "winner": "UTSA",
-   "winChance": 0.705033164260632,
+   "winChance": 0.644729178800233,
    "pick": {
     "abbr": "UTSA",
-    "ml": -278,
-    "fair": 0.705033164260632
+    "ml": -205,
+    "fair": 0.644729178800233
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 33.5 points",
+     "yes_ask": 0.94,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-26DEC05UNTUTSA-34",
+     "game": "KXNCAAFTOTAL-26DEC05UNTUTSA",
+     "kickoff": "2026-12-06T01:00Z",
+     "espn_teams": [
+      "2636",
+      "249"
+     ]
+    }
+   ],
    "spreadBet": null,
    "ourMargin": -2.5
   }

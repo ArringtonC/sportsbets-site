@@ -111,7 +111,7 @@
    "venue": "Lambeau Field",
    "city": "Green Bay, WI",
    "broadcast": [],
-   "tickets": "Tickets as low as $171",
+   "tickets": "Tickets as low as $159",
    "neutral": false,
    "home": {
     "abbr": "GB",
@@ -144,7 +144,7 @@
    "venue": "Lucas Oil Stadium",
    "city": "Indianapolis, IN",
    "broadcast": [],
-   "tickets": "Tickets as low as $25",
+   "tickets": "Tickets as low as $26",
    "neutral": false,
    "home": {
     "abbr": "IND",
@@ -177,7 +177,7 @@
    "venue": "Arrowhead Stadium",
    "city": "Kansas City, MO",
    "broadcast": [],
-   "tickets": "Tickets as low as $89",
+   "tickets": "Tickets as low as $83",
    "neutral": false,
    "home": {
     "abbr": "KC",
@@ -185,7 +185,7 @@
     "full": "Kansas City Chiefs",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
     "color": "#e31837",
-    "record": "8-3"
+    "record": "9-3"
    },
    "away": {
     "abbr": "LV",
@@ -218,7 +218,7 @@
     "full": "Los Angeles Rams",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
     "color": "#003594",
-    "record": "7-4"
+    "record": "7-5"
    },
    "away": {
     "abbr": "SEA",
@@ -243,7 +243,7 @@
    "venue": "U.S. Bank Stadium",
    "city": "Minneapolis, MN",
    "broadcast": [],
-   "tickets": "Tickets as low as $214",
+   "tickets": "Tickets as low as $219",
    "neutral": false,
    "home": {
     "abbr": "MIN",
@@ -276,7 +276,7 @@
    "venue": "Gillette Stadium",
    "city": "Foxborough, MA",
    "broadcast": [],
-   "tickets": "Tickets as low as $78",
+   "tickets": "Tickets as low as $76",
    "neutral": false,
    "home": {
     "abbr": "NE",
@@ -342,7 +342,7 @@
    "venue": "MetLife Stadium",
    "city": "East Rutherford, NJ",
    "broadcast": [],
-   "tickets": "Tickets as low as $98",
+   "tickets": "Tickets as low as $102",
    "neutral": false,
    "home": {
     "abbr": "NYG",
@@ -375,7 +375,7 @@
    "venue": "State Farm Stadium",
    "city": "Glendale, AZ",
    "broadcast": [],
-   "tickets": "Tickets as low as $70",
+   "tickets": "Tickets as low as $85",
    "neutral": false,
    "home": {
     "abbr": "ARI",
@@ -408,7 +408,7 @@
    "venue": "Northwest Stadium",
    "city": "Landover, MD",
    "broadcast": [],
-   "tickets": "Tickets as low as $140",
+   "tickets": "Tickets as low as $146",
    "neutral": false,
    "home": {
     "abbr": "WSH",
@@ -441,7 +441,7 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte, NC",
    "broadcast": [],
-   "tickets": "Tickets as low as $60",
+   "tickets": "Tickets as low as $51",
    "neutral": false,
    "home": {
     "abbr": "CAR",
@@ -474,7 +474,7 @@
    "venue": "M&T Bank Stadium",
    "city": "Baltimore, MD",
    "broadcast": [],
-   "tickets": "Tickets as low as $73",
+   "tickets": "Tickets as low as $56",
    "neutral": false,
    "home": {
     "abbr": "BAL",
@@ -507,7 +507,7 @@
    "venue": "Reliant Stadium",
    "city": "Houston, TX",
    "broadcast": [],
-   "tickets": "Tickets as low as $50",
+   "tickets": "Tickets as low as $51",
    "neutral": false,
    "home": {
     "abbr": "HOU",
