@@ -1,0 +1,98 @@
+{
+ "before": {
+  "games": 1990,
+  "nudge": -0.11,
+  "pick_right": 0.6239837398373984,
+  "brier_market": 0.2064567895567392,
+  "brier_nudged": 0.2067903620654082,
+  "bets": {
+   "favorite": {
+    "name": "favorite",
+    "n": 1990,
+    "won": 0.6814070351758794,
+    "roi": -0.010655745620071565,
+    "t": -0.44646822084633525,
+    "seasons": 10,
+    "real": false,
+    "end": 575.9,
+    "low": 419.74,
+    "holdout_n": 624,
+    "holdout_end": 1029.72
+   },
+   "warning": {
+    "name": "warning",
+    "n": 453,
+    "won": 0.3708609271523179,
+    "roi": -0.08851722436268888,
+    "t": -1.4974400409908701,
+    "seasons": 10,
+    "real": false,
+    "end": 0.17,
+    "low": 0.17,
+    "holdout_n": 139,
+    "holdout_end": 868.96
+   },
+   "value": {
+    "name": "value",
+    "n": 155,
+    "won": 0.23870967741935484,
+    "roi": -0.05819354838709678,
+    "t": -0.5528588720697208,
+    "seasons": 3,
+    "real": false,
+    "end": 819.6,
+    "low": 802.8,
+    "holdout_n": 155,
+    "holdout_end": 819.6
+   }
+  }
+ },
+ "after": {
+  "games": 1990,
+  "nudge": -0.08,
+  "pick_right": 0.625,
+  "brier_market": 0.2064567895567392,
+  "brier_nudged": 0.20669367551127166,
+  "bets": {
+   "favorite": {
+    "name": "favorite",
+    "n": 1990,
+    "won": 0.6814070351758794,
+    "roi": -0.010655745620071565,
+    "t": -0.44646822084633525,
+    "seasons": 10,
+    "real": false,
+    "end": 575.9,
+    "low": 419.74,
+    "holdout_n": 624,
+    "holdout_end": 1029.72
+   },
+   "warning": {
+    "name": "warning",
+    "n": 448,
+    "won": 0.37276785714285715,
+    "roi": -0.08673397846401028,
+    "t": -1.0378664765716372,
+    "seasons": 10,
+    "real": false,
+    "end": 18.7,
+    "low": 18.7,
+    "holdout_n": 141,
+    "holdout_end": 862.37
+   },
+   "value": {
+    "name": "value",
+    "n": 139,
+    "won": 0.22302158273381295,
+    "roi": -0.09827338129496403,
+    "t": -2.1344529340717973,
+    "seasons": 3,
+    "real": true,
+    "end": 726.8,
+    "low": 726.8,
+    "holdout_n": 139,
+    "holdout_end": 726.8
+   }
+  }
+ }
+}
