@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "week": 2,
+ "week": 16,
  "label": "Bowls & playoff",
  "games": [
   {
@@ -1728,7 +1728,7 @@
    "kalshi": [
     {
      "title": "Over 39.5 points",
-     "yes_ask": 0.83,
+     "yes_ask": 0.84,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC15KENNTLSA-40",
      "game": "KXNCAAFTOTAL-26DEC15KENNTLSA",
