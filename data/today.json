@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T11:15",
+ "asOf": "2026-12-13T11:24",
  "week": 14,
  "legs": [
   {
@@ -348,7 +348,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 83.5,
+   "line": 82.5,
    "player": "Kenneth Walker III",
    "pos": "RB",
    "team": "KC",
@@ -357,7 +357,7 @@
    "games": 9,
    "over": 5,
    "avg": 103.6,
-   "chance": 0.657,
+   "chance": 0.664,
    "game": "KC @ CIN",
    "ask": null
   },
@@ -455,7 +455,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 185.5,
+   "line": 186.5,
    "player": "Shedeur Sanders",
    "pos": "QB",
    "team": "CLE",
@@ -464,12 +464,12 @@
    "games": 6,
    "over": 2,
    "avg": 84.7,
-   "chance": 0.225,
+   "chance": 0.223,
    "game": "ATL @ CLE"
   },
   {
    "kind": "rush yds",
-   "line": 90.5,
+   "line": 89.5,
    "player": "Bijan Robinson",
    "pos": "RB",
    "team": "ATL",
@@ -478,13 +478,13 @@
    "games": 12,
    "over": 4,
    "avg": 93.3,
-   "chance": 0.524,
+   "chance": 0.532,
    "game": "ATL @ CLE",
-   "ask": null
+   "ask": 0.52
   },
   {
    "kind": "rec yds",
-   "line": 57.5,
+   "line": 56.5,
    "player": "Drake London",
    "pos": "WR",
    "team": "ATL",
@@ -495,7 +495,7 @@
    "games": 12,
    "over": 9,
    "avg": 83.1,
-   "chance": 0.702,
+   "chance": 0.709,
    "game": "ATL @ CLE",
    "ask": null
   },
@@ -514,7 +514,7 @@
    "avg": 5.3,
    "chance": 0.639,
    "game": "ATL @ CLE",
-   "ask": 0.5
+   "ask": 0.49
   },
   {
    "kind": "pass TDs",
@@ -544,7 +544,7 @@
    "teammatesOut": [
     "Jahmyr Gibbs (RB)"
    ],
-   "ask": 0.55
+   "ask": 0.57
   },
   {
    "kind": "anytime TD",
@@ -589,7 +589,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 285.5,
+   "line": 286.5,
    "player": "Jared Goff",
    "pos": "QB",
    "team": "DET",
@@ -598,7 +598,7 @@
    "games": 12,
    "over": 5,
    "avg": 273.9,
-   "chance": 0.449,
+   "chance": 0.445,
    "game": "TEN @ DET",
    "ask": null
   },
@@ -619,7 +619,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 71.5,
+   "line": 70.5,
    "player": "Sione Vaki",
    "pos": "RB",
    "team": "DET",
@@ -630,7 +630,7 @@
    "games": 12,
    "over": 0,
    "avg": 19.2,
-   "chance": 0.114,
+   "chance": 0.12,
    "game": "TEN @ DET"
   },
   {
@@ -742,7 +742,7 @@
   },
   {
    "kind": "rush yds",
-   "line": 76.5,
+   "line": 73.5,
    "player": "Kyle Monangai",
    "pos": "RB",
    "team": "CHI",
@@ -753,7 +753,7 @@
    "games": 7,
    "over": 2,
    "avg": 58.9,
-   "chance": 0.599,
+   "chance": 0.614,
    "game": "CHI @ MIA",
    "ask": null
   },
@@ -788,7 +788,7 @@
    "avg": 4.9,
    "chance": 0.586,
    "game": "CHI @ MIA",
-   "ask": 0.5
+   "ask": 0.47
   },
   {
    "kind": "pass TDs",
@@ -818,7 +818,7 @@
    "teammatesOut": [
     "Dallen Bentley (TE)"
    ],
-   "ask": 0.54
+   "ask": 0.53
   },
   {
    "kind": "anytime TD",
@@ -868,7 +868,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 207.5,
+   "line": 205.5,
    "player": "Bo Nix",
    "pos": "QB",
    "team": "DEN",
@@ -877,7 +877,7 @@
    "games": 12,
    "over": 7,
    "avg": 198.5,
-   "chance": 0.445,
+   "chance": 0.457,
    "game": "DEN @ NYJ"
   },
   {
@@ -1055,7 +1055,7 @@
    "avg": 6.6,
    "chance": 0.64,
    "game": "IND @ PHI",
-   "ask": 0.47
+   "ask": 0.48
   },
   {
    "kind": "pass TDs",
@@ -1137,7 +1137,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 264.5,
+   "line": 262.5,
    "player": "C.J. Stroud",
    "pos": "QB",
    "team": "HOU",
@@ -1146,13 +1146,13 @@
    "games": 12,
    "over": 6,
    "avg": 270.0,
-   "chance": 0.525,
+   "chance": 0.534,
    "game": "HOU @ WSH",
    "ask": null
   },
   {
    "kind": "rec yds",
-   "line": 61.5,
+   "line": 62.5,
    "player": "Nico Collins",
    "pos": "WR",
    "team": "HOU",
@@ -1164,13 +1164,13 @@
    "games": 10,
    "over": 5,
    "avg": 65.3,
-   "chance": 0.542,
+   "chance": 0.531,
    "game": "HOU @ WSH",
    "ask": null
   },
   {
    "kind": "rush yds",
-   "line": 48.5,
+   "line": 47.5,
    "player": "Jacory Croskey-Merritt",
    "pos": "RB",
    "team": "WSH",
@@ -1181,7 +1181,7 @@
    "games": 8,
    "over": 3,
    "avg": 44.0,
-   "chance": 0.423,
+   "chance": 0.44,
    "game": "HOU @ WSH"
   },
   {
@@ -1229,7 +1229,7 @@
    "teammatesOut": [
     "Darren Waller (TE)"
    ],
-   "ask": 0.65
+   "ask": 0.64
   },
   {
    "kind": "anytime TD",
@@ -1336,7 +1336,7 @@
    "avg": 6.3,
    "chance": 0.618,
    "game": "NO @ CAR",
-   "ask": 0.45
+   "ask": 0.44
   },
   {
    "kind": "pass TDs",
@@ -1367,7 +1367,7 @@
     "Rashod Bateman (WR)",
     "Adam Randall (RB)"
    ],
-   "ask": 0.58
+   "ask": 0.57
   },
   {
    "kind": "anytime TD",
@@ -1464,10 +1464,12 @@
   {
    "kind": "receptions",
    "line": 6.5,
-   "player": "?",
-   "pos": "",
-   "team": "",
-   "teammatesOut": [],
+   "player": "Zay Flowers",
+   "pos": "WR",
+   "team": "BAL",
+   "teammatesOut": [
+    "Rashod Bateman (WR)"
+   ],
    "lift": 1.0,
    "games": 11,
    "over": 4,
@@ -1852,7 +1854,7 @@
    "avg": 7.3,
    "chance": 0.624,
    "game": "NYG @ SEA",
-   "ask": 0.53
+   "ask": 0.54
   },
   {
    "kind": "pass TDs",
@@ -1952,16 +1954,16 @@
   },
   {
    "kind": "rec yds",
-   "line": 74.5,
-   "player": "Matthew Golden",
+   "line": 73.5,
+   "player": "Christian Watson",
    "pos": "WR",
    "team": "GB",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 12,
-   "over": 7,
-   "avg": 85.7,
-   "chance": 0.603,
+   "over": 6,
+   "avg": 90.3,
+   "chance": 0.644,
    "game": "BUF @ GB",
    "ask": null
   },
@@ -2024,19 +2026,6 @@
   {
    "kind": "anytime TD",
    "line": "yes",
-   "player": "Max Hurleman",
-   "pos": "WR",
-   "games": 3,
-   "over": 1,
-   "avg": 0.33,
-   "chance": 0.277,
-   "team": "PIT",
-   "game": "PIT @ JAX",
-   "teammatesOut": []
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
    "player": "J.K. Dobbins",
    "pos": "RB",
    "games": 10,
@@ -2048,6 +2037,19 @@
    "teammatesOut": [
     "Parker Washington (WR)"
    ]
+  },
+  {
+   "kind": "anytime TD",
+   "line": "yes",
+   "player": "Roman Wilson",
+   "pos": "WR",
+   "games": 8,
+   "over": 2,
+   "avg": 0.25,
+   "chance": 0.226,
+   "team": "PIT",
+   "game": "PIT @ JAX",
+   "teammatesOut": []
   },
   {
    "kind": "pass yds",
@@ -3414,25 +3416,13 @@
   ]
  },
  "kalshi": {
-  "snapshot": "2026-12-13_0003",
-  "snaps": 9,
+  "snapshot": "2026-12-13_1718",
+  "snaps": 10,
   "graded": 23265,
   "easy": [
    {
-    "player": "Woody Marks",
-    "title": "Woody Marks: 15+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.96,
-    "game": "HOUWAS",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "34",
-     "28"
-    ]
-   },
-   {
     "player": "Kyle Monangai",
-    "title": "Kyle Monangai: 20+ rushing yards",
+    "title": "Kyle Monangai: 25+ rushing yards",
     "kind": "rush yds",
     "yes_ask": 0.96,
     "game": "CHIMIA",
@@ -3440,42 +3430,6 @@
     "espn_teams": [
      "3",
      "15"
-    ]
-   },
-   {
-    "player": "Christian Watson",
-    "title": "Christian Watson: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.96,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Luther Burden III",
-    "title": "Luther Burden III: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.96,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
-    "player": "Justin Herbert",
-    "title": "Justin Herbert: 2+ rushing attempts",
-    "kind": "rush att",
-    "yes_ask": 0.96,
-    "game": "LACLV",
-    "kickoff": "2026-12-13T21:05Z",
-    "espn_teams": [
-     "24",
-     "13"
     ]
    },
    {
@@ -3491,39 +3445,39 @@
     ]
    },
    {
-    "player": "Rashod Bateman",
-    "title": "Rashod Bateman: 15+ receiving yards",
-    "kind": "rec yds",
+    "player": "Kyle Monangai",
+    "title": "Kyle Monangai: 30+ rushing yards",
+    "kind": "rush yds",
     "yes_ask": 0.95,
-    "game": "TBBAL",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "27",
-     "33"
+     "3",
+     "15"
     ]
    },
    {
-    "player": "Fernando Mendoza",
-    "title": "Fernando Mendoza: 2+ rushing attempts",
-    "kind": "rush att",
+    "player": "Jakobi Meyers",
+    "title": "Jakobi Meyers: 2+ receptions",
+    "kind": "receptions",
     "yes_ask": 0.95,
-    "game": "LACLV",
-    "kickoff": "2026-12-13T21:05Z",
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
     "espn_teams": [
-     "24",
-     "13"
+     "23",
+     "30"
     ]
    },
    {
-    "player": "Tee Higgins",
-    "title": "Tee Higgins: 2+ receptions",
+    "player": "Christian Watson",
+    "title": "Christian Watson: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.94,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
     "espn_teams": [
-     "12",
-     "4"
+     "2",
+     "9"
     ]
    },
    {
@@ -3539,22 +3493,10 @@
     ]
    },
    {
-    "player": "DJ Moore",
-    "title": "DJ Moore: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.93,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Ladd McConkey",
-    "title": "Ladd McConkey: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.93,
+    "player": "Fernando Mendoza",
+    "title": "Fernando Mendoza: 2+ rushing attempts",
+    "kind": "rush att",
+    "yes_ask": 0.94,
     "game": "LACLV",
     "kickoff": "2026-12-13T21:05Z",
     "espn_teams": [
@@ -3563,39 +3505,51 @@
     ]
    },
    {
-    "player": "Garrett Wilson",
-    "title": "Garrett Wilson: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.93,
-    "game": "DENNYJ",
-    "kickoff": "2026-12-13T18:00Z",
+    "player": "Justin Herbert",
+    "title": "Justin Herbert: 2+ rushing attempts",
+    "kind": "rush att",
+    "yes_ask": 0.94,
+    "game": "LACLV",
+    "kickoff": "2026-12-13T21:05Z",
     "espn_teams": [
-     "7",
-     "20"
+     "24",
+     "13"
     ]
    },
    {
-    "player": "Carnell Tate",
-    "title": "Carnell Tate: 3+ receptions",
+    "player": "Tee Higgins",
+    "title": "Tee Higgins: 2+ receptions",
     "kind": "receptions",
+    "yes_ask": 0.93,
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "12",
+     "4"
+    ]
+   },
+   {
+    "player": "Luther Burden III",
+    "title": "Luther Burden III: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.93,
+    "game": "CHIMIA",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "3",
+     "15"
+    ]
+   },
+   {
+    "player": "Jared Goff",
+    "title": "Jared Goff: 1+ passing touchdowns",
+    "kind": "pass TDs",
     "yes_ask": 0.93,
     "game": "TENDET",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
      "10",
      "8"
-    ]
-   },
-   {
-    "player": "Drake London",
-    "title": "Drake London: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.93,
-    "game": "ATLCLE",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "1",
-     "5"
     ]
    },
    {
@@ -3611,22 +3565,82 @@
     ]
    },
    {
-    "player": "Khalil Shakir",
-    "title": "Khalil Shakir: 10+ receiving yards",
-    "kind": "rec yds",
+    "player": "Ladd McConkey",
+    "title": "Ladd McConkey: 2+ receptions",
+    "kind": "receptions",
     "yes_ask": 0.92,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
+    "game": "LACLV",
+    "kickoff": "2026-12-13T21:05Z",
     "espn_teams": [
-     "2",
-     "9"
+     "24",
+     "13"
+    ]
+   },
+   {
+    "player": "Garrett Wilson",
+    "title": "Garrett Wilson: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.92,
+    "game": "DENNYJ",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "7",
+     "20"
+    ]
+   },
+   {
+    "player": "Carnell Tate",
+    "title": "Carnell Tate: 3+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.92,
+    "game": "TENDET",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "10",
+     "8"
+    ]
+   },
+   {
+    "player": "Drake London",
+    "title": "Drake London: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.92,
+    "game": "ATLCLE",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "player": "Shedeur Sanders",
+    "title": "Shedeur Sanders: 3+ rushing attempts",
+    "kind": "rush att",
+    "yes_ask": 0.92,
+    "game": "ATLCLE",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "player": "Woody Marks",
+    "title": "Woody Marks: 15+ rushing yards",
+    "kind": "rush yds",
+    "yes_ask": 0.91,
+    "game": "HOUWAS",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "34",
+     "28"
     ]
    },
    {
     "player": "Isaiah Likely",
     "title": "Isaiah Likely: 2+ receptions",
     "kind": "receptions",
-    "yes_ask": 0.92,
+    "yes_ask": 0.91,
     "game": "NYGSEA",
     "kickoff": "2026-12-13T21:25Z",
     "espn_teams": [
@@ -3638,7 +3652,7 @@
     "player": "Ja'Marr Chase",
     "title": "Ja'Marr Chase: 4+ receptions",
     "kind": "receptions",
-    "yes_ask": 0.92,
+    "yes_ask": 0.91,
     "game": "KCCIN",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
@@ -3647,22 +3661,10 @@
     ]
    },
    {
-    "player": "Chig Okonkwo",
-    "title": "Chig Okonkwo: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.92,
-    "game": "HOUWAS",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "34",
-     "28"
-    ]
-   },
-   {
     "player": "Tyler Warren",
     "title": "Tyler Warren: 2+ receptions",
     "kind": "receptions",
-    "yes_ask": 0.92,
+    "yes_ask": 0.91,
     "game": "INDPHI",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
@@ -3671,10 +3673,10 @@
     ]
    },
    {
-    "player": "Jared Goff",
-    "title": "Jared Goff: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.92,
+    "player": "Sam LaPorta",
+    "title": "Sam LaPorta: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.91,
     "game": "TENDET",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
@@ -3683,10 +3685,22 @@
     ]
    },
    {
+    "player": "Kyle Monangai",
+    "title": "Kyle Monangai: 12+ rushing attempts",
+    "kind": "rush att",
+    "yes_ask": 0.91,
+    "game": "CHIMIA",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "3",
+     "15"
+    ]
+   },
+   {
     "player": "Anthony Richardson Sr.",
     "title": "Anthony Richardson Sr.: 10+ passing completions",
     "kind": "pass comp",
-    "yes_ask": 0.92,
+    "yes_ask": 0.91,
     "game": "INDPHI",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
@@ -3698,84 +3712,24 @@
     "player": "Andy Dalton",
     "title": "Andy Dalton: 11+ passing completions",
     "kind": "pass comp",
-    "yes_ask": 0.92,
-    "game": "ATLCLE",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "1",
-     "5"
-    ]
-   },
-   {
-    "player": "Jordan Love",
-    "title": "Jordan Love: 175+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.91,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Cam Ward",
-    "title": "Cam Ward: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.91,
-    "game": "TENDET",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "10",
-     "8"
-    ]
-   },
-   {
-    "player": "Chris Olave",
-    "title": "Chris Olave: 20+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.91,
-    "game": "NOCAR",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "18",
-     "29"
-    ]
-   },
-   {
-    "player": "Jaxon Smith-Njigba",
-    "title": "Jaxon Smith-Njigba: 4+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.91,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "19",
-     "26"
-    ]
-   },
-   {
-    "player": "Jameson Williams",
-    "title": "Jameson Williams: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.91,
-    "game": "TENDET",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "10",
-     "8"
-    ]
-   },
-   {
-    "player": "Shedeur Sanders",
-    "title": "Shedeur Sanders: 3+ rushing attempts",
-    "kind": "rush att",
     "yes_ask": 0.91,
     "game": "ATLCLE",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
      "1",
      "5"
+    ]
+   },
+   {
+    "player": "C.J. Stroud",
+    "title": "C.J. Stroud: 175+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.9,
+    "game": "HOUWAS",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "34",
+     "28"
     ]
    },
    {
@@ -3791,20 +3745,8 @@
     ]
    },
    {
-    "player": "Justin Herbert",
-    "title": "Justin Herbert: 125+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.9,
-    "game": "LACLV",
-    "kickoff": "2026-12-13T21:05Z",
-    "espn_teams": [
-     "24",
-     "13"
-    ]
-   },
-   {
-    "player": "Jared Goff",
-    "title": "Jared Goff: 200+ passing yards",
+    "player": "Cam Ward",
+    "title": "Cam Ward: 150+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.9,
     "game": "TENDET",
@@ -3815,44 +3757,8 @@
     ]
    },
    {
-    "player": "Kyle Monangai",
-    "title": "Kyle Monangai: 25+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.9,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
-    "player": "Brenton Strange",
-    "title": "Brenton Strange: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.9,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
-    "espn_teams": [
-     "23",
-     "30"
-    ]
-   },
-   {
-    "player": "Matthew Golden",
-    "title": "Matthew Golden: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.9,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Tetairoa McMillan",
-    "title": "Tetairoa McMillan: 25+ receiving yards",
+    "player": "Chris Olave",
+    "title": "Chris Olave: 20+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.9,
     "game": "NOCAR",
@@ -3863,20 +3769,8 @@
     ]
    },
    {
-    "player": "Caleb Douglas",
-    "title": "Caleb Douglas: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.9,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
-    "player": "Matthew Golden",
-    "title": "Matthew Golden: 3+ receptions",
+    "player": "DJ Moore",
+    "title": "DJ Moore: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.9,
     "game": "BUFGB",
@@ -3884,54 +3778,6 @@
     "espn_teams": [
      "2",
      "9"
-    ]
-   },
-   {
-    "player": "Khalil Shakir",
-    "title": "Khalil Shakir: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.9,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Christian McCaffrey",
-    "title": "Christian McCaffrey: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.9,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "14",
-     "25"
-    ]
-   },
-   {
-    "player": "Travis Kelce",
-    "title": "Travis Kelce: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.9,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "12",
-     "4"
-    ]
-   },
-   {
-    "player": "Rashee Rice",
-    "title": "Rashee Rice: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.9,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "12",
-     "4"
     ]
    },
    {
@@ -3947,8 +3793,20 @@
     ]
    },
    {
-    "player": "Sam LaPorta",
-    "title": "Sam LaPorta: 2+ receptions",
+    "player": "Chig Okonkwo",
+    "title": "Chig Okonkwo: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.9,
+    "game": "HOUWAS",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "34",
+     "28"
+    ]
+   },
+   {
+    "player": "Jameson Williams",
+    "title": "Jameson Williams: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.9,
     "game": "TENDET",
@@ -3959,56 +3817,32 @@
     ]
    },
    {
-    "player": "Kyle McCord",
-    "title": "Kyle McCord: 12+ passing completions",
-    "kind": "pass comp",
+    "player": "Amon-Ra St. Brown",
+    "title": "Amon-Ra St. Brown: 4+ receptions",
+    "kind": "receptions",
     "yes_ask": 0.9,
-    "game": "CHIMIA",
+    "game": "TENDET",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "3",
-     "15"
+     "10",
+     "8"
     ]
    },
    {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 15+ passing completions",
-    "kind": "pass comp",
+    "player": "Emeka Egbuka",
+    "title": "Emeka Egbuka: 2+ receptions",
+    "kind": "receptions",
     "yes_ask": 0.9,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Trevor Lawrence",
-    "title": "Trevor Lawrence: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.89,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
-    "espn_teams": [
-     "23",
-     "30"
-    ]
-   },
-   {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.89,
-    "game": "CHIMIA",
+    "game": "TBBAL",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "3",
-     "15"
+     "27",
+     "33"
     ]
    },
    {
-    "player": "C.J. Stroud",
-    "title": "C.J. Stroud: 175+ passing yards",
+    "player": "Jayden Daniels",
+    "title": "Jayden Daniels: 150+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.89,
     "game": "HOUWAS",
@@ -4019,8 +3853,20 @@
     ]
    },
    {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 150+ passing yards",
+    "player": "Matthew Stafford",
+    "title": "Matthew Stafford: 125+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.89,
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "14",
+     "25"
+    ]
+   },
+   {
+    "player": "Jordan Love",
+    "title": "Jordan Love: 175+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.89,
     "game": "BUFGB",
@@ -4028,6 +3874,18 @@
     "espn_teams": [
      "2",
      "9"
+    ]
+   },
+   {
+    "player": "Kyle Monangai",
+    "title": "Kyle Monangai: 40+ rushing yards",
+    "kind": "rush yds",
+    "yes_ask": 0.89,
+    "game": "CHIMIA",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "3",
+     "15"
     ]
    },
    {
@@ -4043,8 +3901,20 @@
     ]
    },
    {
-    "player": "Christian Watson",
-    "title": "Christian Watson: 30+ receiving yards",
+    "player": "Josh Cameron",
+    "title": "Josh Cameron: 10+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.89,
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
+    "espn_teams": [
+     "23",
+     "30"
+    ]
+   },
+   {
+    "player": "Khalil Shakir",
+    "title": "Khalil Shakir: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.89,
     "game": "BUFGB",
@@ -4055,15 +3925,15 @@
     ]
    },
    {
-    "player": "Luther Burden III",
-    "title": "Luther Burden III: 20+ receiving yards",
+    "player": "Tetairoa McMillan",
+    "title": "Tetairoa McMillan: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.89,
-    "game": "CHIMIA",
+    "game": "NOCAR",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "3",
-     "15"
+     "18",
+     "29"
     ]
    },
    {
@@ -4076,6 +3946,18 @@
     "espn_teams": [
      "18",
      "29"
+    ]
+   },
+   {
+    "player": "Sam LaPorta",
+    "title": "Sam LaPorta: 15+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.89,
+    "game": "TENDET",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "10",
+     "8"
     ]
    },
    {
@@ -4103,6 +3985,18 @@
     ]
    },
    {
+    "player": "Khalil Shakir",
+    "title": "Khalil Shakir: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.89,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
+    ]
+   },
+   {
     "player": "George Kittle",
     "title": "George Kittle: 2+ receptions",
     "kind": "receptions",
@@ -4115,39 +4009,51 @@
     ]
    },
    {
-    "player": "Rome Odunze",
-    "title": "Rome Odunze: 2+ receptions",
+    "player": "Christian McCaffrey",
+    "title": "Christian McCaffrey: 2+ receptions",
     "kind": "receptions",
-    "yes_ask": 0.89,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
-    "player": "Amon-Ra St. Brown",
-    "title": "Amon-Ra St. Brown: 4+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.89,
-    "game": "TENDET",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "10",
-     "8"
-    ]
-   },
-   {
-    "player": "Brock Purdy",
-    "title": "Brock Purdy: 1+ passing touchdowns",
-    "kind": "pass TDs",
     "yes_ask": 0.89,
     "game": "LARSF",
     "kickoff": "2026-12-13T21:25Z",
     "espn_teams": [
      "14",
      "25"
+    ]
+   },
+   {
+    "player": "Jaxon Smith-Njigba",
+    "title": "Jaxon Smith-Njigba: 4+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.89,
+    "game": "NYGSEA",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "19",
+     "26"
+    ]
+   },
+   {
+    "player": "Travis Kelce",
+    "title": "Travis Kelce: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.89,
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "12",
+     "4"
+    ]
+   },
+   {
+    "player": "Rashee Rice",
+    "title": "Rashee Rice: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.89,
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "12",
+     "4"
     ]
    },
    {
@@ -4163,27 +4069,15 @@
     ]
    },
    {
-    "player": "Jordan Love",
-    "title": "Jordan Love: 17+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.89,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Jayden Daniels",
-    "title": "Jayden Daniels: 150+ passing yards",
+    "player": "Trevor Lawrence",
+    "title": "Trevor Lawrence: 150+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.88,
-    "game": "HOUWAS",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
     "espn_teams": [
-     "34",
-     "28"
+     "23",
+     "30"
     ]
    },
    {
@@ -4199,15 +4093,27 @@
     ]
    },
    {
-    "player": "Matthew Stafford",
-    "title": "Matthew Stafford: 125+ passing yards",
+    "player": "Caleb Williams",
+    "title": "Caleb Williams: 150+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.88,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
+    "game": "CHIMIA",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "14",
-     "25"
+     "3",
+     "15"
+    ]
+   },
+   {
+    "player": "Justin Herbert",
+    "title": "Justin Herbert: 125+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.88,
+    "game": "LACLV",
+    "kickoff": "2026-12-13T21:05Z",
+    "espn_teams": [
+     "24",
+     "13"
     ]
    },
    {
@@ -4235,20 +4141,20 @@
     ]
    },
    {
-    "player": "Josh Cameron",
-    "title": "Josh Cameron: 10+ receiving yards",
-    "kind": "rec yds",
+    "player": "Jared Goff",
+    "title": "Jared Goff: 200+ passing yards",
+    "kind": "pass yds",
     "yes_ask": 0.88,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
+    "game": "TENDET",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "23",
-     "30"
+     "10",
+     "8"
     ]
    },
    {
-    "player": "Caleb Douglas",
-    "title": "Caleb Douglas: 15+ receiving yards",
+    "player": "Luther Burden III",
+    "title": "Luther Burden III: 20+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.88,
     "game": "CHIMIA",
@@ -4256,42 +4162,6 @@
     "espn_teams": [
      "3",
      "15"
-    ]
-   },
-   {
-    "player": "Dalton Kincaid",
-    "title": "Dalton Kincaid: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.88,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Chris Olave",
-    "title": "Chris Olave: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.88,
-    "game": "NOCAR",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "18",
-     "29"
-    ]
-   },
-   {
-    "player": "Malik Nabers",
-    "title": "Malik Nabers: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.88,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "19",
-     "26"
     ]
    },
    {
@@ -4319,15 +4189,15 @@
     ]
    },
    {
-    "player": "Amon-Ra St. Brown",
-    "title": "Amon-Ra St. Brown: 40+ receiving yards",
-    "kind": "rec yds",
+    "player": "Caleb Douglas",
+    "title": "Caleb Douglas: 2+ receptions",
+    "kind": "receptions",
     "yes_ask": 0.88,
-    "game": "TENDET",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "10",
-     "8"
+     "3",
+     "15"
     ]
    },
    {
@@ -4343,6 +4213,18 @@
     ]
    },
    {
+    "player": "Matthew Golden",
+    "title": "Matthew Golden: 3+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.88,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
+    ]
+   },
+   {
     "player": "Harold Fannin Jr.",
     "title": "Harold Fannin Jr.: 2+ receptions",
     "kind": "receptions",
@@ -4355,15 +4237,15 @@
     ]
    },
    {
-    "player": "Emeka Egbuka",
-    "title": "Emeka Egbuka: 2+ receptions",
+    "player": "Rome Odunze",
+    "title": "Rome Odunze: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.88,
-    "game": "TBBAL",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "27",
-     "33"
+     "3",
+     "15"
     ]
    },
    {
@@ -4391,15 +4273,15 @@
     ]
    },
    {
-    "player": "Jordan Love",
-    "title": "Jordan Love: 1+ passing touchdowns",
-    "kind": "pass TDs",
+    "player": "Joe Milton III",
+    "title": "Joe Milton III: 3+ rushing attempts",
+    "kind": "rush att",
     "yes_ask": 0.88,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
+    "game": "INDPHI",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "2",
-     "9"
+     "11",
+     "21"
     ]
    },
    {
@@ -4415,20 +4297,32 @@
     ]
    },
    {
-    "player": "Matthew Stafford",
-    "title": "Matthew Stafford: 15+ passing completions",
+    "player": "Jordan Love",
+    "title": "Jordan Love: 17+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.88,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
     "espn_teams": [
-     "14",
-     "25"
+     "2",
+     "9"
     ]
    },
    {
-    "player": "Bryce Young",
-    "title": "Bryce Young: 175+ passing yards",
+    "player": "Kyle McCord",
+    "title": "Kyle McCord: 100+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.87,
+    "game": "CHIMIA",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "3",
+     "15"
+    ]
+   },
+   {
+    "player": "Spencer Rattler",
+    "title": "Spencer Rattler: 125+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.87,
     "game": "NOCAR",
@@ -4436,6 +4330,42 @@
     "espn_teams": [
      "18",
      "29"
+    ]
+   },
+   {
+    "player": "Josh Allen",
+    "title": "Josh Allen: 150+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.87,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
+    ]
+   },
+   {
+    "player": "Joe Burrow",
+    "title": "Joe Burrow: 200+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.87,
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "12",
+     "4"
+    ]
+   },
+   {
+    "player": "Salvon Ahmed",
+    "title": "Salvon Ahmed: 10+ rushing yards",
+    "kind": "rush yds",
+    "yes_ask": 0.87,
+    "game": "CHIMIA",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "3",
+     "15"
     ]
    },
    {
@@ -4463,15 +4393,15 @@
     ]
    },
    {
-    "player": "Shedeur Sanders",
-    "title": "Shedeur Sanders: 10+ rushing yards",
+    "player": "Josh Allen",
+    "title": "Josh Allen: 10+ rushing yards",
     "kind": "rush yds",
     "yes_ask": 0.87,
-    "game": "ATLCLE",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
     "espn_teams": [
-     "1",
-     "5"
+     "2",
+     "9"
     ]
    },
    {
@@ -4487,15 +4417,39 @@
     ]
    },
    {
-    "player": "Tee Higgins",
-    "title": "Tee Higgins: 25+ receiving yards",
+    "player": "Brenton Strange",
+    "title": "Brenton Strange: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.87,
-    "game": "KCCIN",
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
+    "espn_teams": [
+     "23",
+     "30"
+    ]
+   },
+   {
+    "player": "Caleb Douglas",
+    "title": "Caleb Douglas: 15+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.87,
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "12",
-     "4"
+     "3",
+     "15"
+    ]
+   },
+   {
+    "player": "Christian Watson",
+    "title": "Christian Watson: 30+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.87,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
     ]
    },
    {
@@ -4511,18 +4465,6 @@
     ]
    },
    {
-    "player": "Pat Bryant",
-    "title": "Pat Bryant: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.87,
-    "game": "DENNYJ",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "7",
-     "20"
-    ]
-   },
-   {
     "player": "Jameson Williams",
     "title": "Jameson Williams: 25+ receiving yards",
     "kind": "rec yds",
@@ -4532,42 +4474,6 @@
     "espn_teams": [
      "10",
      "8"
-    ]
-   },
-   {
-    "player": "DeVonta Smith",
-    "title": "DeVonta Smith: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.87,
-    "game": "INDPHI",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "11",
-     "21"
-    ]
-   },
-   {
-    "player": "Nico Collins",
-    "title": "Nico Collins: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.87,
-    "game": "HOUWAS",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "34",
-     "28"
-    ]
-   },
-   {
-    "player": "Rome Odunze",
-    "title": "Rome Odunze: 20+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.87,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
     ]
    },
    {
@@ -4583,8 +4489,8 @@
     ]
    },
    {
-    "player": "Tetairoa McMillan",
-    "title": "Tetairoa McMillan: 30+ receiving yards",
+    "player": "Chris Olave",
+    "title": "Chris Olave: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.87,
     "game": "NOCAR",
@@ -4595,27 +4501,15 @@
     ]
    },
    {
-    "player": "Jaxon Smith-Njigba",
-    "title": "Jaxon Smith-Njigba: 50+ receiving yards",
+    "player": "Amon-Ra St. Brown",
+    "title": "Amon-Ra St. Brown: 40+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.87,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
+    "game": "TENDET",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "19",
-     "26"
-    ]
-   },
-   {
-    "player": "Mike Evans",
-    "title": "Mike Evans: 20+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.87,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "14",
-     "25"
+     "10",
+     "8"
     ]
    },
    {
@@ -4643,15 +4537,15 @@
     ]
    },
    {
-    "player": "Nico Collins",
-    "title": "Nico Collins: 3+ receptions",
+    "player": "Chase Brown",
+    "title": "Chase Brown: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.87,
-    "game": "HOUWAS",
+    "game": "KCCIN",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "34",
-     "28"
+     "12",
+     "4"
     ]
    },
    {
@@ -4691,15 +4585,15 @@
     ]
    },
    {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 1+ passing touchdowns",
+    "player": "Brock Purdy",
+    "title": "Brock Purdy: 1+ passing touchdowns",
     "kind": "pass TDs",
     "yes_ask": 0.87,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
     "espn_teams": [
-     "3",
-     "15"
+     "14",
+     "25"
     ]
    },
    {
@@ -4715,56 +4609,8 @@
     ]
    },
    {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 4+ rushing attempts",
-    "kind": "rush att",
-    "yes_ask": 0.87,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Joe Milton III",
-    "title": "Joe Milton III: 3+ rushing attempts",
-    "kind": "rush att",
-    "yes_ask": 0.87,
-    "game": "INDPHI",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "11",
-     "21"
-    ]
-   },
-   {
-    "player": "Kyle Monangai",
-    "title": "Kyle Monangai: 9+ rushing attempts",
-    "kind": "rush att",
-    "yes_ask": 0.87,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
-    "player": "C.J. Stroud",
-    "title": "C.J. Stroud: 18+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.87,
-    "game": "HOUWAS",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "34",
-     "28"
-    ]
-   },
-   {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 15+ passing completions",
+    "player": "Kyle McCord",
+    "title": "Kyle McCord: 12+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.87,
     "game": "CHIMIA",
@@ -4775,27 +4621,27 @@
     ]
    },
    {
-    "player": "Spencer Rattler",
-    "title": "Spencer Rattler: 14+ passing completions",
+    "player": "Matthew Stafford",
+    "title": "Matthew Stafford: 15+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.87,
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "14",
+     "25"
+    ]
+   },
+   {
+    "player": "Bryce Young",
+    "title": "Bryce Young: 175+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.86,
     "game": "NOCAR",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
      "18",
      "29"
-    ]
-   },
-   {
-    "player": "Kyle McCord",
-    "title": "Kyle McCord: 100+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.86,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
     ]
    },
    {
@@ -4823,18 +4669,6 @@
     ]
    },
    {
-    "player": "Kyle Monangai",
-    "title": "Kyle Monangai: 30+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.86,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
     "player": "Zach Charbonnet",
     "title": "Zach Charbonnet: 40+ rushing yards",
     "kind": "rush yds",
@@ -4847,20 +4681,8 @@
     ]
    },
    {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 10+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.86,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Bijan Robinson",
-    "title": "Bijan Robinson: 50+ rushing yards",
+    "player": "Shedeur Sanders",
+    "title": "Shedeur Sanders: 10+ rushing yards",
     "kind": "rush yds",
     "yes_ask": 0.86,
     "game": "ATLCLE",
@@ -4871,8 +4693,8 @@
     ]
    },
    {
-    "player": "Tucker Kraft",
-    "title": "Tucker Kraft: 10+ receiving yards",
+    "player": "Matthew Golden",
+    "title": "Matthew Golden: 30+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.86,
     "game": "BUFGB",
@@ -4883,32 +4705,44 @@
     ]
    },
    {
-    "player": "DJ Moore",
-    "title": "DJ Moore: 20+ receiving yards",
+    "player": "Tee Higgins",
+    "title": "Tee Higgins: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.86,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Chig Okonkwo",
-    "title": "Chig Okonkwo: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.86,
-    "game": "HOUWAS",
+    "game": "KCCIN",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "34",
-     "28"
+     "12",
+     "4"
     ]
    },
    {
-    "player": "Tyler Warren",
-    "title": "Tyler Warren: 15+ receiving yards",
+    "player": "Dalton Kincaid",
+    "title": "Dalton Kincaid: 10+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.86,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
+    ]
+   },
+   {
+    "player": "Pat Bryant",
+    "title": "Pat Bryant: 10+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.86,
+    "game": "DENNYJ",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "7",
+     "20"
+    ]
+   },
+   {
+    "player": "DeVonta Smith",
+    "title": "DeVonta Smith: 30+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.86,
     "game": "INDPHI",
@@ -4919,27 +4753,75 @@
     ]
    },
    {
-    "player": "Sam LaPorta",
-    "title": "Sam LaPorta: 15+ receiving yards",
+    "player": "Nico Collins",
+    "title": "Nico Collins: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.86,
-    "game": "TENDET",
+    "game": "HOUWAS",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "10",
-     "8"
+     "34",
+     "28"
     ]
    },
    {
-    "player": "Jakobi Meyers",
-    "title": "Jakobi Meyers: 3+ receptions",
-    "kind": "receptions",
+    "player": "Zay Flowers",
+    "title": "Zay Flowers: 40+ receiving yards",
+    "kind": "rec yds",
     "yes_ask": 0.86,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
+    "game": "TBBAL",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "23",
-     "30"
+     "27",
+     "33"
+    ]
+   },
+   {
+    "player": "Tetairoa McMillan",
+    "title": "Tetairoa McMillan: 30+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.86,
+    "game": "NOCAR",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "18",
+     "29"
+    ]
+   },
+   {
+    "player": "Malik Nabers",
+    "title": "Malik Nabers: 25+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.86,
+    "game": "NYGSEA",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "19",
+     "26"
+    ]
+   },
+   {
+    "player": "Jaxon Smith-Njigba",
+    "title": "Jaxon Smith-Njigba: 50+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.86,
+    "game": "NYGSEA",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "19",
+     "26"
+    ]
+   },
+   {
+    "player": "Mike Evans",
+    "title": "Mike Evans: 20+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.86,
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "14",
+     "25"
     ]
    },
    {
@@ -4967,21 +4849,9 @@
     ]
    },
    {
-    "player": "Chase Brown",
-    "title": "Chase Brown: 2+ receptions",
+    "player": "Nico Collins",
+    "title": "Nico Collins: 3+ receptions",
     "kind": "receptions",
-    "yes_ask": 0.86,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "12",
-     "4"
-    ]
-   },
-   {
-    "player": "C.J. Stroud",
-    "title": "C.J. Stroud: 1+ passing touchdowns",
-    "kind": "pass TDs",
     "yes_ask": 0.86,
     "game": "HOUWAS",
     "kickoff": "2026-12-13T18:00Z",
@@ -5003,27 +4873,39 @@
     ]
    },
    {
-    "player": "Patrick Mahomes",
-    "title": "Patrick Mahomes: 1+ passing touchdowns",
+    "player": "Jordan Love",
+    "title": "Jordan Love: 1+ passing touchdowns",
     "kind": "pass TDs",
     "yes_ask": 0.86,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
     "espn_teams": [
-     "12",
-     "4"
+     "2",
+     "9"
     ]
    },
    {
-    "player": "Kyren Williams",
-    "title": "Kyren Williams: 4+ rushing attempts",
+    "player": "Jayden Daniels",
+    "title": "Jayden Daniels: 3+ rushing attempts",
     "kind": "rush att",
     "yes_ask": 0.86,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
+    "game": "HOUWAS",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "14",
-     "25"
+     "34",
+     "28"
+    ]
+   },
+   {
+    "player": "Josh Allen",
+    "title": "Josh Allen: 4+ rushing attempts",
+    "kind": "rush att",
+    "yes_ask": 0.86,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
     ]
    },
    {
@@ -5039,6 +4921,18 @@
     ]
    },
    {
+    "player": "Josh Allen",
+    "title": "Josh Allen: 15+ passing completions",
+    "kind": "pass comp",
+    "yes_ask": 0.86,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
+    ]
+   },
+   {
     "player": "Jared Goff",
     "title": "Jared Goff: 19+ passing completions",
     "kind": "pass comp",
@@ -5051,51 +4945,27 @@
     ]
    },
    {
-    "player": "Jacoby Brissett",
-    "title": "Jacoby Brissett: 175+ passing yards",
-    "kind": "pass yds",
+    "player": "Isiah Pacheco",
+    "title": "Isiah Pacheco: 10+ rushing yards",
+    "kind": "rush yds",
     "yes_ask": 0.85,
-    "game": "TBBAL",
+    "game": "TENDET",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "27",
-     "33"
+     "10",
+     "8"
     ]
    },
    {
-    "player": "Spencer Rattler",
-    "title": "Spencer Rattler: 125+ passing yards",
-    "kind": "pass yds",
+    "player": "Jayden Daniels",
+    "title": "Jayden Daniels: 10+ rushing yards",
+    "kind": "rush yds",
     "yes_ask": 0.85,
-    "game": "NOCAR",
+    "game": "HOUWAS",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "18",
-     "29"
-    ]
-   },
-   {
-    "player": "Sam Darnold",
-    "title": "Sam Darnold: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.85,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "19",
-     "26"
-    ]
-   },
-   {
-    "player": "Joe Burrow",
-    "title": "Joe Burrow: 200+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.85,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "12",
-     "4"
+     "34",
+     "28"
     ]
    },
    {
@@ -5111,15 +4981,27 @@
     ]
    },
    {
-    "player": "Jakobi Meyers",
-    "title": "Jakobi Meyers: 25+ receiving yards",
+    "player": "Bijan Robinson",
+    "title": "Bijan Robinson: 50+ rushing yards",
+    "kind": "rush yds",
+    "yes_ask": 0.85,
+    "game": "ATLCLE",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "player": "Tucker Kraft",
+    "title": "Tucker Kraft: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.85,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
     "espn_teams": [
-     "23",
-     "30"
+     "2",
+     "9"
     ]
    },
    {
@@ -5135,8 +5017,20 @@
     ]
    },
    {
-    "player": "Tank Dell",
-    "title": "Tank Dell: 10+ receiving yards",
+    "player": "DJ Moore",
+    "title": "DJ Moore: 20+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.85,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
+    ]
+   },
+   {
+    "player": "Chig Okonkwo",
+    "title": "Chig Okonkwo: 15+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.85,
     "game": "HOUWAS",
@@ -5147,27 +5041,15 @@
     ]
    },
    {
-    "player": "Luther Burden III",
-    "title": "Luther Burden III: 25+ receiving yards",
+    "player": "Tyler Warren",
+    "title": "Tyler Warren: 15+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.85,
-    "game": "CHIMIA",
+    "game": "INDPHI",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
-    "player": "Zay Flowers",
-    "title": "Zay Flowers: 40+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.85,
-    "game": "TBBAL",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "27",
-     "33"
+     "11",
+     "21"
     ]
    },
    {
@@ -5180,30 +5062,6 @@
     "espn_teams": [
      "18",
      "29"
-    ]
-   },
-   {
-    "player": "Harold Fannin Jr.",
-    "title": "Harold Fannin Jr.: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.85,
-    "game": "ATLCLE",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "1",
-     "5"
-    ]
-   },
-   {
-    "player": "George Kittle",
-    "title": "George Kittle: 20+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.85,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "14",
-     "25"
     ]
    },
    {
@@ -5228,18 +5086,6 @@
     "espn_teams": [
      "23",
      "30"
-    ]
-   },
-   {
-    "player": "Tucker Kraft",
-    "title": "Tucker Kraft: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.85,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
     ]
    },
    {
@@ -5279,18 +5125,6 @@
     ]
    },
    {
-    "player": "Zay Flowers",
-    "title": "Zay Flowers: 4+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.85,
-    "game": "TBBAL",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "27",
-     "33"
-    ]
-   },
-   {
     "player": "Jordyn Tyson",
     "title": "Jordyn Tyson: 2+ receptions",
     "kind": "receptions",
@@ -5303,15 +5137,27 @@
     ]
    },
    {
-    "player": "Sam Darnold",
-    "title": "Sam Darnold: 14+ passing completions",
-    "kind": "pass comp",
+    "player": "C.J. Stroud",
+    "title": "C.J. Stroud: 1+ passing touchdowns",
+    "kind": "pass TDs",
     "yes_ask": 0.85,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
+    "game": "HOUWAS",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "19",
-     "26"
+     "34",
+     "28"
+    ]
+   },
+   {
+    "player": "Patrick Mahomes",
+    "title": "Patrick Mahomes: 1+ passing touchdowns",
+    "kind": "pass TDs",
+    "yes_ask": 0.85,
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "12",
+     "4"
     ]
    },
    {
@@ -5327,44 +5173,32 @@
     ]
    },
    {
-    "player": "Joe Burrow",
-    "title": "Joe Burrow: 20+ passing completions",
+    "player": "C.J. Stroud",
+    "title": "C.J. Stroud: 18+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.85,
-    "game": "KCCIN",
+    "game": "HOUWAS",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "12",
-     "4"
+     "34",
+     "28"
     ]
    },
    {
-    "player": "Justin Herbert",
-    "title": "Justin Herbert: 14+ passing completions",
+    "player": "Caleb Williams",
+    "title": "Caleb Williams: 15+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.85,
-    "game": "LACLV",
-    "kickoff": "2026-12-13T21:05Z",
-    "espn_teams": [
-     "24",
-     "13"
-    ]
-   },
-   {
-    "player": "Cam Ward",
-    "title": "Cam Ward: 18+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.85,
-    "game": "TENDET",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "10",
-     "8"
+     "3",
+     "15"
     ]
    },
    {
-    "player": "Bryce Young",
-    "title": "Bryce Young: 17+ passing completions",
+    "player": "Spencer Rattler",
+    "title": "Spencer Rattler: 14+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.85,
     "game": "NOCAR",
@@ -5372,6 +5206,30 @@
     "espn_teams": [
      "18",
      "29"
+    ]
+   },
+   {
+    "player": "Jacoby Brissett",
+    "title": "Jacoby Brissett: 175+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.84,
+    "game": "TBBAL",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "27",
+     "33"
+    ]
+   },
+   {
+    "player": "Sam Darnold",
+    "title": "Sam Darnold: 150+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.84,
+    "game": "NYGSEA",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "19",
+     "26"
     ]
    },
    {
@@ -5411,27 +5269,15 @@
     ]
    },
    {
-    "player": "Jayden Daniels",
-    "title": "Jayden Daniels: 10+ rushing yards",
+    "player": "Saquon Barkley",
+    "title": "Saquon Barkley: 30+ rushing yards",
     "kind": "rush yds",
     "yes_ask": 0.84,
-    "game": "HOUWAS",
+    "game": "INDPHI",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "34",
-     "28"
-    ]
-   },
-   {
-    "player": "Jacory Croskey-Merritt",
-    "title": "Jacory Croskey-Merritt: 25+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.84,
-    "game": "HOUWAS",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "34",
-     "28"
+     "11",
+     "21"
     ]
    },
    {
@@ -5447,18 +5293,6 @@
     ]
    },
    {
-    "player": "Travis Etienne Jr.",
-    "title": "Travis Etienne Jr.: 25+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.84,
-    "game": "NOCAR",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "18",
-     "29"
-    ]
-   },
-   {
     "player": "Chuba Hubbard",
     "title": "Chuba Hubbard: 50+ rushing yards",
     "kind": "rush yds",
@@ -5468,18 +5302,6 @@
     "espn_teams": [
      "18",
      "29"
-    ]
-   },
-   {
-    "player": "Josh Jacobs",
-    "title": "Josh Jacobs: 30+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.84,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
     ]
    },
    {
@@ -5507,8 +5329,8 @@
     ]
    },
    {
-    "player": "Brenton Strange",
-    "title": "Brenton Strange: 15+ receiving yards",
+    "player": "Jakobi Meyers",
+    "title": "Jakobi Meyers: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.84,
     "game": "PITJAC",
@@ -5519,20 +5341,32 @@
     ]
    },
    {
-    "player": "Josh Cameron",
-    "title": "Josh Cameron: 15+ receiving yards",
+    "player": "Xavier Hutchinson",
+    "title": "Xavier Hutchinson: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.84,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
+    "game": "HOUWAS",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "23",
-     "30"
+     "34",
+     "28"
     ]
    },
    {
-    "player": "Caleb Douglas",
-    "title": "Caleb Douglas: 20+ receiving yards",
+    "player": "Tank Dell",
+    "title": "Tank Dell: 10+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.84,
+    "game": "HOUWAS",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "34",
+     "28"
+    ]
+   },
+   {
+    "player": "Rome Odunze",
+    "title": "Rome Odunze: 20+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.84,
     "game": "CHIMIA",
@@ -5540,18 +5374,6 @@
     "espn_teams": [
      "3",
      "15"
-    ]
-   },
-   {
-    "player": "DK Metcalf",
-    "title": "DK Metcalf: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
-    "espn_teams": [
-     "23",
-     "30"
     ]
    },
    {
@@ -5579,8 +5401,8 @@
     ]
    },
    {
-    "player": "Bijan Robinson",
-    "title": "Bijan Robinson: 10+ receiving yards",
+    "player": "Harold Fannin Jr.",
+    "title": "Harold Fannin Jr.: 15+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.84,
     "game": "ATLCLE",
@@ -5591,20 +5413,44 @@
     ]
    },
    {
-    "player": "Travis Kelce",
-    "title": "Travis Kelce: 20+ receiving yards",
+    "player": "George Kittle",
+    "title": "George Kittle: 20+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.84,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
     "espn_teams": [
-     "12",
-     "4"
+     "14",
+     "25"
     ]
    },
    {
-    "player": "Christian Watson",
-    "title": "Christian Watson: 3+ receptions",
+    "player": "Konata Mumpfield",
+    "title": "Konata Mumpfield: 20+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.84,
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "14",
+     "25"
+    ]
+   },
+   {
+    "player": "Jakobi Meyers",
+    "title": "Jakobi Meyers: 3+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.84,
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
+    "espn_teams": [
+     "23",
+     "30"
+    ]
+   },
+   {
+    "player": "Tucker Kraft",
+    "title": "Tucker Kraft: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.84,
     "game": "BUFGB",
@@ -5615,21 +5461,33 @@
     ]
    },
    {
-    "player": "Jaylen Waddle",
-    "title": "Jaylen Waddle: 2+ receptions",
+    "player": "Carnell Tate",
+    "title": "Carnell Tate: 4+ receptions",
     "kind": "receptions",
     "yes_ask": 0.84,
-    "game": "DENNYJ",
+    "game": "TENDET",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "7",
-     "20"
+     "10",
+     "8"
     ]
    },
    {
-    "player": "Luther Burden III",
-    "title": "Luther Burden III: 3+ receptions",
+    "player": "Zay Flowers",
+    "title": "Zay Flowers: 4+ receptions",
     "kind": "receptions",
+    "yes_ask": 0.84,
+    "game": "TBBAL",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "27",
+     "33"
+    ]
+   },
+   {
+    "player": "Caleb Williams",
+    "title": "Caleb Williams: 1+ passing touchdowns",
+    "kind": "pass TDs",
     "yes_ask": 0.84,
     "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
@@ -5639,20 +5497,32 @@
     ]
    },
    {
-    "player": "Mason Rudolph",
-    "title": "Mason Rudolph: 14+ passing completions",
-    "kind": "pass comp",
+    "player": "Kyle Monangai",
+    "title": "Kyle Monangai: 60+ rushing and receiving yards combined",
+    "kind": "rush+rec yds",
     "yes_ask": 0.84,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
+    "game": "CHIMIA",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "23",
-     "30"
+     "3",
+     "15"
     ]
    },
    {
-    "player": "Patrick Mahomes",
-    "title": "Patrick Mahomes: 18+ passing completions",
+    "player": "Sam Darnold",
+    "title": "Sam Darnold: 14+ passing completions",
+    "kind": "pass comp",
+    "yes_ask": 0.84,
+    "game": "NYGSEA",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "19",
+     "26"
+    ]
+   },
+   {
+    "player": "Joe Burrow",
+    "title": "Joe Burrow: 20+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.84,
     "game": "KCCIN",
@@ -5675,15 +5545,27 @@
     ]
    },
    {
-    "player": "Baker Mayfield",
-    "title": "Baker Mayfield: 15+ passing completions",
+    "player": "Cam Ward",
+    "title": "Cam Ward: 18+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.84,
-    "game": "TBBAL",
+    "game": "TENDET",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "27",
-     "33"
+     "10",
+     "8"
+    ]
+   },
+   {
+    "player": "C.J. Stroud",
+    "title": "C.J. Stroud: 200+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.83,
+    "game": "HOUWAS",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "34",
+     "28"
     ]
    },
    {
@@ -5699,27 +5581,27 @@
     ]
    },
    {
-    "player": "Saquon Barkley",
-    "title": "Saquon Barkley: 30+ rushing yards",
-    "kind": "rush yds",
+    "player": "Jared Goff",
+    "title": "Jared Goff: 225+ passing yards",
+    "kind": "pass yds",
     "yes_ask": 0.83,
-    "game": "INDPHI",
+    "game": "TENDET",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "11",
-     "21"
+     "10",
+     "8"
     ]
    },
    {
-    "player": "Kenneth Walker III",
-    "title": "Kenneth Walker III: 50+ rushing yards",
+    "player": "Travis Etienne Jr.",
+    "title": "Travis Etienne Jr.: 25+ rushing yards",
     "kind": "rush yds",
     "yes_ask": 0.83,
-    "game": "KCCIN",
+    "game": "NOCAR",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "12",
-     "4"
+     "18",
+     "29"
     ]
    },
    {
@@ -5735,30 +5617,6 @@
     ]
    },
    {
-    "player": "Denzel Boston",
-    "title": "Denzel Boston: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.83,
-    "game": "ATLCLE",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "1",
-     "5"
-    ]
-   },
-   {
-    "player": "Tee Higgins",
-    "title": "Tee Higgins: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.83,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "12",
-     "4"
-    ]
-   },
-   {
     "player": "Omar Cooper Jr.",
     "title": "Omar Cooper Jr.: 10+ receiving yards",
     "kind": "rec yds",
@@ -5771,8 +5629,20 @@
     ]
    },
    {
-    "player": "Treylon Burks",
-    "title": "Treylon Burks: 10+ receiving yards",
+    "player": "DK Metcalf",
+    "title": "DK Metcalf: 15+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.83,
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
+    "espn_teams": [
+     "23",
+     "30"
+    ]
+   },
+   {
+    "player": "Stefon Diggs",
+    "title": "Stefon Diggs: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.83,
     "game": "HOUWAS",
@@ -5783,39 +5653,27 @@
     ]
    },
    {
-    "player": "Xavier Hutchinson",
-    "title": "Xavier Hutchinson: 10+ receiving yards",
+    "player": "Luther Burden III",
+    "title": "Luther Burden III: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.83,
-    "game": "HOUWAS",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "34",
-     "28"
+     "3",
+     "15"
     ]
    },
    {
-    "player": "Elic Ayomanor",
-    "title": "Elic Ayomanor: 10+ receiving yards",
+    "player": "Emeka Egbuka",
+    "title": "Emeka Egbuka: 20+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.83,
-    "game": "TENDET",
+    "game": "TBBAL",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "10",
-     "8"
-    ]
-   },
-   {
-    "player": "Garrett Wilson",
-    "title": "Garrett Wilson: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.83,
-    "game": "DENNYJ",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "7",
-     "20"
+     "27",
+     "33"
     ]
    },
    {
@@ -5831,18 +5689,6 @@
     ]
    },
    {
-    "player": "Malik Nabers",
-    "title": "Malik Nabers: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.83,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "19",
-     "26"
-    ]
-   },
-   {
     "player": "Isaiah Likely",
     "title": "Isaiah Likely: 20+ receiving yards",
     "kind": "rec yds",
@@ -5855,20 +5701,20 @@
     ]
    },
    {
-    "player": "Mike Evans",
-    "title": "Mike Evans: 25+ receiving yards",
+    "player": "Bijan Robinson",
+    "title": "Bijan Robinson: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.83,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
+    "game": "ATLCLE",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "14",
-     "25"
+     "1",
+     "5"
     ]
    },
    {
-    "player": "Konata Mumpfield",
-    "title": "Konata Mumpfield: 20+ receiving yards",
+    "player": "Mike Evans",
+    "title": "Mike Evans: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.83,
     "game": "LARSF",
@@ -5891,8 +5737,44 @@
     ]
    },
    {
-    "player": "Dalton Kincaid",
-    "title": "Dalton Kincaid: 2+ receptions",
+    "player": "Sam LaPorta",
+    "title": "Sam LaPorta: 20+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.83,
+    "game": "TENDET",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "10",
+     "8"
+    ]
+   },
+   {
+    "player": "Travis Kelce",
+    "title": "Travis Kelce: 20+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.83,
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "12",
+     "4"
+    ]
+   },
+   {
+    "player": "Josh Cameron",
+    "title": "Josh Cameron: 2+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.83,
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
+    "espn_teams": [
+     "23",
+     "30"
+    ]
+   },
+   {
+    "player": "Christian Watson",
+    "title": "Christian Watson: 3+ receptions",
     "kind": "receptions",
     "yes_ask": 0.83,
     "game": "BUFGB",
@@ -5903,8 +5785,8 @@
     ]
    },
    {
-    "player": "RJ Harvey",
-    "title": "RJ Harvey: 2+ receptions",
+    "player": "Jaylen Waddle",
+    "title": "Jaylen Waddle: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.83,
     "game": "DENNYJ",
@@ -5927,8 +5809,8 @@
     ]
    },
    {
-    "player": "Carnell Tate",
-    "title": "Carnell Tate: 4+ receptions",
+    "player": "Amon-Ra St. Brown",
+    "title": "Amon-Ra St. Brown: 5+ receptions",
     "kind": "receptions",
     "yes_ask": 0.83,
     "game": "TENDET",
@@ -5939,51 +5821,51 @@
     ]
    },
    {
-    "player": "Jaylen Wright",
-    "title": "Jaylen Wright: 6+ rushing attempts",
-    "kind": "rush att",
+    "player": "Bucky Irving",
+    "title": "Bucky Irving: 2+ receptions",
+    "kind": "receptions",
     "yes_ask": 0.83,
-    "game": "CHIMIA",
+    "game": "TBBAL",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "3",
-     "15"
+     "27",
+     "33"
     ]
    },
    {
-    "player": "Shedeur Sanders",
-    "title": "Shedeur Sanders: 14+ passing completions",
+    "player": "Justin Herbert",
+    "title": "Justin Herbert: 14+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.83,
-    "game": "ATLCLE",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "LACLV",
+    "kickoff": "2026-12-13T21:05Z",
     "espn_teams": [
-     "1",
-     "5"
+     "24",
+     "13"
     ]
    },
    {
-    "player": "C.J. Stroud",
-    "title": "C.J. Stroud: 200+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.82,
-    "game": "HOUWAS",
+    "player": "Patrick Mahomes",
+    "title": "Patrick Mahomes: 18+ passing completions",
+    "kind": "pass comp",
+    "yes_ask": 0.83,
+    "game": "KCCIN",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "34",
-     "28"
+     "12",
+     "4"
     ]
    },
    {
-    "player": "Shedeur Sanders",
-    "title": "Shedeur Sanders: 125+ passing yards",
+    "player": "Mason Rudolph",
+    "title": "Mason Rudolph: 125+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.82,
-    "game": "ATLCLE",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
     "espn_teams": [
-     "1",
-     "5"
+     "23",
+     "30"
     ]
    },
    {
@@ -5999,9 +5881,9 @@
     ]
    },
    {
-    "player": "Jared Goff",
-    "title": "Jared Goff: 225+ passing yards",
-    "kind": "pass yds",
+    "player": "Sione Vaki",
+    "title": "Sione Vaki: 40+ rushing yards",
+    "kind": "rush yds",
     "yes_ask": 0.82,
     "game": "TENDET",
     "kickoff": "2026-12-13T18:00Z",
@@ -6011,15 +5893,39 @@
     ]
    },
    {
-    "player": "Jonah Coleman",
-    "title": "Jonah Coleman: 40+ rushing yards",
+    "player": "Emanuel Wilson",
+    "title": "Emanuel Wilson: 10+ rushing yards",
     "kind": "rush yds",
     "yes_ask": 0.82,
-    "game": "DENNYJ",
+    "game": "NYGSEA",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "19",
+     "26"
+    ]
+   },
+   {
+    "player": "Jacory Croskey-Merritt",
+    "title": "Jacory Croskey-Merritt: 25+ rushing yards",
+    "kind": "rush yds",
+    "yes_ask": 0.82,
+    "game": "HOUWAS",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "7",
-     "20"
+     "34",
+     "28"
+    ]
+   },
+   {
+    "player": "Josh Jacobs",
+    "title": "Josh Jacobs: 30+ rushing yards",
+    "kind": "rush yds",
+    "yes_ask": 0.82,
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
+    "espn_teams": [
+     "2",
+     "9"
     ]
    },
    {
@@ -6047,20 +5953,32 @@
     ]
    },
    {
-    "player": "Matthew Golden",
-    "title": "Matthew Golden: 40+ receiving yards",
-    "kind": "rec yds",
+    "player": "Kenneth Walker III",
+    "title": "Kenneth Walker III: 50+ rushing yards",
+    "kind": "rush yds",
     "yes_ask": 0.82,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "2",
-     "9"
+     "12",
+     "4"
     ]
    },
    {
-    "player": "Stefon Diggs",
-    "title": "Stefon Diggs: 25+ receiving yards",
+    "player": "Denzel Boston",
+    "title": "Denzel Boston: 10+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.82,
+    "game": "ATLCLE",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "player": "Treylon Burks",
+    "title": "Treylon Burks: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.82,
     "game": "HOUWAS",
@@ -6080,6 +5998,18 @@
     "espn_teams": [
      "24",
      "13"
+    ]
+   },
+   {
+    "player": "Elic Ayomanor",
+    "title": "Elic Ayomanor: 10+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.82,
+    "game": "TENDET",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "10",
+     "8"
     ]
    },
    {
@@ -6107,27 +6037,27 @@
     ]
    },
    {
-    "player": "Rome Odunze",
-    "title": "Rome Odunze: 25+ receiving yards",
+    "player": "Garrett Wilson",
+    "title": "Garrett Wilson: 25+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.82,
-    "game": "CHIMIA",
+    "game": "DENNYJ",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "3",
-     "15"
+     "7",
+     "20"
     ]
    },
    {
-    "player": "Devaughn Vele",
-    "title": "Devaughn Vele: 10+ receiving yards",
+    "player": "Ted Hurst III",
+    "title": "Ted Hurst III: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.82,
-    "game": "NOCAR",
+    "game": "TBBAL",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "18",
-     "29"
+     "27",
+     "33"
     ]
    },
    {
@@ -6140,18 +6070,6 @@
     "espn_teams": [
      "14",
      "25"
-    ]
-   },
-   {
-    "player": "Ja'Marr Chase",
-    "title": "Ja'Marr Chase: 50+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.82,
-    "game": "KCCIN",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "12",
-     "4"
     ]
    },
    {
@@ -6179,27 +6097,39 @@
     ]
    },
    {
-    "player": "Amon-Ra St. Brown",
-    "title": "Amon-Ra St. Brown: 5+ receptions",
+    "player": "RJ Harvey",
+    "title": "RJ Harvey: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.82,
-    "game": "TENDET",
+    "game": "DENNYJ",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "10",
-     "8"
+     "7",
+     "20"
     ]
    },
    {
-    "player": "Bucky Irving",
-    "title": "Bucky Irving: 2+ receptions",
+    "player": "Pat Bryant",
+    "title": "Pat Bryant: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.82,
-    "game": "TBBAL",
+    "game": "DENNYJ",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "27",
-     "33"
+     "7",
+     "20"
+    ]
+   },
+   {
+    "player": "Luther Burden III",
+    "title": "Luther Burden III: 3+ receptions",
+    "kind": "receptions",
+    "yes_ask": 0.82,
+    "game": "CHIMIA",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "3",
+     "15"
     ]
    },
    {
@@ -6215,27 +6145,15 @@
     ]
    },
    {
-    "player": "Drake London",
-    "title": "Drake London: 3+ receptions",
-    "kind": "receptions",
+    "player": "Jaylen Wright",
+    "title": "Jaylen Wright: 6+ rushing attempts",
+    "kind": "rush att",
     "yes_ask": 0.82,
-    "game": "ATLCLE",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "1",
-     "5"
-    ]
-   },
-   {
-    "player": "Cam Ward",
-    "title": "Cam Ward: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.82,
-    "game": "TENDET",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "10",
-     "8"
+     "3",
+     "15"
     ]
    },
    {
@@ -6251,20 +6169,8 @@
     ]
    },
    {
-    "player": "Brock Purdy",
-    "title": "Brock Purdy: 17+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.82,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "14",
-     "25"
-    ]
-   },
-   {
-    "player": "Jacoby Brissett",
-    "title": "Jacoby Brissett: 18+ passing completions",
+    "player": "Baker Mayfield",
+    "title": "Baker Mayfield: 15+ passing completions",
     "kind": "pass comp",
     "yes_ask": 0.82,
     "game": "TBBAL",
@@ -6272,30 +6178,6 @@
     "espn_teams": [
      "27",
      "33"
-    ]
-   },
-   {
-    "player": "Kyle McCord",
-    "title": "Kyle McCord: 27+ passing attempts",
-    "kind": "pass att",
-    "yes_ask": 0.82,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
-    "player": "Mason Rudolph",
-    "title": "Mason Rudolph: 125+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.81,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
-    "espn_teams": [
-     "23",
-     "30"
     ]
    },
    {
@@ -6311,15 +6193,39 @@
     ]
    },
    {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 175+ passing yards",
+    "player": "Shedeur Sanders",
+    "title": "Shedeur Sanders: 125+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.81,
-    "game": "CHIMIA",
+    "game": "ATLCLE",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "3",
-     "15"
+     "1",
+     "5"
+    ]
+   },
+   {
+    "player": "Baker Mayfield",
+    "title": "Baker Mayfield: 150+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.81,
+    "game": "TBBAL",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "27",
+     "33"
+    ]
+   },
+   {
+    "player": "Fernando Mendoza",
+    "title": "Fernando Mendoza: 150+ passing yards",
+    "kind": "pass yds",
+    "yes_ask": 0.81,
+    "game": "LACLV",
+    "kickoff": "2026-12-13T21:05Z",
+    "espn_teams": [
+     "24",
+     "13"
     ]
    },
    {
@@ -6335,27 +6241,15 @@
     ]
    },
    {
-    "player": "Emanuel Wilson",
-    "title": "Emanuel Wilson: 10+ rushing yards",
+    "player": "Kyle Monangai",
+    "title": "Kyle Monangai: 50+ rushing yards",
     "kind": "rush yds",
     "yes_ask": 0.81,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "19",
-     "26"
-    ]
-   },
-   {
-    "player": "Dylan Sampson",
-    "title": "Dylan Sampson: 25+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.81,
-    "game": "ATLCLE",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "1",
-     "5"
+     "3",
+     "15"
     ]
    },
    {
@@ -6371,27 +6265,27 @@
     ]
    },
    {
-    "player": "Tony Pollard",
-    "title": "Tony Pollard: 40+ rushing yards",
-    "kind": "rush yds",
+    "player": "Josh Cameron",
+    "title": "Josh Cameron: 15+ receiving yards",
+    "kind": "rec yds",
     "yes_ask": 0.81,
-    "game": "TENDET",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
     "espn_teams": [
-     "10",
-     "8"
+     "23",
+     "30"
     ]
    },
    {
-    "player": "Samaje Perine",
-    "title": "Samaje Perine: 15+ rushing yards",
-    "kind": "rush yds",
+    "player": "Caleb Douglas",
+    "title": "Caleb Douglas: 20+ receiving yards",
+    "kind": "rec yds",
     "yes_ask": 0.81,
-    "game": "KCCIN",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "12",
-     "4"
+     "3",
+     "15"
     ]
    },
    {
@@ -6407,63 +6301,15 @@
     ]
    },
    {
-    "player": "Dalton Kincaid",
-    "title": "Dalton Kincaid: 15+ receiving yards",
+    "player": "Marvin Harrison Jr.",
+    "title": "Marvin Harrison Jr.: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.81,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
-    "espn_teams": [
-     "2",
-     "9"
-    ]
-   },
-   {
-    "player": "Rashod Bateman",
-    "title": "Rashod Bateman: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.81,
-    "game": "TBBAL",
+    "game": "HOUWAS",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "27",
-     "33"
-    ]
-   },
-   {
-    "player": "Makai Lemon",
-    "title": "Makai Lemon: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.81,
-    "game": "INDPHI",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "11",
-     "21"
-    ]
-   },
-   {
-    "player": "Jaylen Waddle",
-    "title": "Jaylen Waddle: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.81,
-    "game": "DENNYJ",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "7",
-     "20"
-    ]
-   },
-   {
-    "player": "Ted Hurst III",
-    "title": "Ted Hurst III: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.81,
-    "game": "TBBAL",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "27",
-     "33"
+     "34",
+     "28"
     ]
    },
    {
@@ -6479,6 +6325,18 @@
     ]
    },
    {
+    "player": "Devaughn Vele",
+    "title": "Devaughn Vele: 10+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.81,
+    "game": "NOCAR",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "18",
+     "29"
+    ]
+   },
+   {
     "player": "Malachi Fields",
     "title": "Malachi Fields: 10+ receiving yards",
     "kind": "rec yds",
@@ -6491,15 +6349,15 @@
     ]
    },
    {
-    "player": "Jaxon Smith-Njigba",
-    "title": "Jaxon Smith-Njigba: 60+ receiving yards",
+    "player": "KC Concepcion Jr.",
+    "title": "KC Concepcion Jr.: 15+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.81,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
+    "game": "ATLCLE",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "19",
-     "26"
+     "1",
+     "5"
     ]
    },
    {
@@ -6551,15 +6409,27 @@
     ]
    },
    {
-    "player": "Josh Cameron",
-    "title": "Josh Cameron: 2+ receptions",
+    "player": "Ja'Marr Chase",
+    "title": "Ja'Marr Chase: 50+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.81,
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "12",
+     "4"
+    ]
+   },
+   {
+    "player": "Dalton Kincaid",
+    "title": "Dalton Kincaid: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.81,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
+    "game": "BUFGB",
+    "kickoff": "2026-12-14T01:20Z",
     "espn_teams": [
-     "23",
-     "30"
+     "2",
+     "9"
     ]
    },
    {
@@ -6575,51 +6445,87 @@
     ]
    },
    {
-    "player": "Pat Bryant",
-    "title": "Pat Bryant: 2+ receptions",
+    "player": "Ladd McConkey",
+    "title": "Ladd McConkey: 3+ receptions",
     "kind": "receptions",
     "yes_ask": 0.81,
-    "game": "DENNYJ",
-    "kickoff": "2026-12-13T18:00Z",
+    "game": "LACLV",
+    "kickoff": "2026-12-13T21:05Z",
     "espn_teams": [
-     "7",
-     "20"
+     "24",
+     "13"
     ]
    },
    {
-    "player": "Chuba Hubbard",
-    "title": "Chuba Hubbard: 2+ receptions",
+    "player": "Drake London",
+    "title": "Drake London: 3+ receptions",
     "kind": "receptions",
+    "yes_ask": 0.81,
+    "game": "ATLCLE",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "1",
+     "5"
+    ]
+   },
+   {
+    "player": "Fernando Mendoza",
+    "title": "Fernando Mendoza: 1+ passing touchdowns",
+    "kind": "pass TDs",
+    "yes_ask": 0.81,
+    "game": "LACLV",
+    "kickoff": "2026-12-13T21:05Z",
+    "espn_teams": [
+     "24",
+     "13"
+    ]
+   },
+   {
+    "player": "Cam Ward",
+    "title": "Cam Ward: 1+ passing touchdowns",
+    "kind": "pass TDs",
+    "yes_ask": 0.81,
+    "game": "TENDET",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "10",
+     "8"
+    ]
+   },
+   {
+    "player": "Kyren Williams",
+    "title": "Kyren Williams: 4+ rushing attempts",
+    "kind": "rush att",
+    "yes_ask": 0.81,
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "14",
+     "25"
+    ]
+   },
+   {
+    "player": "Brock Purdy",
+    "title": "Brock Purdy: 17+ passing completions",
+    "kind": "pass comp",
+    "yes_ask": 0.81,
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "14",
+     "25"
+    ]
+   },
+   {
+    "player": "Bryce Young",
+    "title": "Bryce Young: 17+ passing completions",
+    "kind": "pass comp",
     "yes_ask": 0.81,
     "game": "NOCAR",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
      "18",
      "29"
-    ]
-   },
-   {
-    "player": "Trevor Lawrence",
-    "title": "Trevor Lawrence: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.81,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
-    "espn_teams": [
-     "23",
-     "30"
-    ]
-   },
-   {
-    "player": "Sam Darnold",
-    "title": "Sam Darnold: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.81,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "19",
-     "26"
     ]
    },
    {
@@ -6635,32 +6541,32 @@
     ]
    },
    {
-    "player": "Trevor Lawrence",
-    "title": "Trevor Lawrence: 175+ passing yards",
+    "player": "Matthew Stafford",
+    "title": "Matthew Stafford: 150+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.8,
-    "game": "PITJAC",
-    "kickoff": "2026-12-15T01:15Z",
+    "game": "LARSF",
+    "kickoff": "2026-12-13T21:25Z",
     "espn_teams": [
-     "23",
-     "30"
+     "14",
+     "25"
     ]
    },
    {
-    "player": "Baker Mayfield",
-    "title": "Baker Mayfield: 150+ passing yards",
+    "player": "Caleb Williams",
+    "title": "Caleb Williams: 175+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.8,
-    "game": "TBBAL",
+    "game": "CHIMIA",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "27",
-     "33"
+     "3",
+     "15"
     ]
    },
    {
-    "player": "Fernando Mendoza",
-    "title": "Fernando Mendoza: 150+ passing yards",
+    "player": "Justin Herbert",
+    "title": "Justin Herbert: 150+ passing yards",
     "kind": "pass yds",
     "yes_ask": 0.8,
     "game": "LACLV",
@@ -6683,30 +6589,6 @@
     ]
    },
    {
-    "player": "Kyren Williams",
-    "title": "Kyren Williams: 10+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.8,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "14",
-     "25"
-    ]
-   },
-   {
-    "player": "Jonathan Taylor",
-    "title": "Jonathan Taylor: 50+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.8,
-    "game": "INDPHI",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "11",
-     "21"
-    ]
-   },
-   {
     "player": "Woody Marks",
     "title": "Woody Marks: 25+ rushing yards",
     "kind": "rush yds",
@@ -6719,21 +6601,21 @@
     ]
    },
    {
-    "player": "D'Andre Swift",
-    "title": "D'Andre Swift: 30+ rushing yards",
+    "player": "Jonah Coleman",
+    "title": "Jonah Coleman: 40+ rushing yards",
     "kind": "rush yds",
     "yes_ask": 0.8,
-    "game": "CHIMIA",
+    "game": "DENNYJ",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "3",
-     "15"
+     "7",
+     "20"
     ]
    },
    {
-    "player": "Christian Watson",
-    "title": "Christian Watson: 40+ receiving yards",
-    "kind": "rec yds",
+    "player": "Josh Allen",
+    "title": "Josh Allen: 15+ rushing yards",
+    "kind": "rush yds",
     "yes_ask": 0.8,
     "game": "BUFGB",
     "kickoff": "2026-12-14T01:20Z",
@@ -6743,27 +6625,27 @@
     ]
    },
    {
-    "player": "DJ Moore",
-    "title": "DJ Moore: 25+ receiving yards",
+    "player": "Tee Higgins",
+    "title": "Tee Higgins: 30+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.8,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
+    "game": "KCCIN",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "2",
-     "9"
+     "12",
+     "4"
     ]
    },
    {
-    "player": "Chig Okonkwo",
-    "title": "Chig Okonkwo: 20+ receiving yards",
+    "player": "Adonai Mitchell",
+    "title": "Adonai Mitchell: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.8,
-    "game": "HOUWAS",
+    "game": "DENNYJ",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "34",
-     "28"
+     "7",
+     "20"
     ]
    },
    {
@@ -6779,32 +6661,20 @@
     ]
    },
    {
-    "player": "Xavier Restrepo",
-    "title": "Xavier Restrepo: 15+ receiving yards",
+    "player": "Jaylen Waddle",
+    "title": "Jaylen Waddle: 15+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.8,
-    "game": "TENDET",
+    "game": "DENNYJ",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "10",
-     "8"
+     "7",
+     "20"
     ]
    },
    {
-    "player": "Luther Burden III",
-    "title": "Luther Burden III: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.8,
-    "game": "CHIMIA",
-    "kickoff": "2026-12-13T18:00Z",
-    "espn_teams": [
-     "3",
-     "15"
-    ]
-   },
-   {
-    "player": "Emeka Egbuka",
-    "title": "Emeka Egbuka: 20+ receiving yards",
+    "player": "Cade Otton",
+    "title": "Cade Otton: 10+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.8,
     "game": "TBBAL",
@@ -6815,8 +6685,20 @@
     ]
    },
    {
-    "player": "KC Concepcion Jr.",
-    "title": "KC Concepcion Jr.: 15+ receiving yards",
+    "player": "Jaxon Smith-Njigba",
+    "title": "Jaxon Smith-Njigba: 60+ receiving yards",
+    "kind": "rec yds",
+    "yes_ask": 0.8,
+    "game": "NYGSEA",
+    "kickoff": "2026-12-13T21:25Z",
+    "espn_teams": [
+     "19",
+     "26"
+    ]
+   },
+   {
+    "player": "Harold Fannin Jr.",
+    "title": "Harold Fannin Jr.: 20+ receiving yards",
     "kind": "rec yds",
     "yes_ask": 0.8,
     "game": "ATLCLE",
@@ -6827,87 +6709,51 @@
     ]
    },
    {
-    "player": "Sam LaPorta",
-    "title": "Sam LaPorta: 20+ receiving yards",
-    "kind": "rec yds",
+    "player": "Cade Otton",
+    "title": "Cade Otton: 2+ receptions",
+    "kind": "receptions",
     "yes_ask": 0.8,
-    "game": "TENDET",
+    "game": "TBBAL",
     "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "10",
-     "8"
+     "27",
+     "33"
     ]
    },
    {
-    "player": "Colby Parkinson",
-    "title": "Colby Parkinson: 2+ receptions",
+    "player": "Chuba Hubbard",
+    "title": "Chuba Hubbard: 2+ receptions",
     "kind": "receptions",
     "yes_ask": 0.8,
-    "game": "LARSF",
-    "kickoff": "2026-12-13T21:25Z",
+    "game": "NOCAR",
+    "kickoff": "2026-12-13T18:00Z",
     "espn_teams": [
-     "14",
-     "25"
+     "18",
+     "29"
     ]
    },
    {
-    "player": "Jaxon Smith-Njigba",
-    "title": "Jaxon Smith-Njigba: 5+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.8,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "19",
-     "26"
-    ]
-   },
-   {
-    "player": "Isaiah Likely",
-    "title": "Isaiah Likely: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.8,
-    "game": "NYGSEA",
-    "kickoff": "2026-12-13T21:25Z",
-    "espn_teams": [
-     "19",
-     "26"
-    ]
-   },
-   {
-    "player": "Ladd McConkey",
-    "title": "Ladd McConkey: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.8,
-    "game": "LACLV",
-    "kickoff": "2026-12-13T21:05Z",
-    "espn_teams": [
-     "24",
-     "13"
-    ]
-   },
-   {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 1+ passing touchdowns",
+    "player": "Trevor Lawrence",
+    "title": "Trevor Lawrence: 1+ passing touchdowns",
     "kind": "pass TDs",
     "yes_ask": 0.8,
-    "game": "BUFGB",
-    "kickoff": "2026-12-14T01:20Z",
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
     "espn_teams": [
-     "2",
-     "9"
+     "23",
+     "30"
     ]
    },
    {
-    "player": "Fernando Mendoza",
-    "title": "Fernando Mendoza: 1+ passing touchdowns",
-    "kind": "pass TDs",
+    "player": "Mason Rudolph",
+    "title": "Mason Rudolph: 14+ passing completions",
+    "kind": "pass comp",
     "yes_ask": 0.8,
-    "game": "LACLV",
-    "kickoff": "2026-12-13T21:05Z",
+    "game": "PITJAC",
+    "kickoff": "2026-12-15T01:15Z",
     "espn_teams": [
-     "24",
-     "13"
+     "23",
+     "30"
     ]
    },
    {
@@ -6920,6 +6766,18 @@
     "espn_teams": [
      "7",
      "20"
+    ]
+   },
+   {
+    "player": "Shedeur Sanders",
+    "title": "Shedeur Sanders: 14+ passing completions",
+    "kind": "pass comp",
+    "yes_ask": 0.8,
+    "game": "ATLCLE",
+    "kickoff": "2026-12-13T18:00Z",
+    "espn_teams": [
+     "1",
+     "5"
     ]
    }
   ],
@@ -7045,7 +6903,7 @@
     },
     {
      "kind": "rush yds",
-     "line": 83.5,
+     "line": 82.5,
      "player": "Kenneth Walker III",
      "pos": "RB",
      "team": "KC",
@@ -7054,7 +6912,7 @@
      "games": 9,
      "over": 5,
      "avg": 103.6,
-     "chance": 0.657,
+     "chance": 0.664,
      "game": "KC @ CIN",
      "ask": null
     },
@@ -7079,7 +6937,7 @@
      "player": "Tee Higgins",
      "title": "Tee Higgins: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.94,
+     "yes_ask": 0.93,
      "game": "KCCIN",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -7091,7 +6949,7 @@
      "player": "Ja'Marr Chase",
      "title": "Ja'Marr Chase: 4+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.92,
+     "yes_ask": 0.91,
      "game": "KCCIN",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -7100,8 +6958,8 @@
      ]
     },
     {
-     "player": "Travis Kelce",
-     "title": "Travis Kelce: 2+ receptions",
+     "player": "Josh Downs",
+     "title": "Josh Downs: 2+ receptions",
      "kind": "receptions",
      "yes_ask": 0.9,
      "game": "KCCIN",
@@ -7222,7 +7080,7 @@
    "props": [
     {
      "kind": "rec yds",
-     "line": 57.5,
+     "line": 56.5,
      "player": "Drake London",
      "pos": "WR",
      "team": "ATL",
@@ -7233,7 +7091,7 @@
      "games": 12,
      "over": 9,
      "avg": 83.1,
-     "chance": 0.702,
+     "chance": 0.709,
      "game": "ATL @ CLE",
      "ask": null
     },
@@ -7252,11 +7110,11 @@
      "avg": 5.3,
      "chance": 0.639,
      "game": "ATL @ CLE",
-     "ask": 0.5
+     "ask": 0.49
     },
     {
      "kind": "rush yds",
-     "line": 90.5,
+     "line": 89.5,
      "player": "Bijan Robinson",
      "pos": "RB",
      "team": "ATL",
@@ -7265,9 +7123,9 @@
      "games": 12,
      "over": 4,
      "avg": 93.3,
-     "chance": 0.524,
+     "chance": 0.532,
      "game": "ATL @ CLE",
-     "ask": null
+     "ask": 0.52
     }
    ],
    "kalshi": [
@@ -7275,18 +7133,6 @@
      "player": "Drake London",
      "title": "Drake London: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.93,
-     "game": "ATLCLE",
-     "kickoff": "2026-12-13T18:00Z",
-     "espn_teams": [
-      "1",
-      "5"
-     ]
-    },
-    {
-     "player": "Andy Dalton",
-     "title": "Andy Dalton: 11+ passing completions",
-     "kind": "pass comp",
      "yes_ask": 0.92,
      "game": "ATLCLE",
      "kickoff": "2026-12-13T18:00Z",
@@ -7299,6 +7145,18 @@
      "player": "Shedeur Sanders",
      "title": "Shedeur Sanders: 3+ rushing attempts",
      "kind": "rush att",
+     "yes_ask": 0.92,
+     "game": "ATLCLE",
+     "kickoff": "2026-12-13T18:00Z",
+     "espn_teams": [
+      "1",
+      "5"
+     ]
+    },
+    {
+     "player": "Andy Dalton",
+     "title": "Andy Dalton: 11+ passing completions",
+     "kind": "pass comp",
      "yes_ask": 0.91,
      "game": "ATLCLE",
      "kickoff": "2026-12-13T18:00Z",
@@ -7430,7 +7288,7 @@
      "teammatesOut": [
       "Jahmyr Gibbs (RB)"
      ],
-     "ask": 0.55
+     "ask": 0.57
     },
     {
      "kind": "rec yds",
@@ -7449,7 +7307,7 @@
     },
     {
      "kind": "pass yds",
-     "line": 285.5,
+     "line": 286.5,
      "player": "Jared Goff",
      "pos": "QB",
      "team": "DET",
@@ -7458,16 +7316,16 @@
      "games": 12,
      "over": 5,
      "avg": 273.9,
-     "chance": 0.449,
+     "chance": 0.445,
      "game": "TEN @ DET",
      "ask": null
     }
    ],
    "kalshi": [
     {
-     "player": "Carnell Tate",
-     "title": "Carnell Tate: 3+ receptions",
-     "kind": "receptions",
+     "player": "Jared Goff",
+     "title": "Jared Goff: 1+ passing touchdowns",
+     "kind": "pass TDs",
      "yes_ask": 0.93,
      "game": "TENDET",
      "kickoff": "2026-12-13T18:00Z",
@@ -7477,9 +7335,9 @@
      ]
     },
     {
-     "player": "Jared Goff",
-     "title": "Jared Goff: 1+ passing touchdowns",
-     "kind": "pass TDs",
+     "player": "Carnell Tate",
+     "title": "Carnell Tate: 3+ receptions",
+     "kind": "receptions",
      "yes_ask": 0.92,
      "game": "TENDET",
      "kickoff": "2026-12-13T18:00Z",
@@ -7489,9 +7347,9 @@
      ]
     },
     {
-     "player": "Cam Ward",
-     "title": "Cam Ward: 150+ passing yards",
-     "kind": "pass yds",
+     "player": "Sam LaPorta",
+     "title": "Sam LaPorta: 2+ receptions",
+     "kind": "receptions",
      "yes_ask": 0.91,
      "game": "TENDET",
      "kickoff": "2026-12-13T18:00Z",
@@ -7626,7 +7484,7 @@
     },
     {
      "kind": "rush yds",
-     "line": 76.5,
+     "line": 73.5,
      "player": "Kyle Monangai",
      "pos": "RB",
      "team": "CHI",
@@ -7637,7 +7495,7 @@
      "games": 7,
      "over": 2,
      "avg": 58.9,
-     "chance": 0.599,
+     "chance": 0.614,
      "game": "CHI @ MIA",
      "ask": null
     },
@@ -7656,15 +7514,27 @@
      "avg": 4.9,
      "chance": 0.586,
      "game": "CHI @ MIA",
-     "ask": 0.5
+     "ask": 0.47
     }
    ],
    "kalshi": [
     {
      "player": "Kyle Monangai",
-     "title": "Kyle Monangai: 20+ rushing yards",
+     "title": "Kyle Monangai: 25+ rushing yards",
      "kind": "rush yds",
      "yes_ask": 0.96,
+     "game": "CHIMIA",
+     "kickoff": "2026-12-13T18:00Z",
+     "espn_teams": [
+      "3",
+      "15"
+     ]
+    },
+    {
+     "player": "Kyle Monangai",
+     "title": "Kyle Monangai: 30+ rushing yards",
+     "kind": "rush yds",
+     "yes_ask": 0.95,
      "game": "CHIMIA",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -7676,19 +7546,7 @@
      "player": "Luther Burden III",
      "title": "Luther Burden III: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.96,
-     "game": "CHIMIA",
-     "kickoff": "2026-12-13T18:00Z",
-     "espn_teams": [
-      "3",
-      "15"
-     ]
-    },
-    {
-     "player": "Kyle Monangai",
-     "title": "Kyle Monangai: 25+ rushing yards",
-     "kind": "rush yds",
-     "yes_ask": 0.9,
+     "yes_ask": 0.93,
      "game": "CHIMIA",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -7699,8 +7557,8 @@
    ],
    "spreadBet": {
     "home": 16.5,
-    "homeOdds": -104.0,
-    "awayOdds": -115.0,
+    "homeOdds": -108.0,
+    "awayOdds": -111.0,
     "book": "DraftKings"
    },
    "ourMargin": -9.2,
@@ -7855,7 +7713,7 @@
      "teammatesOut": [
       "Dallen Bentley (TE)"
      ],
-     "ask": 0.54
+     "ask": 0.53
     }
    ],
    "kalshi": [
@@ -7875,7 +7733,7 @@
      "player": "Garrett Wilson",
      "title": "Garrett Wilson: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.93,
+     "yes_ask": 0.92,
      "game": "DENNYJ",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -8017,7 +7875,7 @@
      "avg": 6.6,
      "chance": 0.64,
      "game": "IND @ PHI",
-     "ask": 0.47
+     "ask": 0.48
     },
     {
      "kind": "rec yds",
@@ -8056,7 +7914,7 @@
      "player": "Tyler Warren",
      "title": "Tyler Warren: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.92,
+     "yes_ask": 0.91,
      "game": "INDPHI",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -8068,7 +7926,7 @@
      "player": "Anthony Richardson Sr.",
      "title": "Anthony Richardson Sr.: 10+ passing completions",
      "kind": "pass comp",
-     "yes_ask": 0.92,
+     "yes_ask": 0.91,
      "game": "INDPHI",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -8198,8 +8056,23 @@
    },
    "props": [
     {
+     "kind": "pass yds",
+     "line": 262.5,
+     "player": "C.J. Stroud",
+     "pos": "QB",
+     "team": "HOU",
+     "teammatesOut": [],
+     "lift": 1.0,
+     "games": 12,
+     "over": 6,
+     "avg": 270.0,
+     "chance": 0.534,
+     "game": "HOU @ WSH",
+     "ask": null
+    },
+    {
      "kind": "rec yds",
-     "line": 61.5,
+     "line": 62.5,
      "player": "Nico Collins",
      "pos": "WR",
      "team": "HOU",
@@ -8211,22 +8084,7 @@
      "games": 10,
      "over": 5,
      "avg": 65.3,
-     "chance": 0.542,
-     "game": "HOU @ WSH",
-     "ask": null
-    },
-    {
-     "kind": "pass yds",
-     "line": 264.5,
-     "player": "C.J. Stroud",
-     "pos": "QB",
-     "team": "HOU",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 12,
-     "over": 6,
-     "avg": 270.0,
-     "chance": 0.525,
+     "chance": 0.531,
      "game": "HOU @ WSH",
      "ask": null
     },
@@ -8253,19 +8111,7 @@
      "player": "Woody Marks",
      "title": "Woody Marks: 15+ rushing yards",
      "kind": "rush yds",
-     "yes_ask": 0.96,
-     "game": "HOUWAS",
-     "kickoff": "2026-12-13T18:00Z",
-     "espn_teams": [
-      "34",
-      "28"
-     ]
-    },
-    {
-     "player": "Chig Okonkwo",
-     "title": "Chig Okonkwo: 2+ receptions",
-     "kind": "receptions",
-     "yes_ask": 0.92,
+     "yes_ask": 0.91,
      "game": "HOUWAS",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -8277,7 +8123,19 @@
      "player": "C.J. Stroud",
      "title": "C.J. Stroud: 175+ passing yards",
      "kind": "pass yds",
-     "yes_ask": 0.89,
+     "yes_ask": 0.9,
+     "game": "HOUWAS",
+     "kickoff": "2026-12-13T18:00Z",
+     "espn_teams": [
+      "34",
+      "28"
+     ]
+    },
+    {
+     "player": "Chig Okonkwo",
+     "title": "Chig Okonkwo: 2+ receptions",
+     "kind": "receptions",
+     "yes_ask": 0.9,
      "game": "HOUWAS",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -8288,8 +8146,8 @@
    ],
    "spreadBet": {
     "home": 3.0,
-    "homeOdds": -107.0,
-    "awayOdds": -112.0,
+    "homeOdds": -105.0,
+    "awayOdds": -115.0,
     "book": "DraftKings"
    },
    "ourMargin": -2.5,
@@ -8408,7 +8266,7 @@
      "teammatesOut": [
       "Darren Waller (TE)"
      ],
-     "ask": 0.65
+     "ask": 0.64
     },
     {
      "kind": "receptions",
@@ -8425,7 +8283,7 @@
      "avg": 6.3,
      "chance": 0.618,
      "game": "NO @ CAR",
-     "ask": 0.45
+     "ask": 0.44
     },
     {
      "kind": "pass yds",
@@ -8448,7 +8306,7 @@
      "player": "Chris Olave",
      "title": "Chris Olave: 20+ receiving yards",
      "kind": "rec yds",
-     "yes_ask": 0.91,
+     "yes_ask": 0.9,
      "game": "NOCAR",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -8460,7 +8318,7 @@
      "player": "Tetairoa McMillan",
      "title": "Tetairoa McMillan: 25+ receiving yards",
      "kind": "rec yds",
-     "yes_ask": 0.9,
+     "yes_ask": 0.89,
      "game": "NOCAR",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -8604,7 +8462,7 @@
       "Rashod Bateman (WR)",
       "Adam Randall (RB)"
      ],
-     "ask": 0.58
+     "ask": 0.57
     },
     {
      "kind": "anytime TD",
@@ -8640,18 +8498,6 @@
    ],
    "kalshi": [
     {
-     "player": "Rashod Bateman",
-     "title": "Rashod Bateman: 15+ receiving yards",
-     "kind": "rec yds",
-     "yes_ask": 0.95,
-     "game": "TBBAL",
-     "kickoff": "2026-12-13T18:00Z",
-     "espn_teams": [
-      "27",
-      "33"
-     ]
-    },
-    {
      "player": "Zay Flowers",
      "title": "Zay Flowers: 3+ receptions",
      "kind": "receptions",
@@ -8667,7 +8513,19 @@
      "player": "Emeka Egbuka",
      "title": "Emeka Egbuka: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.88,
+     "yes_ask": 0.9,
+     "game": "TBBAL",
+     "kickoff": "2026-12-13T18:00Z",
+     "espn_teams": [
+      "27",
+      "33"
+     ]
+    },
+    {
+     "player": "Zay Flowers",
+     "title": "Zay Flowers: 40+ receiving yards",
+     "kind": "rec yds",
+     "yes_ask": 0.86,
      "game": "TBBAL",
      "kickoff": "2026-12-13T18:00Z",
      "espn_teams": [
@@ -8831,10 +8689,22 @@
    ],
    "kalshi": [
     {
+     "player": "Fernando Mendoza",
+     "title": "Fernando Mendoza: 2+ rushing attempts",
+     "kind": "rush att",
+     "yes_ask": 0.94,
+     "game": "LACLV",
+     "kickoff": "2026-12-13T21:05Z",
+     "espn_teams": [
+      "24",
+      "13"
+     ]
+    },
+    {
      "player": "Justin Herbert",
      "title": "Justin Herbert: 2+ rushing attempts",
      "kind": "rush att",
-     "yes_ask": 0.96,
+     "yes_ask": 0.94,
      "game": "LACLV",
      "kickoff": "2026-12-13T21:05Z",
      "espn_teams": [
@@ -8844,20 +8714,8 @@
     },
     {
      "player": "Fernando Mendoza",
-     "title": "Fernando Mendoza: 2+ rushing attempts",
-     "kind": "rush att",
-     "yes_ask": 0.95,
-     "game": "LACLV",
-     "kickoff": "2026-12-13T21:05Z",
-     "espn_teams": [
-      "24",
-      "13"
-     ]
-    },
-    {
-     "player": "Ladd McConkey",
-     "title": "Ladd McConkey: 2+ receptions",
-     "kind": "receptions",
+     "title": "Fernando Mendoza: 13+ passing completions",
+     "kind": "pass comp",
      "yes_ask": 0.93,
      "game": "LACLV",
      "kickoff": "2026-12-13T21:05Z",
@@ -9004,10 +8862,10 @@
    ],
    "kalshi": [
     {
-     "player": "Christian McCaffrey",
-     "title": "Christian McCaffrey: 2+ receptions",
-     "kind": "receptions",
-     "yes_ask": 0.9,
+     "player": "Matthew Stafford",
+     "title": "Matthew Stafford: 125+ passing yards",
+     "kind": "pass yds",
+     "yes_ask": 0.89,
      "game": "LARSF",
      "kickoff": "2026-12-13T21:25Z",
      "espn_teams": [
@@ -9028,9 +8886,9 @@
      ]
     },
     {
-     "player": "Brock Purdy",
-     "title": "Brock Purdy: 1+ passing touchdowns",
-     "kind": "pass TDs",
+     "player": "Christian McCaffrey",
+     "title": "Christian McCaffrey: 2+ receptions",
+     "kind": "receptions",
      "yes_ask": 0.89,
      "game": "LARSF",
      "kickoff": "2026-12-13T21:25Z",
@@ -9158,7 +9016,7 @@
      "avg": 7.3,
      "chance": 0.624,
      "game": "NYG @ SEA",
-     "ask": 0.53
+     "ask": 0.54
     },
     {
      "kind": "anytime TD",
@@ -9180,7 +9038,7 @@
      "player": "Isaiah Likely",
      "title": "Isaiah Likely: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.92,
+     "yes_ask": 0.91,
      "game": "NYGSEA",
      "kickoff": "2026-12-13T21:25Z",
      "espn_teams": [
@@ -9192,7 +9050,7 @@
      "player": "Jaxon Smith-Njigba",
      "title": "Jaxon Smith-Njigba: 4+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.91,
+     "yes_ask": 0.89,
      "game": "NYGSEA",
      "kickoff": "2026-12-13T21:25Z",
      "espn_teams": [
@@ -9202,8 +9060,8 @@
     },
     {
      "player": "Malik Nabers",
-     "title": "Malik Nabers: 25+ receiving yards",
-     "kind": "rec yds",
+     "title": "Malik Nabers: 3+ receptions",
+     "kind": "receptions",
      "yes_ask": 0.88,
      "game": "NYGSEA",
      "kickoff": "2026-12-13T21:25Z",
@@ -9298,6 +9156,21 @@
    },
    "props": [
     {
+     "kind": "rec yds",
+     "line": 73.5,
+     "player": "Christian Watson",
+     "pos": "WR",
+     "team": "GB",
+     "teammatesOut": [],
+     "lift": 1.0,
+     "games": 12,
+     "over": 6,
+     "avg": 90.3,
+     "chance": 0.644,
+     "game": "BUF @ GB",
+     "ask": null
+    },
+    {
      "kind": "anytime TD",
      "line": "yes",
      "player": "James Cook III",
@@ -9310,21 +9183,6 @@
      "game": "BUF @ GB",
      "teammatesOut": [],
      "ask": 0.58
-    },
-    {
-     "kind": "rec yds",
-     "line": 74.5,
-     "player": "Matthew Golden",
-     "pos": "WR",
-     "team": "GB",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 12,
-     "over": 7,
-     "avg": 85.7,
-     "chance": 0.603,
-     "game": "BUF @ GB",
-     "ask": null
     },
     {
      "kind": "anytime TD",
@@ -9346,7 +9204,7 @@
      "player": "Christian Watson",
      "title": "Christian Watson: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.96,
+     "yes_ask": 0.94,
      "game": "BUFGB",
      "kickoff": "2026-12-14T01:20Z",
      "espn_teams": [
@@ -9358,7 +9216,7 @@
      "player": "DJ Moore",
      "title": "DJ Moore: 2+ receptions",
      "kind": "receptions",
-     "yes_ask": 0.93,
+     "yes_ask": 0.9,
      "game": "BUFGB",
      "kickoff": "2026-12-14T01:20Z",
      "espn_teams": [
@@ -9367,10 +9225,10 @@
      ]
     },
     {
-     "player": "Khalil Shakir",
-     "title": "Khalil Shakir: 10+ receiving yards",
-     "kind": "rec yds",
-     "yes_ask": 0.92,
+     "player": "Jordan Love",
+     "title": "Jordan Love: 175+ passing yards",
+     "kind": "pass yds",
+     "yes_ask": 0.89,
      "game": "BUFGB",
      "kickoff": "2026-12-14T01:20Z",
      "espn_teams": [
@@ -9381,8 +9239,8 @@
    ],
    "spreadBet": {
     "home": 2.5,
-    "homeOdds": -102.0,
-    "awayOdds": -118.0,
+    "homeOdds": -107.0,
+    "awayOdds": -112.0,
     "book": "DraftKings"
    },
    "ourMargin": -4.2,
@@ -9517,22 +9375,10 @@
    ],
    "kalshi": [
     {
-     "player": "Brenton Strange",
-     "title": "Brenton Strange: 10+ receiving yards",
-     "kind": "rec yds",
-     "yes_ask": 0.9,
-     "game": "PITJAC",
-     "kickoff": "2026-12-15T01:15Z",
-     "espn_teams": [
-      "23",
-      "30"
-     ]
-    },
-    {
-     "player": "Trevor Lawrence",
-     "title": "Trevor Lawrence: 150+ passing yards",
-     "kind": "pass yds",
-     "yes_ask": 0.89,
+     "player": "Jakobi Meyers",
+     "title": "Jakobi Meyers: 2+ receptions",
+     "kind": "receptions",
+     "yes_ask": 0.95,
      "game": "PITJAC",
      "kickoff": "2026-12-15T01:15Z",
      "espn_teams": [
@@ -9543,6 +9389,18 @@
     {
      "player": "Jakobi Meyers",
      "title": "Jakobi Meyers: 20+ receiving yards",
+     "kind": "rec yds",
+     "yes_ask": 0.89,
+     "game": "PITJAC",
+     "kickoff": "2026-12-15T01:15Z",
+     "espn_teams": [
+      "23",
+      "30"
+     ]
+    },
+    {
+     "player": "Josh Cameron",
+     "title": "Josh Cameron: 10+ receiving yards",
      "kind": "rec yds",
      "yes_ask": 0.89,
      "game": "PITJAC",
