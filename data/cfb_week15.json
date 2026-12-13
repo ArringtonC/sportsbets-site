@@ -1,0 +1,28 @@
+{
+ "season": 2026,
+ "week": 15,
+ "games": [
+  {
+   "id": "401862844",
+   "name": "Navy Midshipmen at Army Black Knights",
+   "date": "2026-12-12T20:00Z",
+   "home": "ARMY",
+   "away": "NAVY",
+   "homeName": "Army",
+   "awayName": "Navy",
+   "hs": 27,
+   "as": 24,
+   "margin": 3,
+   "mlHome": 120,
+   "mlAway": -142,
+   "openSpread": 2.5,
+   "openTotal": 37.5,
+   "closeSpread": 3.0,
+   "closeTotal": 40.5,
+   "provider": "DraftKings"
+  }
+ ],
+ "favHits": 0,
+ "favTotal": 1,
+ "parlays": []
+}

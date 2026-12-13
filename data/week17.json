@@ -14,7 +14,7 @@
    "broadcast": [
     "Prime Video"
    ],
-   "tickets": "Tickets as low as $187",
+   "tickets": "Tickets as low as $174",
    "neutral": false,
    "home": {
     "abbr": "CIN",
@@ -22,7 +22,7 @@
     "full": "Cincinnati Bengals",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
     "color": "#fb4f14",
-    "record": "8-3"
+    "record": "8-4"
    },
    "away": {
     "abbr": "BAL",
@@ -47,7 +47,7 @@
    "venue": "Gillette Stadium",
    "city": "Foxborough, MA",
    "broadcast": [],
-   "tickets": "Tickets as low as $109",
+   "tickets": "Tickets as low as $135",
    "neutral": false,
    "home": {
     "abbr": "NE",
@@ -55,7 +55,7 @@
     "full": "New England Patriots",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
     "color": "#002a5c",
-    "record": "6-5"
+    "record": "7-6"
    },
    "away": {
     "abbr": "DEN",
@@ -63,7 +63,7 @@
     "full": "Denver Broncos",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
     "color": "#0a2343",
-    "record": "8-3"
+    "record": "9-3"
    },
    "spread": null,
    "spreadDetails": null,
@@ -80,7 +80,7 @@
    "venue": "SoFi Stadium",
    "city": "Inglewood, CA",
    "broadcast": [],
-   "tickets": "Tickets as low as $37",
+   "tickets": "Tickets as low as $33",
    "neutral": false,
    "home": {
     "abbr": "LAC",
@@ -88,7 +88,7 @@
     "full": "Los Angeles Chargers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
     "color": "#0080c6",
-    "record": "1-10"
+    "record": "1-11"
    },
    "away": {
     "abbr": "KC",
@@ -113,7 +113,7 @@
    "venue": "Raymond James Stadium",
    "city": "Tampa, FL",
    "broadcast": [],
-   "tickets": "Tickets as low as $67",
+   "tickets": "Tickets as low as $69",
    "neutral": false,
    "home": {
     "abbr": "TB",
@@ -121,7 +121,7 @@
     "full": "Tampa Bay Buccaneers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
     "color": "#bd1c36",
-    "record": "3-8"
+    "record": "4-8"
    },
    "away": {
     "abbr": "LAR",
@@ -146,7 +146,7 @@
    "venue": "EverBank Stadium",
    "city": "Jacksonville, FL",
    "broadcast": [],
-   "tickets": "Tickets as low as $153",
+   "tickets": "Tickets as low as $142",
    "neutral": false,
    "home": {
     "abbr": "JAX",
@@ -154,7 +154,7 @@
     "full": "Jacksonville Jaguars",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
     "color": "#007487",
-    "record": "8-3"
+    "record": "8-4"
    },
    "away": {
     "abbr": "WSH",
@@ -162,7 +162,7 @@
     "full": "Washington Commanders",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
     "color": "#5a1414",
-    "record": "5-5-1"
+    "record": "5-6-1"
    },
    "spread": null,
    "spreadDetails": null,
@@ -181,7 +181,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $80",
+   "tickets": "Tickets as low as $66",
    "neutral": false,
    "home": {
     "abbr": "ATL",
@@ -189,7 +189,7 @@
     "full": "Atlanta Falcons",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
     "color": "#a71930",
-    "record": "3-8"
+    "record": "3-9"
    },
    "away": {
     "abbr": "NO",
@@ -197,7 +197,7 @@
     "full": "New Orleans Saints",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
     "color": "#d3bc8d",
-    "record": "3-8"
+    "record": "3-9"
    },
    "spread": null,
    "spreadDetails": null,
@@ -216,7 +216,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $29",
+   "tickets": "Tickets as low as $37",
    "neutral": false,
    "home": {
     "abbr": "CLE",
@@ -224,7 +224,7 @@
     "full": "Cleveland Browns",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
     "color": "#472a08",
-    "record": "6-5"
+    "record": "7-5"
    },
    "away": {
     "abbr": "IND",
@@ -251,7 +251,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $34",
+   "tickets": "Tickets as low as $33",
    "neutral": false,
    "home": {
     "abbr": "DAL",
@@ -259,7 +259,7 @@
     "full": "Dallas Cowboys",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
     "color": "#002a5c",
-    "record": "5-7"
+    "record": "5-8"
    },
    "away": {
     "abbr": "NYG",
@@ -267,7 +267,7 @@
     "full": "New York Giants",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
     "color": "#003c7f",
-    "record": "7-3-1"
+    "record": "7-4-1"
    },
    "spread": null,
    "spreadDetails": null,
@@ -286,7 +286,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $136",
+   "tickets": "Tickets as low as $130",
    "neutral": false,
    "home": {
     "abbr": "TEN",
@@ -294,7 +294,7 @@
     "full": "Tennessee Titans",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
     "color": "#4495d2",
-    "record": "1-10"
+    "record": "2-10"
    },
    "away": {
     "abbr": "PIT",
@@ -302,7 +302,7 @@
     "full": "Pittsburgh Steelers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
     "color": "#000000",
-    "record": "7-4"
+    "record": "8-4"
    },
    "spread": null,
    "spreadDetails": null,
@@ -321,7 +321,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $122",
+   "tickets": "Tickets as low as $126",
    "neutral": false,
    "home": {
     "abbr": "MIA",
@@ -329,7 +329,7 @@
     "full": "Miami Dolphins",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
     "color": "#008e97",
-    "record": "1-10"
+    "record": "1-11"
    },
    "away": {
     "abbr": "BUF",
@@ -337,7 +337,7 @@
     "full": "Buffalo Bills",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
     "color": "#00338d",
-    "record": "10-1"
+    "record": "10-2"
    },
    "spread": null,
    "spreadDetails": null,
@@ -372,7 +372,7 @@
     "full": "Minnesota Vikings",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
     "color": "#4f2683",
-    "record": "8-3"
+    "record": "10-3"
    },
    "spread": null,
    "spreadDetails": null,
@@ -391,7 +391,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $84",
+   "tickets": "Tickets as low as $80",
    "neutral": false,
    "home": {
     "abbr": "CAR",
@@ -399,7 +399,7 @@
     "full": "Carolina Panthers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
     "color": "#0085ca",
-    "record": "6-5"
+    "record": "6-6"
    },
    "away": {
     "abbr": "SEA",
@@ -407,7 +407,7 @@
     "full": "Seattle Seahawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
     "color": "#002a5c",
-    "record": "6-5"
+    "record": "7-5"
    },
    "spread": null,
    "spreadDetails": null,
@@ -426,7 +426,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $89",
+   "tickets": "Tickets as low as $93",
    "neutral": false,
    "home": {
     "abbr": "ARI",
@@ -434,7 +434,7 @@
     "full": "Arizona Cardinals",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
     "color": "#a40227",
-    "record": "3-9"
+    "record": "4-9"
    },
    "away": {
     "abbr": "LV",
@@ -461,7 +461,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $380",
+   "tickets": "Tickets as low as $376",
    "neutral": false,
    "home": {
     "abbr": "CHI",
@@ -469,7 +469,7 @@
     "full": "Chicago Bears",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
     "color": "#0b1c3a",
-    "record": "9-2"
+    "record": "10-2"
    },
    "away": {
     "abbr": "DET",
@@ -477,7 +477,7 @@
     "full": "Detroit Lions",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
     "color": "#0076b6",
-    "record": "8-3"
+    "record": "9-3"
    },
    "spread": null,
    "spreadDetails": null,
@@ -496,7 +496,7 @@
    "broadcast": [
     "NBC"
    ],
-   "tickets": "Tickets as low as $249",
+   "tickets": "Tickets as low as $246",
    "neutral": false,
    "home": {
     "abbr": "SF",
@@ -504,7 +504,7 @@
     "full": "San Francisco 49ers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "color": "#aa0000",
-    "record": "10-1"
+    "record": "11-1"
    },
    "away": {
     "abbr": "PHI",
@@ -512,7 +512,7 @@
     "full": "Philadelphia Eagles",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
     "color": "#06424d",
-    "record": "4-7"
+    "record": "4-8"
    },
    "spread": null,
    "spreadDetails": null,
@@ -531,7 +531,7 @@
    "broadcast": [
     "ESPN"
    ],
-   "tickets": "Tickets as low as $135",
+   "tickets": "Tickets as low as $114",
    "neutral": false,
    "home": {
     "abbr": "GB",
@@ -539,7 +539,7 @@
     "full": "Green Bay Packers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
     "color": "#204e32",
-    "record": "6-5"
+    "record": "7-5"
    },
    "away": {
     "abbr": "HOU",
@@ -547,7 +547,7 @@
     "full": "Houston Texans",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
     "color": "#021018",
-    "record": "5-6"
+    "record": "5-7"
    },
    "spread": null,
    "spreadDetails": null,

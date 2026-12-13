@@ -1,0 +1,55 @@
+{
+ "spread": {
+  "kind": "spread",
+  "games": 4428,
+  "b": -0.005,
+  "bets": 0,
+  "won": 0,
+  "roi": null,
+  "t": 0.0,
+  "end": 1000.0,
+  "per_season": {}
+ },
+ "moneyline": {
+  "kind": "moneyline",
+  "games": 2146,
+  "b": 0.02,
+  "bets": 1,
+  "won": 0,
+  "roi": -1.0,
+  "t": 0.0,
+  "end": 980.0,
+  "per_season": {
+   "2024": [
+    1,
+    -1.0
+   ]
+  }
+ },
+ "ats": {
+  "Nick Saban": [
+   72,
+   53
+  ],
+  "Kirby Smart": [
+   71,
+   56
+  ],
+  "Dabo Swinney": [
+   84,
+   72
+  ],
+  "Ryan Day": [
+   49,
+   37
+  ],
+  "Lincoln Riley": [
+   54,
+   63
+  ],
+  "Jim Harbaugh": [
+   58,
+   45
+  ]
+ }
+}
