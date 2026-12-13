@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-12T18:07",
+ "asOf": "2026-12-13T11:15",
  "checks": [
   {
    "area": "college",
@@ -143,7 +143,7 @@
    "area": "college",
    "name": "this week's games",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "0.7 days old"
   },
   {
    "area": "college",
@@ -173,7 +173,7 @@
    "area": "college",
    "name": "injury notes (hand-written)",
    "status": "warn",
-   "detail": "last updated 2026-10-31, 42 days ago"
+   "detail": "last updated 2026-10-31, 43 days ago"
   },
   {
    "area": "nfl",
@@ -185,19 +185,19 @@
    "area": "nfl",
    "name": "team stats",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "0.7 days old"
   },
   {
    "area": "nfl",
    "name": "Kalshi prop prices",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "0.7 days old"
   },
   {
    "area": "nba",
    "name": "tonight's games",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "0.7 days old"
   },
   {
    "area": "nba",
@@ -221,13 +221,13 @@
    "area": "nba",
    "name": "season graded (backtest)",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "0.7 days old"
   },
   {
    "area": "cbb",
    "name": "tonight's games",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "0.7 days old"
   },
   {
    "area": "cbb",
@@ -251,7 +251,7 @@
    "area": "cbb",
    "name": "season graded (backtest)",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "0.7 days old"
   }
  ]
 }
