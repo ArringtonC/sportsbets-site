@@ -117,6 +117,16 @@
   .rail { position: sticky; top: 72px; }
   #futuresRail { position: static; }
   .panel { background: var(--card); border: 1px solid var(--line); border-radius: 8px; margin-bottom: 14px; }
+  /* ---- college playoff bracket ---- */
+  .bracket { display: grid; grid-template-columns: repeat(4, minmax(150px, 1fr)); gap: 12px; padding: 12px 16px 16px; overflow-x: auto; }
+  .bracket .rnd { display: flex; flex-direction: column; justify-content: space-around; gap: 10px; }
+  .bracket .rnd > b { font-size: 11px; color: var(--mute); text-transform: uppercase; letter-spacing: .04em; }
+  .bgame { border: 1px solid var(--line); border-radius: 6px; padding: 6px 8px; font-size: 12px; }
+  .bgame .bt { display: flex; justify-content: space-between; gap: 6px; padding: 2px 0; }
+  .bgame .bt.win { font-weight: 700; }
+  .bgame .bt.tbd { color: var(--mute); }
+  .bgame .sd { display: inline-block; min-width: 18px; color: var(--mute); }
+  .bgame .meta { color: var(--mute); font-size: 11px; margin-top: 2px; }
   .panel > h3 {
     margin: 0; padding: 13px 16px; font-size: 13px; font-weight: 800; text-transform: uppercase;
     letter-spacing: .4px; border-bottom: 1px solid var(--line);
@@ -1935,6 +1945,36 @@ const BOARDS = {
          data: null, size: 3, stake: 100, budget: 10 },
 };
 let cfbNotes = {};
+// College Football Playoff bracket: first round, quarterfinals, semifinals, final.
+// Rows line up by seed path: 1 meets 8/9, 4 meets 5/12, 3 meets 6/11, 2 meets 7/10.
+function bracketPanel(games) {
+  const byRound = (r) => games.filter((g) => g.round === r);
+  const seedOf = (g) => g.home.seed ?? 99;
+  const order = (list, seeds) => seeds.map((s) => list.find((g) => seedOf(g) === s)).filter(Boolean)
+    .concat(list.filter((g) => !seeds.includes(seedOf(g))));
+  const side = (g, k) => {
+    const t = g[k], o = g[k === 'home' ? 'away' : 'home'];
+    const tbd = !t.abbr || t.abbr === 'TBD';
+    const win = g.done && Number(t.score) > Number(o.score);
+    const right = g.done ? esc(t.score ?? '')
+      : g.fairHome != null ? pct(k === 'home' ? g.fairHome : 1 - g.fairHome) : '';
+    return `<div class="bt${win ? ' win' : ''}${tbd ? ' tbd' : ''}">
+      <span><span class="sd">${t.seed ?? ''}</span>${tbd ? 'TBD' : esc(t.name || t.abbr)}</span><span>${right}</span></div>`;
+  };
+  const box = (g) => `<div class="bgame">${side(g, 'away')}${side(g, 'home')}
+    <div class="meta">${esc(g.bowl || g.venue)} &middot; ${new Date(g.date).toLocaleDateString([], { month: 'short', day: 'numeric' })}
+    ${!g.done && g.spread ? '&middot; ' + esc(g.spread) : ''}</div></div>`;
+  const col = (name, list) => `<div class="rnd"><b>${name}</b>${list.map(box).join('')}</div>`;
+  return `<div class="panel">
+    <h3>College Football Playoff <span class="sub">% = the book's chance with the house cut removed</span></h3>
+    <div class="bracket">
+      ${col('First round', order(byRound(0), [8, 5, 6, 7]))}
+      ${col('Quarterfinals', order(byRound(1), [1, 4, 3, 2]))}
+      ${col('Semifinals', byRound(2))}
+      ${col('Final', byRound(3))}
+    </div></div>`;
+}
+
 // Last-5 record and any injury note for a team, as small inline tags.
 // Notes are football only: "Georgia" is a basketball team too.
 const teamTags = (t) => `${t.last5 ? `<span class="dim">last 5: ${esc(t.last5)}</span>` : ''}
@@ -2067,6 +2107,8 @@ async function renderBoard(sport) {
         <p><a href="whiteboard.html">How the college system works, and its health &rarr;</a></p>`}
       </div>
     </div>
+
+    ${sport === 'college' && d.bracket?.length ? bracketPanel(d.bracket) : ''}
 
     ${cardsFirst ? cards : ''}
 
