@@ -12,7 +12,7 @@
    "venue": "Highmark Stadium",
    "city": "Orchard Park, NY",
    "broadcast": [],
-   "tickets": "Tickets as low as $160",
+   "tickets": "Tickets as low as $139",
    "neutral": false,
    "home": {
     "abbr": "BUF",
@@ -45,7 +45,7 @@
    "venue": "Paycor Stadium",
    "city": "Cincinnati, OH",
    "broadcast": [],
-   "tickets": "Tickets as low as $99",
+   "tickets": "Tickets as low as $116",
    "neutral": false,
    "home": {
     "abbr": "CIN",
@@ -94,7 +94,7 @@
     "full": "Los Angeles Chargers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
     "color": "#0080c6",
-    "record": "2-11"
+    "record": "2-12"
    },
    "spread": null,
    "spreadDetails": null,
@@ -111,7 +111,7 @@
    "venue": "Lambeau Field",
    "city": "Green Bay, WI",
    "broadcast": [],
-   "tickets": "Tickets as low as $138",
+   "tickets": "Tickets as low as $129",
    "neutral": false,
    "home": {
     "abbr": "GB",
@@ -144,7 +144,7 @@
    "venue": "Lucas Oil Stadium",
    "city": "Indianapolis, IN",
    "broadcast": [],
-   "tickets": "Tickets as low as $23",
+   "tickets": "Tickets as low as $17",
    "neutral": false,
    "home": {
     "abbr": "IND",
@@ -160,7 +160,7 @@
     "full": "Jacksonville Jaguars",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
     "color": "#007487",
-    "record": "8-4"
+    "record": "9-4"
    },
    "spread": null,
    "spreadDetails": null,
@@ -177,7 +177,7 @@
    "venue": "Arrowhead Stadium",
    "city": "Kansas City, MO",
    "broadcast": [],
-   "tickets": "Tickets as low as $82",
+   "tickets": "Tickets as low as $89",
    "neutral": false,
    "home": {
     "abbr": "KC",
@@ -210,7 +210,7 @@
    "venue": "SoFi Stadium",
    "city": "Inglewood, CA",
    "broadcast": [],
-   "tickets": "Tickets as low as $108",
+   "tickets": "Tickets as low as $101",
    "neutral": false,
    "home": {
     "abbr": "LAR",
@@ -243,7 +243,7 @@
    "venue": "U.S. Bank Stadium",
    "city": "Minneapolis, MN",
    "broadcast": [],
-   "tickets": "Tickets as low as $81",
+   "tickets": "Tickets as low as $76",
    "neutral": false,
    "home": {
     "abbr": "MIN",
@@ -276,7 +276,7 @@
    "venue": "Gillette Stadium",
    "city": "Foxborough, MA",
    "broadcast": [],
-   "tickets": "Tickets as low as $75",
+   "tickets": "Tickets as low as $84",
    "neutral": false,
    "home": {
     "abbr": "NE",
@@ -309,7 +309,7 @@
    "venue": "Caesars Superdome",
    "city": "New Orleans, LA",
    "broadcast": [],
-   "tickets": "Tickets as low as $16",
+   "tickets": "Tickets as low as $14",
    "neutral": false,
    "home": {
     "abbr": "NO",
@@ -342,7 +342,7 @@
    "venue": "MetLife Stadium",
    "city": "East Rutherford, NJ",
    "broadcast": [],
-   "tickets": "Tickets as low as $97",
+   "tickets": "Tickets as low as $87",
    "neutral": false,
    "home": {
     "abbr": "NYG",
@@ -375,7 +375,7 @@
    "venue": "State Farm Stadium",
    "city": "Glendale, AZ",
    "broadcast": [],
-   "tickets": "Tickets as low as $87",
+   "tickets": "Tickets as low as $95",
    "neutral": false,
    "home": {
     "abbr": "ARI",
@@ -391,7 +391,7 @@
     "full": "San Francisco 49ers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "color": "#aa0000",
-    "record": "12-1"
+    "record": "13-1"
    },
    "spread": null,
    "spreadDetails": null,
@@ -408,7 +408,7 @@
    "venue": "Northwest Stadium",
    "city": "Landover, MD",
    "broadcast": [],
-   "tickets": "Tickets as low as $130",
+   "tickets": "Tickets as low as $126",
    "neutral": false,
    "home": {
     "abbr": "WSH",
@@ -441,7 +441,7 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte, NC",
    "broadcast": [],
-   "tickets": "Tickets as low as $40",
+   "tickets": "Tickets as low as $38",
    "neutral": false,
    "home": {
     "abbr": "CAR",
@@ -474,7 +474,7 @@
    "venue": "M&T Bank Stadium",
    "city": "Baltimore, MD",
    "broadcast": [],
-   "tickets": "Tickets as low as $51",
+   "tickets": "Tickets as low as $45",
    "neutral": false,
    "home": {
     "abbr": "BAL",
@@ -490,7 +490,7 @@
     "full": "Pittsburgh Steelers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
     "color": "#000000",
-    "record": "8-4"
+    "record": "8-5"
    },
    "spread": null,
    "spreadDetails": null,
@@ -507,7 +507,7 @@
    "venue": "Reliant Stadium",
    "city": "Houston, TX",
    "broadcast": [],
-   "tickets": "Tickets as low as $37",
+   "tickets": "Tickets as low as $34",
    "neutral": false,
    "home": {
     "abbr": "HOU",
