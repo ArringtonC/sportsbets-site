@@ -29,18 +29,18 @@
   .topbar { height: 4px; background: var(--red); }
   nav {
     background: #fff; border-bottom: 1px solid var(--line);
-    display: flex; align-items: center; gap: 26px;
-    padding: 0 22px; height: 54px;
+    display: flex; align-items: center; gap: 15px; overflow-x: auto; scrollbar-width: none;
+    padding: 0 18px; height: 54px;
     position: sticky; top: 0; z-index: 20;
   }
-  .brand { display: flex; align-items: center; gap: 9px; font-weight: 800; letter-spacing: -.3px; }
+  .brand { white-space: nowrap; margin-right: 6px; display: flex; align-items: center; gap: 9px; font-weight: 800; letter-spacing: -.3px; }
   .brand .mark {
     background: var(--red); color: #fff; font-size: 11px; font-weight: 800;
     padding: 4px 7px; border-radius: 3px; letter-spacing: .5px;
   }
   nav .tab {
-    font-size: 13px; font-weight: 700; color: var(--mute); text-transform: uppercase;
-    letter-spacing: .3px; height: 54px; display: flex; align-items: center;
+    font-size: 12px; font-weight: 700; color: var(--mute); text-transform: uppercase; white-space: nowrap; flex: 0 0 auto;
+    padding: 0; height: 54px; display: flex; align-items: center;
     border-bottom: 3px solid transparent; cursor: pointer; background: none; border-top: 0;
     border-left: 0; border-right: 0; font-family: inherit;
   }
@@ -117,6 +117,18 @@
   .rail { position: sticky; top: 72px; }
   #futuresRail { position: static; }
   .panel { background: var(--card); border: 1px solid var(--line); border-radius: 8px; margin-bottom: 14px; }
+  .rail .panel { overflow-x: auto; }
+  .rail .ladder.bt th, .rail .ladder.bt td { padding-left: 7px; padding-right: 7px; }
+  .ladder.bt td .confwarn { white-space: normal; }
+  .ladder.bt td.l:has(.confwarn) { white-space: normal; }
+  .glance { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; padding: 12px 16px 16px; }
+  .glance button { text-align: left; font: inherit; color: var(--ink); background: var(--bg); border: 1px solid var(--line);
+                   border-radius: 6px; padding: 10px 12px; cursor: pointer; display: grid; gap: 2px; }
+  .glance button:hover { border-color: var(--blue); }
+  .glance strong { font-size: 18px; }
+  .glance span { font-size: 12px; color: var(--mute); }
+  .rulebox summary { padding: 14px 16px; cursor: pointer; }
+  .ladder.bt td.wraptd { white-space: normal; min-width: 150px; }
   /* ---- college playoff bracket ---- */
   .bracket { display: grid; grid-template-columns: repeat(4, minmax(150px, 1fr)); gap: 12px; padding: 12px 16px 16px; overflow-x: auto; }
   .bracket .rnd { display: flex; flex-direction: column; justify-content: space-around; gap: 10px; }
@@ -487,10 +499,11 @@
   <button class="tab on" data-view="today">Today</button>
   <button class="tab" data-view="scores">Scores</button>
   <button class="tab" data-view="parlays">Parlays</button>
-  <button class="tab" data-view="college">College</button>
+  <button class="tab" data-view="college">College FB</button>
   <button class="tab" data-view="nba">NBA</button>
   <button class="tab" data-view="cbb">College Hoops</button>
   <button class="tab" data-view="bots">Bots</button>
+  <button class="tab" data-view="research">Research</button>
   <button class="tab" data-view="bands">Bands</button>
   <button class="tab" data-view="stats">Stats</button>
   <button class="tab" data-view="matchup">Matchup</button>
@@ -518,6 +531,7 @@
 <div class="wrap solo" id="view-bots" hidden><main id="bots"></main></div>
 <div class="wrap todaywrap" id="view-nba" hidden><aside class="rail tslip"></aside><main id="nba"></main></div>
 <div class="wrap todaywrap" id="view-cbb" hidden><aside class="rail tslip"></aside><main id="cbb"></main></div>
+<div class="wrap solo" id="view-research" hidden><main id="research"></main></div>
 <div class="wrap solo" id="view-bands" hidden><main id="bands"></main></div>
 <div class="wrap solo" id="view-stats" hidden><main id="stats"></main></div>
 <div class="wrap solo" id="view-matchup" hidden><main id="matchup"></main></div>
@@ -538,13 +552,14 @@ function loadSlip() {
   catch { return []; }   // corrupt or disabled storage shouldn't kill the page
 }
 function saveSlip() {
-  localStorage.setItem(SLIP_KEY, JSON.stringify(slip));
+  try { localStorage.setItem(SLIP_KEY, JSON.stringify(slip)); } catch { /* private mode: keep it for this visit */ }
   const badge = document.getElementById('slipCount');
   badge.textContent = slip.length || '';
   badge.hidden = !slip.length;
 }
 let slip = loadSlip();
-let bankroll = Number(localStorage.getItem(BANK_KEY)) || 100;
+let bankroll = 100;
+try { bankroll = Number(localStorage.getItem(BANK_KEY)) || 100; } catch { /* storage is off */ }
 
 function pickKey(gameId, side) { return gameId + ':' + side; }
 
@@ -972,7 +987,7 @@ function matchupCards(list, stake, note) {
           ${m.kalshi.length > 1 ? (() => {
             // Kalshi price = chance. shortcut: same-game props move together, so the true chance is higher than this product.
             const p = m.kalshi.reduce((a, r) => a * r.yes_ask, 1);
-            return `<p><b>Parlay the ${m.kalshi.length} Kalshi props:</b> $${stake} pays
+            return `<p><b>All ${m.kalshi.length} Kalshi props together:</b> $${stake} pays
               <span class="green">${money(stake / p)}</span> &middot; hits about ${pct(p)}</p>`;
           })() : ''}` : '<p class="dim">No props with enough history.</p>'}
         </div>
@@ -1039,6 +1054,9 @@ async function renderToday() {
         house's cut. Smaller gap to your stake is the cheaper bet.</p>
       </div>
     </div>
+
+    <section class="panel"><h3>On The Board <span class="sub">tap to open a sport</span></h3>
+      <div class="glance" id="glance"></div></section>
 
     ${matchupCards(d.matchups || [], todayStake, "Ratings are 0–100 from each team's rank across this season's stats (100 = best in the league). Win chance is the market's price with the house cut removed. Prop chance comes from the player's own games, not a price.")}
 
@@ -1181,6 +1199,7 @@ async function renderToday() {
     const v = Number(inp.value);
     if (v > 0) { todayStake = v; renderToday(); inp.focus(); }
   });
+  renderGlance();
 }
 
 // ------------------------------------------------------------ matchup
@@ -1772,6 +1791,117 @@ function winnersPanel(p) {
     </div>`;
 }
 
+// Every sport's next games, so Today is not only the NFL.
+async function renderGlance() {
+  const nflGames = (todayData?.matchups || []).map((m) => ({ date: m.date, ok: true }));
+  const boards = await Promise.all(Object.values(BOARDS).map((B) =>
+    fetch(B.url).then((r) => r.json()).then((d) => d.games.map((g) => ({ date: g.date, ok: g.mlHome != null }))).catch(() => [])));
+  const box = document.getElementById('glance');
+  if (!box) return;
+  const tile = (name, go, games) => {
+    const next = games.filter((g) => new Date(g.date) > new Date());
+    const today = next.filter((g) => new Date(g.date).toDateString() === new Date().toDateString()).length;
+    const first = next.map((g) => g.date).sort()[0];
+    return `<button data-go="${go}"><b>${name}</b><strong>${today} today</strong>
+      <span>${next.length} coming up, ${next.filter((g) => g.ok).length} with odds</span>
+      <span>${first ? 'Next: ' + new Date(first).toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' }) : 'No games posted'}</span></button>`;
+  };
+  const names = Object.keys(BOARDS);
+  box.innerHTML = ['nba', 'college', 'cbb'].map((k) => tile(BOARDS[k].title, k, boards[names.indexOf(k)])).join('')
+    + tile('NFL', 'scores', nflGames);
+}
+
+// ------------------------------------------------------------ research
+// Everything we tested, pass or fail. The numbers come from the test scripts' own output files.
+async function renderResearch() {
+  const box = document.getElementById('research');
+  const load = (f) => fetch(`data/${f}.json`).then((r) => r.json()).catch(() => null);
+  const [ml, nba, nfl, own] = await Promise.all(['nba_test', 'nba_props_test', 'nfl_props_test', 'own_line'].map(load));
+  if (!ml || !nba || !nfl || !own) {
+    box.innerHTML = '<div class="panel"><div class="msg">Some test results did not load. Try again.</div></div>';
+    return;
+  }
+  const roi = (v) => `<b class="${v > 0 ? 'green' : 'red'}">${v > 0 ? '+' : ''}${(v * 100).toFixed(1)}%</b>`;
+  const tests = [
+    ['NBA game winners', ml.tried, ml.passed, `${ml.games.toLocaleString()} games`, ml.rules],
+    ['NBA player props', nba.tried, nba.passed, `${nba.props.toLocaleString()} props`, nba.rules],
+    ['NFL player props', nfl.tried, nfl.passed, `${nfl.props.toLocaleString()} props`, nfl.rules],
+  ];
+  const tried = tests.reduce((a, t) => a + t[1], 0) + 1, passed = tests.reduce((a, t) => a + t[2], 0) + (own.exam.passed ? 1 : 0);
+  const rules = (title, list) => `<details class="panel rulebox"><summary><b>${title}</b> every rule and its score</summary>
+    <table class="ladder bt"><thead><tr><th>Rule</th><th>Bets</th><th>Won</th><th>Return</th><th>Result</th></tr></thead><tbody>
+    ${list.filter((r) => !r.few).map((r) => `<tr><td class="l wraptd">${r.against ? '<b>Bet against:</b> ' : ''}${esc(r.name)}</td>
+      <td>${r.n.toLocaleString()}</td><td>${pct(r.won)}</td><td>${roi(r.roi)}</td>
+      <td><span class="tag ${r.passed ? 'good' : 'meh'}">${r.passed ? 'passed' : 'failed'}</span></td></tr>`).join('')}
+    </tbody></table></details>`;
+  const priceRows = nba.prices.map((x, i) => [x, nfl.prices.find((y) => y.band === x.band)]);
+  box.innerHTML = `
+    <div class="panel verdict">
+      <h3>Research <span class="sub">tests on past games, not real bets</span></h3>
+      <div class="pbody">
+        <p class="big">${passed ? `${passed} of ${tried} ideas passed.` : `We tried ${tried} ideas. None of them beat the price.`}</p>
+        <p>Each idea learned on older games. Then we scored it on newer games it had never seen.
+        The pass mark was set before each test ran.</p>
+      </div>
+      <table class="ladder bt"><thead><tr><th>Test</th><th>Data</th><th>Ideas</th><th>Passed</th><th>Best return</th></tr></thead><tbody>
+      ${tests.map(([name, n, ok, data, list]) => `<tr><td class="l"><b>${name}</b></td><td>${data}</td><td>${n}</td>
+        <td><b>${ok}</b></td><td>${roi(Math.max(...list.filter((r) => !r.few).map((r) => r.roi)))}</td></tr>`).join('')}
+      <tr><td class="l"><b>NFL: our own line</b></td><td>${own.examGames.toLocaleString()} games</td><td>1</td>
+        <td><b>${own.exam.passed ? 1 : 0}</b></td><td>${roi(own.exam.sizedRoi)}</td></tr>
+      </tbody></table>
+      <div class="pbody"><p class="warn soft">A small plus here is not a win. With this many ideas, a few look good by luck.</p></div>
+    </div>
+
+    <section class="panel">
+      <h3>What $10 On A Prop Gives Back <span class="sub">Kalshi price, after fees</span></h3>
+      <div class="pbody"><p class="big">Long shots are the worst buy.</p></div>
+      <table class="ladder bt"><thead><tr><th>Price to buy "yes"</th><th>NBA hit</th><th>NBA: $10 back</th><th>NFL hit</th><th>NFL: $10 back</th></tr></thead><tbody>
+      ${priceRows.map(([a, b]) => `<tr><td class="l"><b>${esc(a.band.replace('-', '–').replace('c', '¢'))}</b></td>
+        <td>${pct(a.hit)}</td><td class="${a.yesRoi > 0 ? 'green' : 'red'}"><b>${money(10 * (1 + a.yesRoi))}</b></td>
+        <td>${b ? pct(b.hit) : '–'}</td><td class="${b?.yesRoi > 0 ? 'green' : 'red'}">${b ? `<b>${money(10 * (1 + b.yesRoi))}</b>` : '–'}</td></tr>`).join('')}
+      </tbody></table>
+      <div class="pbody"><p class="warn soft">NFL numbers look a little better than they really are. Players with no stats at all
+        are missing from the box scores, so some losing props are not counted.</p></div>
+    </section>
+
+    <section class="panel">
+      <h3>What Parlays Do To $10 <span class="sub">the day's biggest NBA favorites, since 2018</span></h3>
+      <table class="ladder bt"><thead><tr><th>Teams in the bet</th><th>Days</th><th>Won</th><th>Average back from $10</th></tr></thead><tbody>
+      ${ml.parlays.map((p) => `<tr><td class="l"><b>${p.legs}</b></td><td>${p.days.toLocaleString()}</td><td>${pct(p.hit)}</td>
+        <td class="red"><b>${money(p.back)}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div class="pbody"><p>Every team you add takes another cut.</p></div>
+    </section>
+
+    <section class="panel">
+      <h3>Making Our Own NFL Line <span class="sub">the Billy Walters idea</span></h3>
+      <div class="pbody">
+        <p class="big">It looked great on old seasons. Then it lost.</p>
+        <p>We made our own point spread before looking at the book's. The bigger the gap, the bigger the bet.</p>
+      </div>
+      <table class="ladder bt"><thead><tr><th>Seasons</th><th>Bets</th><th>Won</th><th>Return</th></tr></thead><tbody>
+        <tr><td class="l"><b>2007–2018</b> <span class="dim">used to build it</span></td><td>${own.fit.n.toLocaleString()}</td><td>${pct(own.fit.won)}</td><td>${roi(own.fit.sizedRoi)}</td></tr>
+        <tr><td class="l"><b>2019–2026</b> <span class="dim">the real test</span></td><td>${own.exam.n.toLocaleString()}</td><td>${pct(own.exam.won)}</td><td>${roi(own.exam.sizedRoi)}</td></tr>
+      </tbody></table>
+      <div class="pbody">
+        <p>Our line missed the final score by ${own.ourMiss} points on average. The book missed by ${own.bookMiss}.</p>
+        <p class="warn soft">We tested the last line before kickoff. Betting early lines is not tested yet.</p>
+      </div>
+    </section>
+
+    <h4 class="grouphead">See every rule</h4>
+    ${rules('NBA game winners', ml.rules)}${rules('NBA player props', nba.rules)}${rules('NFL player props', nfl.rules)}
+
+    <section class="panel">
+      <h3>How We Judge A Test</h3>
+      <div class="pbody"><p>To pass, an idea had to do all of this on games it had never seen:</p>
+      <ol class="plainlist"><li>Make money after the house's cut.</li><li>Keep making money across the test, not in one lucky stretch.</li>
+        <li>Beat a coin flip on the same bets.</li><li>Look too good to be luck.</li></ol>
+      <p class="warn soft">Most tests also had to survive losing their few best bets. NBA prop data covers this season only.
+        A past result does not promise a future one.</p></div>
+    </section>`;
+}
+
 async function renderStats() {
   const box = document.getElementById('stats');
   if (!statsData) {
@@ -1789,6 +1919,7 @@ async function renderStats() {
   const medGap = gaps.length ? gaps[Math.floor(gaps.length / 2)] : 0;
   const nflRun = (d.weekly.nfl || []).slice(-1)[0];
   const cfbRun = (d.weekly.cfb || []).slice(-1)[0];
+  const worstCut = Math.max(...d.cost.map((c) => c.cut));
 
   box.innerHTML = `
     <div class="panel verdict">
@@ -1797,20 +1928,20 @@ async function renderStats() {
         <p class="big">Betting companies are very good at guessing who wins.
           They also charge a fee on every bet.</p>
         <p>That is the whole story. The four pictures below show it with real
-        games — 4,856 of them, going back to 2007.</p>
+        games, going back to 2007.</p>
         <ol class="plainlist">
           <li><b>They already know who wins.</b> Their guess and what really
             happened match almost exactly.</li>
           <li><b>Every bet has a fee.</b> A simple bet costs about $4.50 of
-            every $100. Fancier bets cost up to $37.</li>
-          <li><b>How we are doing this season.</b> One line is up. One is down.</li>
+            every $100. Fancier bets cost up to ${money(100 * worstCut)}.</li>
+          <li><b>How we are doing this season.</b> ${nflRun && cfbRun ? (nflRun.running < 0 && cfbRun.running < 0 ? 'Both lines are down.' : nflRun.running > 0 && cfbRun.running > 0 ? 'Both lines are up.' : 'One line is up. One is down.') : ''}</li>
           <li><b>How much you bet matters more than what you pick.</b></li>
         </ol>
       </div>
     </div>
 
     <div class="panel verdict">
-      <h3>1. They Already Know Who Wins <span class="sub">4,856 real games</span></h3>
+      <h3>1. They Already Know Who Wins <span class="sub">real games since 2007</span></h3>
       <div class="pbody">
         <p class="big">Their guess was off by less than half a percent.</p>
         <p>Before each game, the betting company says how likely a team is to
@@ -1832,7 +1963,7 @@ async function renderStats() {
     <section class="panel">
       <h3>2. Every Bet Has A Fee <span class="sub">what it costs you</span></h3>
       <div class="pbody">
-        <p class="big">A simple bet costs $4.50. A fancy one costs $37.</p>
+        <p class="big">A simple bet costs $4.50. A fancy one costs ${money(100 * worstCut)}.</p>
         <p>The company keeps a slice of every bet. You never see it taken — it
         is baked into the price. These are the slices, for every $100 you put
         down.</p>
@@ -1849,13 +1980,13 @@ async function renderStats() {
         ${money(1000 * d.cost.find((c) => c.label === '5-leg parlay').cut / 10)}
         of every $100.</p>
         <p class="warn soft">Season-long bets, like who wins the Super Bowl,
-        are the worst. Up to
-        ${money(1000 * d.cost[d.cost.length - 1].cut / 10)} of every $100.</p>
+        can cost up to
+        ${money(100 * Math.max(...d.cost.filter((c) => c.kind === 'future').map((c) => c.cut)))} of every $100.</p>
       </div>
     </section>
 
     <section class="panel">
-      <h3>3. How We Are Doing <span class="sub">this season, real money</span></h3>
+      <h3>3. How We Are Doing <span class="sub">this season, $100 on paper on every favorite</span></h3>
       <div class="pbody">
         <p class="big">${nflRun && cfbRun
           ? `Pro football: ${money(nflRun.running)}. College: ${money(cfbRun.running)}.`
@@ -1870,10 +2001,10 @@ async function renderStats() {
       </div>
       <div class="chartwrap" id="c-week">${chartWeekly(d.weekly)}</div>
       <div class="pbody">
-        <p>College is the only thing in this whole app making money so far.
-        College favourites win far more often than pro ones.</p>
-        <p class="warn soft">It is only ${(d.weekly.cfb || []).length} weeks old.
-        That is not long enough to trust. Ask again at Christmas.</p>
+        <p>After 4 weeks college was up $1,195 and looked like a winner. It did not last.
+        That is why a short hot streak proves nothing.</p>
+        <p class="warn soft">Graded so far: ${(d.weekly.cfb || []).length} college weeks and
+        ${(d.weekly.nfl || []).length} pro weeks.</p>
       </div>
     </section>
 
@@ -1937,7 +2068,7 @@ async function renderStats() {
 // One page layout, three boards. Each keeps its own data, stake, parlay size and budget.
 // tag: the slip's week prefix. bt: the basketball backtest (graded record).
 const BOARDS = {
-  college: { url: 'data/cfb_upcoming.json', tag: 'C', title: 'College Football',
+  college: { url: 'data/cfb_upcoming.json', tag: 'C', title: 'College Football', bt: 'data/bands.json',
              data: null, size: 3, stake: 100, budget: 10 },
   nba: { url: 'data/nba_today.json', tag: 'N', title: 'NBA', bt: 'data/nba_backtest.json',
          data: null, size: 3, stake: 100, budget: 10 },
@@ -2099,10 +2230,10 @@ async function renderBoard(sport) {
       <h3>${esc(B.title)} <span class="sub">${esc(d.label)} &middot;
         ${priced.length} games priced</span></h3>
       <div class="pbody">${sport !== 'college' ? hoopsVerdict(bt, cut, B.stake) : `
-        <p class="big">Favorites here win ${pct(0.857)}. In the pro game it is ${pct(0.604)}.</p>
-        <p>Bigger talent gaps mean bigger favorites, so the board looks nothing
-        like Sunday's. The early-season "+4.5%" for favorites did not last: by
-        week 8, sweet-spot favorites (−150 to −240) were 50–33 and down about 6%.</p>
+        ${!bt?.cfb ? '' : `<p class="big">Favorites here win ${pct(bt.cfb.straight.won)}. The price said ${pct(bt.cfb.straight.priced)}.</p>
+        <p>Graded on ${bt.cfb.straight.n} games over ${bt.cfb.weeks} weeks this season. Betting every favorite
+        returned ${(bt.cfb.straight.roi * 100).toFixed(1)}% per bet. In the pro game favorites win ${pct(bt.nfl.straight.won)}
+        and returned ${(bt.nfl.straight.roi * 100).toFixed(1)}%.</p>`}
         <p class="warn soft">The house takes ${pct(cut)} a game here.</p>
         <p><a href="whiteboard.html">How the college system works, and its health &rarr;</a></p>`}
       </div>
@@ -2147,7 +2278,7 @@ async function renderBoard(sport) {
           <div class="payrow big"><span>Chance you end the day ahead</span><b>${pct(plan.ahead)}</b></div>
           <p class="warn soft">On average this comes back as ${money(plan.avg)}. The
             ${money(B.budget - plan.avg)} gap is the book's cut. ${sport === 'college'
-              ? 'This season these sweet-spot picks went 50–33 and lost about 6%.'
+              ? (bt?.cfb ? `This season favorites at −150 to −240 went ${bt.cfb.straight.sweet.won}–${bt.cfb.straight.sweet.lost} and returned ${(bt.cfb.straight.sweet.roi * 100).toFixed(1)}% per bet. That is too few games to trust.` : '')
               : sweetBand?.roi != null ? `In past seasons, ${sweetBand.n} favorites at 60–70% returned
                 ${(sweetBand.roi * 100).toFixed(1)}% per bet.` : ''}</p>
         </div>
@@ -2465,6 +2596,7 @@ async function renderFutures() {
   const players = ms.filter((m) => m.kind === 'player');
   const teams = ms.filter((m) => m.kind === 'team');
 
+  const byCut = ms.filter((m) => !m.partial).sort((a, b) => a.houseCut - b.houseCut);
   const card = (m) => {
     const open = String(m.id) === futuresOpen;
     const shown = open ? m.entries : m.entries.slice(0, 5);
@@ -2501,15 +2633,11 @@ async function renderFutures() {
       <div class="pbody">
         <p class="big">The house takes ${pct(avgCut)} on these. A game moneyline takes 4.5%.</p>
         <p>Same math as the rest of the app. Add up every price in a market and
-        you get more than 100% — the surplus is the cut. On the Super Bowl it is
-        ${pct(ms.find((m) => m.name.includes('Super Bowl')).houseCut)}.
-        On Most Receiving Yards it is
-        ${pct(ms.find((m) => m.name.includes('Receiving')).houseCut)}.</p>
+        you get more than 100% — the surplus is the cut.
+        ${byCut.length ? `The cheapest here is ${esc(byCut[0].name)} at ${pct(byCut[0].houseCut)}.
+        The most expensive is ${esc(byCut.at(-1).name)} at ${pct(byCut.at(-1).houseCut)}.` : ''}</p>
         <p><b>Raw</b> is what the price implies on its own. <b>Fair</b> is after
         removing the cut. The gap between those two columns is what you pay.</p>
-        <p class="warn soft">Division winners are the cheapest thing here at about 8%.
-        Award markets are the worst. The more names on the board, the more the
-        house takes.</p>
       </div>
     </div>
     <h4 class="grouphead">Player markets</h4>
@@ -2841,7 +2969,7 @@ document.getElementById('planner').addEventListener('click', (e) => {
 document.getElementById('planner').addEventListener('input', (e) => {
   if (e.target.id === 'bank') {
     bankroll = Math.max(0, Number(e.target.value) || 0);
-    localStorage.setItem(BANK_KEY, bankroll);
+    try { localStorage.setItem(BANK_KEY, bankroll); } catch { /* storage is off */ }
     updatePlannerTotals();
     return;
   }
@@ -2898,7 +3026,7 @@ document.getElementById('rail').addEventListener('input', (e) => {
   renderLadder();
 });
 
-const VIEWS = ['today', 'scores', 'parlays', 'college', 'nba', 'cbb', 'bots', 'bands', 'stats', 'matchup', 'futures', 'planner', 'history'];
+const VIEWS = ['today', 'scores', 'parlays', 'college', 'nba', 'cbb', 'bots', 'research', 'bands', 'stats', 'matchup', 'futures', 'planner', 'history'];
 
 function setView(name) {
   state.view = name;
@@ -2911,7 +3039,7 @@ function setView(name) {
   }
   document.getElementById('weekbar').hidden =
     (name === 'history' || name === 'futures' || name === 'bands'
-     || name in BOARDS || name === 'bots' || name === 'stats' || name === 'matchup'
+     || name in BOARDS || name === 'research' || name === 'bots' || name === 'stats' || name === 'matchup'
      || name === 'today');
   if (name === 'planner') renderPlanner();
   if (name === 'history') renderHistory();
@@ -2919,6 +3047,8 @@ function setView(name) {
   if (name === 'bands') renderBands();
   if (name in BOARDS) renderBoard(name);
   if (name === 'bots') renderBots();
+  if (name === 'research') renderResearch();
+  document.querySelector('#weekbar .on')?.scrollIntoView({ block: 'nearest', inline: 'center' });
   if (name === 'stats') renderStats();
   if (name === 'matchup') renderMatchup();
   if (name === 'today') renderToday();
@@ -2930,12 +3060,16 @@ document.querySelector('nav').addEventListener('click', (e) => {
   const b = e.target.closest('.tab');
   if (b) setView(b.dataset.view);
 });
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-go]');
+  if (b) { setView(b.dataset.go); scrollTo(0, 0); }
+});
 
 (async function init() {
   saveSlip();   // paints the tab badge from whatever was stored last visit
   const idx = await (await fetch('data/index.json')).json();
   state.weeks = idx.weeks;
-  document.title = `Spoerts Bet — ${idx.season} NFL`;
+  document.title = 'Spoerts Bet';
   // Open on this week, not week 1: the week today.json was built for.
   todayData = await fetch('data/today.json').then((r) => r.json()).catch(() => null);
   const cur = state.weeks.find((w) => w.week === todayData?.week);

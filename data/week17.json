@@ -35,8 +35,8 @@
    "spread": -7.0,
    "spreadDetails": "CIN -7",
    "total": 50.5,
-   "mlHome": -330,
-   "mlAway": 266,
+   "mlHome": -329,
+   "mlAway": 265,
    "provider": "DraftKings"
   },
   {
@@ -105,8 +105,8 @@
    "spread": 7.5,
    "spreadDetails": "KC -7.5",
    "total": 45.5,
-   "mlHome": 343,
-   "mlAway": -440,
+   "mlHome": 349,
+   "mlAway": -448,
    "provider": null
   },
   {
@@ -154,7 +154,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $48",
+   "tickets": "Tickets as low as $46",
    "neutral": false,
    "home": {
     "abbr": "CLE",
@@ -175,8 +175,8 @@
    "spread": -6.0,
    "spreadDetails": "CLE -6",
    "total": 40.5,
-   "mlHome": -248,
-   "mlAway": 205,
+   "mlHome": -251,
+   "mlAway": 207,
    "provider": null
   },
   {
@@ -364,7 +364,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $101",
+   "tickets": "Tickets as low as $100",
    "neutral": false,
    "home": {
     "abbr": "CAR",
@@ -399,7 +399,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $97",
+   "tickets": "Tickets as low as $101",
    "neutral": false,
    "home": {
     "abbr": "ARI",
@@ -420,8 +420,8 @@
    "spread": 3.0,
    "spreadDetails": "LV -3",
    "total": 45.5,
-   "mlHome": 138,
-   "mlAway": -164,
+   "mlHome": 139,
+   "mlAway": -165,
    "provider": null
   },
   {

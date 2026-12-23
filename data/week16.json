@@ -14,7 +14,7 @@
    "broadcast": [
     "Prime Video"
    ],
-   "tickets": "Tickets as low as $17",
+   "tickets": "Tickets as low as $16",
    "neutral": false,
    "home": {
     "abbr": "PHI",
@@ -36,7 +36,7 @@
    "spreadDetails": "HOU -7",
    "total": 35.5,
    "mlHome": 287,
-   "mlAway": -358,
+   "mlAway": -359,
    "provider": "DraftKings"
   },
   {
@@ -140,8 +140,8 @@
    "spread": -3.5,
    "spreadDetails": "SEA -3.5",
    "total": 40.5,
-   "mlHome": -196,
-   "mlAway": 164,
+   "mlHome": -195,
+   "mlAway": 163,
    "provider": null
   },
   {
@@ -175,8 +175,8 @@
    "spread": 7.0,
    "spreadDetails": "CIN -7",
    "total": 53.5,
-   "mlHome": 267,
-   "mlAway": -331,
+   "mlHome": 271,
+   "mlAway": -336,
    "provider": null
   },
   {
@@ -189,7 +189,7 @@
    "broadcast": [
     "NFL Net"
    ],
-   "tickets": "Tickets as low as $99",
+   "tickets": "Tickets as low as $102",
    "neutral": false,
    "home": {
     "abbr": "MIN",
@@ -245,8 +245,8 @@
    "spread": 3.0,
    "spreadDetails": "TB -3",
    "total": 42.5,
-   "mlHome": 126,
-   "mlAway": -150,
+   "mlHome": 128,
+   "mlAway": -151,
    "provider": null
   },
   {
@@ -259,7 +259,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $50",
+   "tickets": "Tickets as low as $53",
    "neutral": false,
    "home": {
     "abbr": "MIA",
@@ -280,8 +280,8 @@
    "spread": 4.5,
    "spreadDetails": "LAC -4.5",
    "total": 41.5,
-   "mlHome": 175,
-   "mlAway": -210,
+   "mlHome": 174,
+   "mlAway": -208,
    "provider": null
   },
   {
@@ -315,8 +315,8 @@
    "spread": -6.0,
    "spreadDetails": "NO -6",
    "total": 44.5,
-   "mlHome": -274,
-   "mlAway": 225,
+   "mlHome": -273,
+   "mlAway": 224,
    "provider": null
   },
   {
@@ -350,8 +350,8 @@
    "spread": -2.5,
    "spreadDetails": "NYJ -2.5",
    "total": 40.5,
-   "mlHome": -137,
-   "mlAway": 116,
+   "mlHome": -141,
+   "mlAway": 119,
    "provider": null
   },
   {
@@ -386,7 +386,7 @@
    "spreadDetails": "CAR -3",
    "total": 42.5,
    "mlHome": 132,
-   "mlAway": -156,
+   "mlAway": -157,
    "provider": null
   },
   {
@@ -420,8 +420,8 @@
    "spread": -3.0,
    "spreadDetails": "BAL -3",
    "total": 41.5,
-   "mlHome": -154,
-   "mlAway": 130,
+   "mlHome": -155,
+   "mlAway": 131,
    "provider": null
   },
   {
@@ -455,7 +455,7 @@
    "spread": -3.0,
    "spreadDetails": "LV -3",
    "total": 51.5,
-   "mlHome": -154,
+   "mlHome": -153,
    "mlAway": 130,
    "provider": null
   },

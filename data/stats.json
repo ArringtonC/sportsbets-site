@@ -3,12 +3,12 @@
   {
    "group": "Favorite vs dog",
    "name": "underdogs",
-   "n": 4711,
-   "predicted": 0.32843588049438527,
-   "actual": 0.32689450222882616,
-   "wins": 1540,
-   "losses": 3171,
-   "roi": -0.04954786669496922,
+   "n": 4921,
+   "predicted": 0.3282967964079885,
+   "actual": 0.32676285307864256,
+   "wins": 1608,
+   "losses": 3313,
+   "roi": -0.04955700060963219,
    "winners": [
     {
      "season": 2020,
@@ -135,12 +135,12 @@
   {
    "group": "Home vs away",
    "name": "away side",
-   "n": 4842,
-   "predicted": 0.4374768718863926,
-   "actual": 0.44382486575795127,
-   "wins": 2149,
-   "losses": 2693,
-   "roi": -0.03360609205132325,
+   "n": 5064,
+   "predicted": 0.4382100587210862,
+   "actual": 0.44549763033175355,
+   "wins": 2256,
+   "losses": 2808,
+   "roi": -0.03115139975260723,
    "winners": [
     {
      "season": 2020,
@@ -267,34 +267,34 @@
   {
    "group": "Spread: fav or dog",
    "name": "favorite covers",
-   "n": 4716,
-   "predicted": 0.4990318053663142,
-   "actual": 0.4910941475826972,
-   "wins": 2316,
-   "losses": 2400,
-   "roi": -0.040979444329730406,
+   "n": 4931,
+   "predicted": 0.4991733362987193,
+   "actual": 0.49219225309267894,
+   "wins": 2427,
+   "losses": 2504,
+   "roi": -0.03998024607338241,
    "winners": []
   },
   {
    "group": "Over vs under",
    "name": "under",
-   "n": 4782,
-   "predicted": 0.49911900189347236,
-   "actual": 0.5046005855290673,
-   "wins": 2413,
-   "losses": 2369,
-   "roi": -0.017043563786939695,
+   "n": 5004,
+   "predicted": 0.4991882012095875,
+   "actual": 0.5023980815347722,
+   "wins": 2514,
+   "losses": 2490,
+   "roi": -0.022121958703679168,
    "winners": []
   },
   {
    "group": "Every moneyline bet",
    "name": "all sides",
-   "n": 9684,
+   "n": 10128,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 4842,
-   "losses": 4842,
-   "roi": -0.037857746419506295,
+   "wins": 5064,
+   "losses": 5064,
+   "roi": -0.038135129881207375,
    "winners": [
     {
      "season": 2020,
@@ -421,12 +421,12 @@
   {
    "group": "Divisional or not",
    "name": "non-divisional",
-   "n": 6144,
+   "n": 6454,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 3072,
-   "losses": 3072,
-   "roi": -0.03507499089650754,
+   "wins": 3227,
+   "losses": 3227,
+   "roi": -0.0368557854297775,
    "winners": [
     {
      "season": 2020,
@@ -553,12 +553,12 @@
   {
    "group": "Divisional or not",
    "name": "divisional",
-   "n": 3540,
+   "n": 3674,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 1770,
-   "losses": 1770,
-   "roi": -0.0426874780390838,
+   "wins": 1837,
+   "losses": 1837,
+   "roi": -0.04038251395565713,
    "winners": [
     {
      "season": 2019,
@@ -651,6 +651,16 @@
      "pays": 603.0
     },
     {
+     "season": 2026,
+     "week": 6,
+     "pick": "ARI",
+     "opp": "LA",
+     "home": false,
+     "ml": 500.0,
+     "score": "ARI 18 @ LA 16",
+     "pays": 600.0
+    },
+    {
      "season": 2015,
      "week": 10,
      "pick": "DET",
@@ -669,28 +679,18 @@
      "ml": 480.0,
      "score": "STL 23 @ SEA 17",
      "pays": 580.0
-    },
-    {
-     "season": 2015,
-     "week": 16,
-     "pick": "BAL",
-     "opp": "PIT",
-     "home": true,
-     "ml": 461.0,
-     "score": "PIT 17 @ BAL 20",
-     "pays": 561.0
     }
    ]
   },
   {
    "group": "Day of week",
    "name": "Monday night",
-   "n": 662,
+   "n": 692,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 331,
-   "losses": 331,
-   "roi": -0.023559590323709592,
+   "wins": 346,
+   "losses": 346,
+   "roi": -0.016475252067563232,
    "winners": [
     {
      "season": 2020,
@@ -711,6 +711,16 @@
      "ml": 625.0,
      "score": "TEN 28 @ MIA 27",
      "pays": 725.0
+    },
+    {
+     "season": 2026,
+     "week": 15,
+     "pick": "NE",
+     "opp": "KC",
+     "home": false,
+     "ml": 468.0,
+     "score": "NE 23 @ KC 20",
+     "pays": 568.0
     },
     {
      "season": 2011,
@@ -801,28 +811,18 @@
      "ml": 369.0,
      "score": "WAS 20 @ DAL 17",
      "pays": 469.0
-    },
-    {
-     "season": 2009,
-     "week": 16,
-     "pick": "CHI",
-     "opp": "MIN",
-     "home": true,
-     "ml": 330.0,
-     "score": "MIN 30 @ CHI 36",
-     "pays": 430.0
     }
    ]
   },
   {
    "group": "Day of week",
    "name": "Sunday",
-   "n": 8212,
+   "n": 8582,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 4106,
-   "losses": 4106,
-   "roi": -0.036333828981693905,
+   "wins": 4291,
+   "losses": 4291,
+   "roi": -0.03775667110443637,
    "winners": [
     {
      "season": 2020,
@@ -949,12 +949,12 @@
   {
    "group": "Day of week",
    "name": "Thursday night",
-   "n": 586,
+   "n": 620,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 293,
-   "losses": 293,
-   "roi": -0.06884476758208671,
+   "wins": 310,
+   "losses": 310,
+   "roi": -0.060505742187812746,
    "winners": [
     {
      "season": 2009,
@@ -977,6 +977,16 @@
      "pays": 500.0
     },
     {
+     "season": 2026,
+     "week": 5,
+     "pick": "TB",
+     "opp": "DAL",
+     "home": false,
+     "ml": 400.0,
+     "score": "TB 24 @ DAL 16",
+     "pays": 500.0
+    },
+    {
      "season": 2017,
      "week": 1,
      "pick": "KC",
@@ -995,6 +1005,16 @@
      "ml": 354.0,
      "score": "CHI 17 @ GB 13",
      "pays": 454.0
+    },
+    {
+     "season": 2026,
+     "week": 12,
+     "pick": "PHI",
+     "opp": "DAL",
+     "home": false,
+     "ml": 351.0,
+     "score": "PHI 39 @ DAL 38",
+     "pays": 451.0
     },
     {
      "season": 2025,
@@ -1055,159 +1075,139 @@
      "ml": 289.0,
      "score": "OAK 24 @ SD 17",
      "pays": 389.0
-    },
-    {
-     "season": 2014,
-     "week": 12,
-     "pick": "OAK",
-     "opp": "KC",
-     "home": true,
-     "ml": 289.0,
-     "score": "KC 20 @ OAK 24",
-     "pays": 389.0
-    },
-    {
-     "season": 2025,
-     "week": 17,
-     "pick": "MIN",
-     "opp": "DET",
-     "home": true,
-     "ml": 285.0,
-     "score": "DET 10 @ MIN 23",
-     "pays": 385.0
     }
    ]
   },
   {
    "group": "Every spread bet",
    "name": "all sides",
-   "n": 9440,
+   "n": 9870,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 4720,
-   "losses": 4720,
-   "roi": -0.02531698160096073,
+   "wins": 4935,
+   "losses": 4935,
+   "roi": -0.026163173004971275,
    "winners": []
   },
   {
    "group": "Spread by size",
    "name": "pick'em to 3",
-   "n": 3374,
+   "n": 3530,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 1687,
-   "losses": 1687,
-   "roi": -0.024416082737272606,
+   "wins": 1765,
+   "losses": 1765,
+   "roi": -0.025285824031366463,
    "winners": []
   },
   {
    "group": "Spread by size",
    "name": "3.5 to 7",
-   "n": 3790,
+   "n": 3976,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 1895,
-   "losses": 1895,
-   "roi": -0.025543802537463887,
+   "wins": 1988,
+   "losses": 1988,
+   "roi": -0.026407632631846308,
    "winners": []
   },
   {
    "group": "Spread by size",
    "name": "10.5 or more",
-   "n": 972,
+   "n": 1004,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 486,
-   "losses": 486,
-   "roi": -0.025979251294656117,
+   "wins": 502,
+   "losses": 502,
+   "roi": -0.02663775534554695,
    "winners": []
   },
   {
    "group": "Spread by size",
    "name": "7.5 to 10",
-   "n": 1304,
+   "n": 1360,
    "predicted": 0.5,
    "actual": 0.5,
-   "wins": 652,
-   "losses": 652,
-   "roi": -0.026495091474016616,
+   "wins": 680,
+   "losses": 680,
+   "roi": -0.027375371336171152,
    "winners": []
   },
   {
    "group": "Totals by size",
    "name": "52.5 or more (over)",
-   "n": 254,
-   "predicted": 0.5004342566385823,
-   "actual": 0.484251968503937,
-   "wins": 123,
-   "losses": 131,
-   "roi": -0.05838778207182635,
+   "n": 273,
+   "predicted": 0.5005189787904557,
+   "actual": 0.4981684981684982,
+   "wins": 136,
+   "losses": 137,
+   "roi": -0.033094985647863874,
    "winners": []
   },
   {
    "group": "Totals by size",
    "name": "47.5 to 52 (over)",
-   "n": 1026,
-   "predicted": 0.5006074928328824,
-   "actual": 0.49317738791423,
-   "wins": 506,
-   "losses": 520,
-   "roi": -0.04178050569581441,
-   "winners": []
-  },
-  {
-   "group": "Over vs under",
-   "name": "over",
-   "n": 4782,
-   "predicted": 0.5008809981065276,
-   "actual": 0.49539941447093266,
-   "wins": 2369,
-   "losses": 2413,
-   "roi": -0.03850276169154399,
+   "n": 1077,
+   "predicted": 0.5006001878015701,
+   "actual": 0.49675023212627667,
+   "wins": 535,
+   "losses": 542,
+   "roi": -0.03562968695203022,
    "winners": []
   },
   {
    "group": "Totals by size",
    "name": "42 to 47 (over)",
-   "n": 2190,
-   "predicted": 0.5008946762380391,
-   "actual": 0.482648401826484,
-   "wins": 1057,
-   "losses": 1133,
-   "roi": -0.06348561872403571,
+   "n": 2273,
+   "predicted": 0.5007733183938841,
+   "actual": 0.4857017157941047,
+   "wins": 1104,
+   "losses": 1169,
+   "roi": -0.05803702100491449,
+   "winners": []
+  },
+  {
+   "group": "Over vs under",
+   "name": "over",
+   "n": 5004,
+   "predicted": 0.5008117987904125,
+   "actual": 0.49760191846522783,
+   "wins": 2490,
+   "losses": 2514,
+   "roi": -0.034857639897961354,
    "winners": []
   },
   {
    "group": "Spread: fav or dog",
    "name": "underdog covers",
-   "n": 4716,
-   "predicted": 0.5009681946336858,
-   "actual": 0.5089058524173028,
-   "wins": 2400,
-   "losses": 2316,
-   "roi": -0.009658995086748357,
+   "n": 4931,
+   "predicted": 0.5008266637012807,
+   "actual": 0.507807746907321,
+   "wins": 2504,
+   "losses": 2427,
+   "roi": -0.012351753832135949,
    "winners": []
   },
   {
    "group": "Totals by size",
    "name": "under 42 (over)",
-   "n": 1312,
-   "predicted": 0.5011585389873263,
-   "actual": 0.520579268292683,
-   "wins": 683,
-   "losses": 629,
-   "roi": 0.009611733297884404,
+   "n": 1381,
+   "predicted": 0.5010980484908326,
+   "actual": 0.5177407675597393,
+   "wins": 715,
+   "losses": 666,
+   "roi": 0.0035471561361154072,
    "winners": []
   },
   {
    "group": "Favorites by price",
    "name": "-100 to -150",
-   "n": 1323,
-   "predicted": 0.5404622087746955,
-   "actual": 0.5419501133786848,
-   "wins": 717,
-   "losses": 606,
-   "roi": -0.024519943066080668,
+   "n": 1376,
+   "predicted": 0.539986447460031,
+   "actual": 0.5399709302325582,
+   "wins": 743,
+   "losses": 633,
+   "roi": -0.027726090209139864,
    "winners": [
     {
      "season": 2010,
@@ -1334,12 +1334,12 @@
   {
    "group": "Home vs away",
    "name": "home side",
-   "n": 4842,
-   "predicted": 0.5625231281136074,
-   "actual": 0.5561751342420488,
-   "wins": 2693,
-   "losses": 2149,
-   "roi": -0.04210940078768935,
+   "n": 5064,
+   "predicted": 0.5617899412789138,
+   "actual": 0.5545023696682464,
+   "wins": 2808,
+   "losses": 2256,
+   "roi": -0.04511886000980752,
    "winners": [
     {
      "season": 2009,
@@ -1466,12 +1466,12 @@
   {
    "group": "Favorites by price",
    "name": "-150 to -250",
-   "n": 1787,
-   "predicted": 0.6367599498833983,
-   "actual": 0.6233911583659765,
-   "wins": 1114,
-   "losses": 673,
-   "roi": -0.04779927487005842,
+   "n": 1884,
+   "predicted": 0.6363330084029457,
+   "actual": 0.6252653927813163,
+   "wins": 1178,
+   "losses": 706,
+   "roi": -0.0449394920647402,
    "winners": [
     {
      "season": 2007,
@@ -1598,12 +1598,12 @@
   {
    "group": "Favorites by venue",
    "name": "away favorites",
-   "n": 1833,
-   "predicted": 0.6379104657593598,
-   "actual": 0.6486633933442444,
-   "wins": 1189,
-   "losses": 644,
-   "roi": -0.010316801807150656,
+   "n": 1928,
+   "predicted": 0.6380045489093266,
+   "actual": 0.6504149377593361,
+   "wins": 1254,
+   "losses": 674,
+   "roi": -0.008506581092947621,
    "winners": [
     {
      "season": 2012,
@@ -1666,6 +1666,26 @@
      "pays": 198.04
     },
     {
+     "season": 2026,
+     "week": 1,
+     "pick": "NYJ",
+     "opp": "TEN",
+     "home": false,
+     "ml": -102.0,
+     "score": "NYJ 23 @ TEN 10",
+     "pays": 198.04
+    },
+    {
+     "season": 2026,
+     "week": 4,
+     "pick": "ATL",
+     "opp": "NO",
+     "home": false,
+     "ml": -102.0,
+     "score": "ATL 45 @ NO 24",
+     "pays": 198.04
+    },
+    {
      "season": 2007,
      "week": 13,
      "pick": "NYG",
@@ -1704,38 +1724,18 @@
      "ml": -103.0,
      "score": "BUF 41 @ MIA 14",
      "pays": 197.09
-    },
-    {
-     "season": 2015,
-     "week": 14,
-     "pick": "PIT",
-     "opp": "CIN",
-     "home": false,
-     "ml": -103.0,
-     "score": "PIT 33 @ CIN 20",
-     "pays": 197.09
-    },
-    {
-     "season": 2016,
-     "week": 11,
-     "pick": "MIA",
-     "opp": "LA",
-     "home": false,
-     "ml": -103.0,
-     "score": "MIA 14 @ LA 10",
-     "pays": 197.09
     }
    ]
   },
   {
    "group": "Favorite vs dog",
    "name": "favorites",
-   "n": 4973,
-   "predicted": 0.6625253502897549,
-   "actual": 0.6639855218178162,
-   "wins": 3302,
-   "losses": 1671,
-   "roi": -0.026783514242207724,
+   "n": 5207,
+   "predicted": 0.6622722229453215,
+   "actual": 0.6637219128096793,
+   "wins": 3456,
+   "losses": 1751,
+   "roi": -0.02734061752196433,
    "winners": [
     {
      "season": 2010,
@@ -1862,12 +1862,12 @@
   {
    "group": "Favorites by venue",
    "name": "home favorites",
-   "n": 3140,
-   "predicted": 0.676894485112753,
-   "actual": 0.6729299363057325,
-   "wins": 2113,
-   "losses": 1027,
-   "roi": -0.03639608873057065,
+   "n": 3279,
+   "predicted": 0.6765412304297368,
+   "actual": 0.6715462031107045,
+   "wins": 2202,
+   "losses": 1077,
+   "roi": -0.03841473226278294,
    "winners": [
     {
      "season": 2010,
@@ -1994,12 +1994,12 @@
   {
    "group": "Favorites by price",
    "name": "-250 to -500",
-   "n": 1380,
-   "predicted": 0.7460602421006945,
-   "actual": 0.7565217391304347,
-   "wins": 1044,
-   "losses": 336,
-   "roi": -0.013336330222629074,
+   "n": 1440,
+   "predicted": 0.7458526615863517,
+   "actual": 0.7555555555555555,
+   "wins": 1088,
+   "losses": 352,
+   "roi": -0.01474094474340296,
    "winners": [
     {
      "season": 2007,
@@ -2126,12 +2126,12 @@
   {
    "group": "Favorites by price",
    "name": "-500 or bigger",
-   "n": 483,
-   "predicted": 0.8535277437710919,
-   "actual": 0.8840579710144928,
-   "wins": 427,
-   "losses": 56,
-   "roi": 0.006349706521631938,
+   "n": 507,
+   "predicted": 0.853157579202742,
+   "actual": 0.8816568047337278,
+   "wins": 447,
+   "losses": 60,
+   "roi": 0.003316505268992042,
    "winners": [
     {
      "season": 2007,
@@ -2258,6 +2258,11 @@
  ],
  "cost": [
   {
+   "label": "Division winner",
+   "cut": 0.039999999999999813,
+   "kind": "future"
+  },
+  {
    "label": "Game spread",
    "cut": 0.042,
    "kind": "game"
@@ -2273,14 +2278,24 @@
    "kind": "game"
   },
   {
-   "label": "Division winner",
-   "cut": 0.07925113661772376,
-   "kind": "future"
-  },
-  {
    "label": "2-leg parlay",
    "cut": 0.08797500000000003,
    "kind": "parlay"
+  },
+  {
+   "label": "Most wins",
+   "cut": 0.09383579375478046,
+   "kind": "future"
+  },
+  {
+   "label": "Conference champ",
+   "cut": 0.1087344102411667,
+   "kind": "future"
+  },
+  {
+   "label": "MVP",
+   "cut": 0.11351940977690467,
+   "kind": "future"
   },
   {
    "label": "3-leg parlay",
@@ -2288,34 +2303,14 @@
    "kind": "parlay"
   },
   {
-   "label": "Conference champ",
-   "cut": 0.1320682370130638,
-   "kind": "future"
-  },
-  {
    "label": "Super Bowl",
-   "cut": 0.18394838353977527,
+   "cut": 0.15680979907089077,
    "kind": "future"
   },
   {
    "label": "5-leg parlay",
    "cut": 0.20564093140312512,
    "kind": "parlay"
-  },
-  {
-   "label": "Most wins",
-   "cut": 0.22175009117743127,
-   "kind": "future"
-  },
-  {
-   "label": "MVP",
-   "cut": 0.3070461798236058,
-   "kind": "future"
-  },
-  {
-   "label": "Most rec. yards",
-   "cut": 0.36829024316401027,
-   "kind": "future"
   }
  ],
  "weekly": {
@@ -2336,6 +2331,78 @@
     "week": 3,
     "profit": -361.3453553303019,
     "running": -445.86171808915503,
+    "bets": 16
+   },
+   {
+    "week": 4,
+    "profit": -252.97414659453244,
+    "running": -698.8358646836875,
+    "bets": 16
+   },
+   {
+    "week": 5,
+    "profit": -115.55086830990163,
+    "running": -814.3867329935891,
+    "bets": 15
+   },
+   {
+    "week": 6,
+    "profit": -321.4217351996845,
+    "running": -1135.8084681932737,
+    "bets": 14
+   },
+   {
+    "week": 7,
+    "profit": -96.0467502311862,
+    "running": -1231.85521842446,
+    "bets": 14
+   },
+   {
+    "week": 8,
+    "profit": 85.05544374729902,
+    "running": -1146.799774677161,
+    "bets": 14
+   },
+   {
+    "week": 9,
+    "profit": 98.81250088973275,
+    "running": -1047.9872737874282,
+    "bets": 15
+   },
+   {
+    "week": 10,
+    "profit": -237.40027133064703,
+    "running": -1285.3875451180752,
+    "bets": 14
+   },
+   {
+    "week": 11,
+    "profit": -144.3292380530563,
+    "running": -1429.7167831711315,
+    "bets": 13
+   },
+   {
+    "week": 12,
+    "profit": -43.69363110476303,
+    "running": -1473.4104142758945,
+    "bets": 16
+   },
+   {
+    "week": 13,
+    "profit": -156.77018921410348,
+    "running": -1630.180603489998,
+    "bets": 14
+   },
+   {
+    "week": 14,
+    "profit": -115.20596618171581,
+    "running": -1745.386569671714,
+    "bets": 15
+   },
+   {
+    "week": 15,
+    "profit": -515.5863327088874,
+    "running": -2260.972902380601,
     "bets": 16
    }
   ],
@@ -2363,34 +2430,100 @@
     "profit": 467.695143502106,
     "running": 1194.8021932138888,
     "bets": 64
+   },
+   {
+    "week": 5,
+    "profit": -582.7561942443217,
+    "running": 612.0459989695671,
+    "bets": 57
+   },
+   {
+    "week": 6,
+    "profit": -450.1038002209215,
+    "running": 161.94219874864558,
+    "bets": 56
+   },
+   {
+    "week": 7,
+    "profit": -543.6234819045123,
+    "running": -381.68128315586677,
+    "bets": 59
+   },
+   {
+    "week": 8,
+    "profit": -934.6968385232985,
+    "running": -1316.3781216791654,
+    "bets": 56
+   },
+   {
+    "week": 9,
+    "profit": 388.940495905152,
+    "running": -927.4376257740134,
+    "bets": 56
+   },
+   {
+    "week": 10,
+    "profit": -716.4250380217557,
+    "running": -1643.862663795769,
+    "bets": 62
+   },
+   {
+    "week": 11,
+    "profit": 517.2138541187481,
+    "running": -1126.6488096770208,
+    "bets": 67
+   },
+   {
+    "week": 12,
+    "profit": 278.40915227705335,
+    "running": -848.2396573999674,
+    "bets": 67
+   },
+   {
+    "week": 13,
+    "profit": 606.242284025724,
+    "running": -241.99737337424347,
+    "bets": 69
+   },
+   {
+    "week": 14,
+    "profit": 129.11147913453317,
+    "running": -112.8858942397103,
+    "bets": 10
+   },
+   {
+    "week": 15,
+    "profit": -100.0,
+    "running": -212.8858942397103,
+    "bets": 1
    }
   ]
  },
  "bankroll": {
   "flat": [
    100.0,
-   172.34,
-   109.51,
-   165.78,
-   92.24,
-   134.81,
-   62.55,
-   104.83,
-   116.44,
-   75.81,
-   59.34,
-   105.95,
-   74.87,
-   12.62,
-   118.64,
-   97.625,
+   86.17,
+   107.305,
+   148.4,
+   88.685,
+   116.505,
+   57.68,
+   88.44999999999999,
+   60.635,
+   75.22,
+   17.575000000000003,
+   74.11500000000001,
+   57.58,
+   9.265,
+   82.53,
+   96.07,
    53.535,
    83.12,
    156.73
   ],
   "roll": [
    100.0,
-   172.34,
+   86.17,
    0.0,
    0.0,
    0.0,
@@ -2411,21 +2544,21 @@
   ],
   "quarter": [
    100.0,
-   118.08,
-   95.53,
-   109.22,
-   86.51,
-   96.11,
-   75.01,
-   84.71,
-   87.43,
-   74.48,
-   66.31,
-   74.05,
-   67.93,
-   53.26,
-   73.085,
-   64.13,
+   96.53999999999999,
+   95.12,
+   105.4,
+   85.875,
+   92.325,
+   74.825,
+   81.75999999999999,
+   75.48,
+   74.305,
+   61.085,
+   69.595,
+   63.455,
+   53.065,
+   60.71,
+   64.09,
    56.519999999999996,
    58.115,
    75.31

@@ -1313,7 +1313,7 @@
    "kalshi": [
     {
      "title": "Over 25.5 points",
-     "yes_ask": 0.93,
+     "yes_ask": 0.94,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC24WYOTULN-26",
      "game": "KXNCAAFTOTAL-26DEC24WYOTULN",
@@ -1480,7 +1480,7 @@
    "kalshi": [
     {
      "title": "Over 31.5 points",
-     "yes_ask": 0.94,
+     "yes_ask": 0.95,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC26JMUPITT-32",
      "game": "KXNCAAFTOTAL-26DEC26JMUPITT",
@@ -1540,7 +1540,7 @@
    "kalshi": [
     {
      "title": "Over 27.5 points",
-     "yes_ask": 0.94,
+     "yes_ask": 0.96,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC26ILLUNC-28",
      "game": "KXNCAAFTOTAL-26DEC26ILLUNC",
@@ -1720,7 +1720,7 @@
    "kalshi": [
     {
      "title": "Over 29.5 points",
-     "yes_ask": 0.91,
+     "yes_ask": 0.94,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC28ARMYVT-30",
      "game": "KXNCAAFTOTAL-26DEC28ARMYVT",
@@ -1780,7 +1780,7 @@
    "kalshi": [
     {
      "title": "Over 31.5 points",
-     "yes_ask": 0.92,
+     "yes_ask": 0.93,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC28DUKEARIZ-32",
      "game": "KXNCAAFTOTAL-26DEC28DUKEARIZ",
@@ -1884,20 +1884,7 @@
     "fair": 0.551441114716549
    },
    "props": [],
-   "kalshi": [
-    {
-     "title": "Over 34.5 points",
-     "yes_ask": 0.88,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC29OKSTCLEM-35",
-     "game": "KXNCAAFTOTAL-26DEC29OKSTCLEM",
-     "kickoff": "2026-12-29T22:30Z",
-     "espn_teams": [
-      "228",
-      "197"
-     ]
-    }
-   ],
+   "kalshi": [],
    "spreadBet": {
     "home": -2.5,
     "homeOdds": -108.0,
@@ -1944,20 +1931,7 @@
     "fair": 0.5996387718242023
    },
    "props": [],
-   "kalshi": [
-    {
-     "title": "Over 36.5 points",
-     "yes_ask": 0.95,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC29HOUORE-37",
-     "game": "KXNCAAFTOTAL-26DEC29HOUORE",
-     "kickoff": "2026-12-30T02:00Z",
-     "espn_teams": [
-      "2483",
-      "248"
-     ]
-    }
-   ],
+   "kalshi": [],
    "spreadBet": {
     "home": -3.5,
     "homeOdds": -102.0,
@@ -2004,20 +1978,7 @@
     "fair": 0.7001620745542949
    },
    "props": [],
-   "kalshi": [
-    {
-     "title": "Over 33.5 points",
-     "yes_ask": 0.89,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC30LOUAUB-34",
-     "game": "KXNCAAFTOTAL-26DEC30LOUAUB",
-     "kickoff": "2026-12-30T16:30Z",
-     "espn_teams": [
-      "2",
-      "97"
-     ]
-    }
-   ],
+   "kalshi": [],
    "spreadBet": {
     "home": -7.5,
     "homeOdds": -105.0,
@@ -2064,20 +2025,7 @@
     "fair": 0.5829926410466066
    },
    "props": [],
-   "kalshi": [
-    {
-     "title": "Over 28.5 points",
-     "yes_ask": 0.89,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC30PSUUK-29",
-     "game": "KXNCAAFTOTAL-26DEC30PSUUK",
-     "kickoff": "2026-12-30T20:00Z",
-     "espn_teams": [
-      "96",
-      "213"
-     ]
-    }
-   ],
+   "kalshi": [],
    "spreadBet": {
     "home": -3.0,
     "homeOdds": -110.0,
@@ -2127,7 +2075,7 @@
    "kalshi": [
     {
      "title": "Over 39.5 points",
-     "yes_ask": 0.93,
+     "yes_ask": 0.91,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-26DEC30MIAUTAH-40",
      "game": "KXNCAAFTOTAL-26DEC30MIAUTAH",
@@ -2375,7 +2323,7 @@
    "kalshi": [
     {
      "title": "Over 23.5 points",
-     "yes_ask": 0.95,
+     "yes_ask": 0.96,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-27JAN01IOWAND-24",
      "game": "KXNCAAFTOTAL-27JAN01IOWAND",
@@ -2434,10 +2382,10 @@
    "props": [],
    "kalshi": [
     {
-     "title": "Over 32.5 points",
-     "yes_ask": 0.94,
+     "title": "Over 29.5 points",
+     "yes_ask": 0.96,
      "kind": "total",
-     "ticker": "KXNCAAFTOTAL-27JAN01BYUUGA-33",
+     "ticker": "KXNCAAFTOTAL-27JAN01BYUUGA-30",
      "game": "KXNCAAFTOTAL-27JAN01BYUUGA",
      "kickoff": "2027-01-01T21:00Z",
      "espn_teams": [

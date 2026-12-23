@@ -1,0 +1,530 @@
+{
+ "props": 22714,
+ "tried": 19,
+ "passed": 0,
+ "rules": [
+  {
+   "name": "over on every rush yds prop",
+   "against": false,
+   "fitN": 1454,
+   "fitRoi": -0.0091,
+   "n": 1800,
+   "games": 43,
+   "won": 0.3689,
+   "roi": 0.0118,
+   "z": 0.12,
+   "p": 0.4516,
+   "beatsRandom": 0.773,
+   "halves": [
+    0.0694,
+    -0.0644
+   ],
+   "bar": {
+    "made money": true,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every pass int prop",
+   "against": true,
+   "fitN": 165,
+   "fitRoi": -0.0176,
+   "n": 199,
+   "games": 42,
+   "won": 0.7437,
+   "roi": -0.0127,
+   "z": -0.26,
+   "p": 0.6038,
+   "beatsRandom": 0.947,
+   "halves": [
+    0.0204,
+    -0.0571
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "yes on every prop priced 3-10c",
+   "against": true,
+   "fitN": 2549,
+   "fitRoi": -0.0162,
+   "n": 2596,
+   "games": 43,
+   "won": 0.928,
+   "roi": -0.0326,
+   "z": -4.44,
+   "p": 1.0,
+   "beatsRandom": 0.509,
+   "halves": [
+    -0.0471,
+    -0.0109
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every td prop",
+   "against": true,
+   "fitN": 1372,
+   "fitRoi": -0.0175,
+   "n": 1468,
+   "games": 43,
+   "won": 0.8549,
+   "roi": -0.0361,
+   "z": -2.84,
+   "p": 0.9977,
+   "beatsRandom": 0.827,
+   "halves": [
+    -0.0293,
+    -0.0429
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every pass comp prop",
+   "against": false,
+   "fitN": 163,
+   "fitRoi": 0.0535,
+   "n": 194,
+   "games": 42,
+   "won": 0.5309,
+   "roi": -0.0437,
+   "z": -0.38,
+   "p": 0.6484,
+   "beatsRandom": 0.639,
+   "halves": [
+    -0.0064,
+    -0.0968
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every rush att prop",
+   "against": true,
+   "fitN": 231,
+   "fitRoi": -0.0402,
+   "n": 363,
+   "games": 42,
+   "won": 0.5207,
+   "roi": -0.0445,
+   "z": -0.58,
+   "p": 0.7203,
+   "beatsRandom": 0.541,
+   "halves": [
+    -0.0507,
+    -0.036
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "yes on every prop priced 10-25c",
+   "against": true,
+   "fitN": 2409,
+   "fitRoi": -0.0202,
+   "n": 2780,
+   "games": 43,
+   "won": 0.8068,
+   "roi": -0.0526,
+   "z": -4.03,
+   "p": 1.0,
+   "beatsRandom": 0.125,
+   "halves": [
+    -0.0583,
+    -0.045
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "our model sees 10+ points of value",
+   "against": true,
+   "fitN": 2731,
+   "fitRoi": -0.0551,
+   "n": 3357,
+   "games": 43,
+   "won": 0.5347,
+   "roi": -0.073,
+   "z": -2.89,
+   "p": 0.9981,
+   "beatsRandom": 0.14,
+   "halves": [
+    -0.0929,
+    -0.0469
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "yes on every prop priced 25-40c",
+   "against": true,
+   "fitN": 1417,
+   "fitRoi": -0.019,
+   "n": 1797,
+   "games": 43,
+   "won": 0.6511,
+   "roi": -0.0765,
+   "z": -3.6,
+   "p": 0.9998,
+   "beatsRandom": 0.084,
+   "halves": [
+    -0.0809,
+    -0.0712
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every receptions prop",
+   "against": true,
+   "fitN": 2182,
+   "fitRoi": 0.0108,
+   "n": 2591,
+   "games": 42,
+   "won": 0.6692,
+   "roi": -0.0824,
+   "z": -2.84,
+   "p": 0.9977,
+   "beatsRandom": 0.558,
+   "halves": [
+    -0.0671,
+    -0.0996
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every rec yds prop",
+   "against": true,
+   "fitN": 3503,
+   "fitRoi": 0.0126,
+   "n": 4200,
+   "games": 43,
+   "won": 0.6083,
+   "roi": -0.103,
+   "z": -3.35,
+   "p": 0.9996,
+   "beatsRandom": 0.056,
+   "halves": [
+    -0.1222,
+    -0.0782
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every pass TDs prop",
+   "against": true,
+   "fitN": 316,
+   "fitRoi": -0.0094,
+   "n": 327,
+   "games": 43,
+   "won": 0.5963,
+   "roi": -0.1143,
+   "z": -1.5,
+   "p": 0.9327,
+   "beatsRandom": 0.122,
+   "halves": [
+    -0.1378,
+    -0.0883
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every pass yds prop",
+   "against": true,
+   "fitN": 608,
+   "fitRoi": -0.0716,
+   "n": 677,
+   "games": 43,
+   "won": 0.5554,
+   "roi": -0.128,
+   "z": -1.58,
+   "p": 0.9433,
+   "beatsRandom": 0.122,
+   "halves": [
+    -0.182,
+    -0.0614
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "yes on every prop priced 40-60c",
+   "against": true,
+   "fitN": 1726,
+   "fitRoi": -0.0258,
+   "n": 2241,
+   "games": 43,
+   "won": 0.461,
+   "roi": -0.132,
+   "z": -4.45,
+   "p": 1.0,
+   "beatsRandom": 0.005,
+   "halves": [
+    -0.1221,
+    -0.1429
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "yes on every prop priced 60-75c",
+   "against": true,
+   "fitN": 930,
+   "fitRoi": 0.0724,
+   "n": 1236,
+   "games": 43,
+   "won": 0.301,
+   "roi": -0.1407,
+   "z": -2.59,
+   "p": 0.9952,
+   "beatsRandom": 0.047,
+   "halves": [
+    -0.0976,
+    -0.1897
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every pass att prop",
+   "against": false,
+   "fitN": 167,
+   "fitRoi": -0.0084,
+   "n": 228,
+   "games": 42,
+   "won": 0.4518,
+   "roi": -0.1597,
+   "z": -1.67,
+   "p": 0.9523,
+   "beatsRandom": 0.164,
+   "halves": [
+    -0.0705,
+    -0.2588
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "yes on every prop priced 75-90c",
+   "against": true,
+   "fitN": 819,
+   "fitRoi": 0.0542,
+   "n": 1003,
+   "games": 43,
+   "won": 0.1725,
+   "roi": -0.1805,
+   "z": -1.7,
+   "p": 0.9559,
+   "beatsRandom": 0.104,
+   "halves": [
+    -0.1375,
+    -0.2316
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "over on every rush+rec yds prop",
+   "against": false,
+   "fitN": 224,
+   "fitRoi": 0.077,
+   "n": 282,
+   "games": 41,
+   "won": 0.2837,
+   "roi": -0.1876,
+   "z": -1.68,
+   "p": 0.9534,
+   "beatsRandom": 0.116,
+   "halves": [
+    -0.1538,
+    -0.2338
+   ],
+   "bar": {
+    "made money": false,
+    "both halves": false,
+    "beats random": false,
+    "without best 5 games": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "yes on every prop priced 90-98c",
+   "n": 69,
+   "passed": false,
+   "few": true
+  }
+ ],
+ "prices": [
+  {
+   "band": "3-10c",
+   "n": 5145,
+   "price": 0.0571,
+   "hit": 0.0643,
+   "yesRoi": -0.1551,
+   "noRoi": -0.0244
+  },
+  {
+   "band": "10-25c",
+   "n": 5189,
+   "price": 0.1664,
+   "hit": 0.1788,
+   "yesRoi": -0.0393,
+   "noRoi": -0.0376
+  },
+  {
+   "band": "25-40c",
+   "n": 3214,
+   "price": 0.3182,
+   "hit": 0.3301,
+   "yesRoi": -0.0382,
+   "noRoi": -0.0511
+  },
+  {
+   "band": "40-60c",
+   "n": 3967,
+   "price": 0.4958,
+   "hit": 0.5142,
+   "yesRoi": -0.0152,
+   "noRoi": -0.0858
+  },
+  {
+   "band": "60-75c",
+   "n": 2166,
+   "price": 0.6751,
+   "hit": 0.6667,
+   "yesRoi": -0.0484,
+   "noRoi": -0.0492
+  },
+  {
+   "band": "75-90c",
+   "n": 1822,
+   "price": 0.8149,
+   "hit": 0.8095,
+   "yesRoi": -0.0306,
+   "noRoi": -0.075
+  },
+  {
+   "band": "90-98c",
+   "n": 126,
+   "price": 0.9193,
+   "hit": 0.9286,
+   "yesRoi": -0.0092,
+   "noRoi": -0.3453
+  }
+ ],
+ "parlays": [
+  {
+   "legs": 1,
+   "days": 69,
+   "hit": 0.8841,
+   "back": 9.82,
+   "se": 0.43
+  }
+ ]
+}

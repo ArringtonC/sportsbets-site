@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-23T16:49",
+ "asOf": "2026-12-23T17:21",
  "checks": [
   {
    "area": "college",
@@ -110,6 +110,18 @@
    "detail": "nba_test.py: all checks passed"
   },
   {
+   "area": "nba",
+   "name": "nba_props_test.py self-test",
+   "status": "ok",
+   "detail": "nba_props_test.py: all checks passed"
+  },
+  {
+   "area": "nfl",
+   "name": "own_line.py self-test",
+   "status": "ok",
+   "detail": "own_line.py: all checks passed"
+  },
+  {
    "area": "nfl",
    "name": "backtest.py self-test",
    "status": "ok",
@@ -167,7 +179,7 @@
    "area": "college",
    "name": "Kalshi props",
    "status": "ok",
-   "detail": "18 of 28 games have a priced prop"
+   "detail": "14 of 28 games have a priced prop"
   },
   {
    "area": "college",
@@ -185,11 +197,47 @@
    "area": "nfl",
    "name": "today's picks",
    "status": "ok",
-   "detail": "0.0 days old"
+   "detail": "-0.0 days old"
   },
   {
    "area": "nfl",
    "name": "team stats",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nfl",
+   "name": "Bands page",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nfl",
+   "name": "Stats page",
+   "status": "ok",
+   "detail": "-0.0 days old"
+  },
+  {
+   "area": "nfl",
+   "name": "Futures page",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nfl",
+   "name": "H2H page",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nfl",
+   "name": "Backtest page",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "nfl",
+   "name": "Conf page",
    "status": "ok",
    "detail": "0.0 days old"
   },
@@ -209,19 +257,19 @@
    "area": "nba",
    "name": "odds on games",
    "status": "ok",
-   "detail": "15 of 15 games priced (run python3 nba_fetch.py)"
+   "detail": "20 of 53 games priced (run python3 nba_fetch.py)"
   },
   {
    "area": "nba",
    "name": "team ratings",
    "status": "ok",
-   "detail": "15 of 15 game cards rated"
+   "detail": "20 of 20 game cards rated"
   },
   {
    "area": "nba",
    "name": "Kalshi props",
    "status": "ok",
-   "detail": "15 of 15 games have a priced bet"
+   "detail": "15 of 20 games have a priced bet"
   },
   {
    "area": "nba",
@@ -239,19 +287,19 @@
    "area": "cbb",
    "name": "odds on games",
    "status": "ok",
-   "detail": "5 of 6 games priced (run python3 cbb_fetch.py)"
+   "detail": "3 of 124 games priced (run python3 cbb_fetch.py)"
   },
   {
    "area": "cbb",
    "name": "team ratings",
    "status": "ok",
-   "detail": "5 of 5 game cards rated"
+   "detail": "3 of 3 game cards rated"
   },
   {
    "area": "cbb",
    "name": "Kalshi props",
    "status": "ok",
-   "detail": "4 of 5 games have a priced bet"
+   "detail": "3 of 3 games have a priced bet"
   },
   {
    "area": "cbb",
