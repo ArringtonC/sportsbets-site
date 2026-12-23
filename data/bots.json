@@ -1,256 +1,203 @@
 {
- "asOf": "2026-12-13T11:26-06:00",
+ "asOf": "2026-12-23T16:49-06:00",
  "bankroll": 500,
  "stake": 10,
  "perCategory": 5,
  "standings": [
   {
-   "bot": "Kamari",
-   "idea": "Picks at random. The control: a bot has to beat this before its idea means anything.",
-   "cash": 105.24,
-   "open": 39,
-   "atRisk": 390,
-   "won": 36,
-   "lost": 23,
-   "profit": -4.76,
-   "roi": -0.0080677966101695,
+   "bot": "Michaela",
+   "idea": "Bets where the numbers disagree with the price: the better-rated team under 75%, player history above the price, or a total the averages say goes over.",
+   "cash": 127.99,
+   "open": 40,
+   "atRisk": 400,
+   "won": 66,
+   "lost": 29,
+   "profit": 27.99,
+   "roi": 0.02946315789473685,
    "byCategory": {
     "nfl_winner": {
-     "won": 3,
-     "lost": 7,
-     "profit": -45.17
+     "won": 11,
+     "lost": 4,
+     "profit": 14.91
     },
     "nfl_props": {
-     "won": 6,
-     "lost": 3,
-     "profit": 67.2
+     "won": 4,
+     "lost": 10,
+     "profit": -17.89
     },
     "cfb_winner": {
-     "won": 4,
-     "lost": 6,
-     "profit": -46.01
+     "won": 7,
+     "lost": 5,
+     "profit": -12.03
     },
     "cfb_extras": {
-     "won": 10,
+     "won": 14,
      "lost": 0,
-     "profit": 7.35
+     "profit": 12.82
     },
     "nba_winner": {
-     "won": 2,
-     "lost": 3,
-     "profit": -2.4
+     "won": 6,
+     "lost": 4,
+     "profit": 5.09
     },
     "nba_props": {
-     "won": 5,
+     "won": 10,
      "lost": 0,
-     "profit": 2.25
+     "profit": 4.5
     },
     "cbb_winner": {
-     "won": 3,
-     "lost": 2,
-     "profit": 30.22
+     "won": 6,
+     "lost": 4,
+     "profit": 36.45
     },
     "cbb_extras": {
-     "won": 3,
+     "won": 8,
      "lost": 2,
-     "profit": -18.2
+     "profit": -15.86
     }
    }
   },
   {
    "bot": "Arrington",
    "idea": "Takes whatever is most likely to win. Safe, small payouts.",
-   "cash": 102.14,
-   "open": 39,
-   "atRisk": 390,
-   "won": 54,
-   "lost": 6,
-   "profit": -7.86,
-   "roi": -0.013099999999999994,
+   "cash": 112.09,
+   "open": 40,
+   "atRisk": 400,
+   "won": 89,
+   "lost": 9,
+   "profit": 12.09,
+   "roi": 0.012336734693877556,
    "byCategory": {
     "nfl_winner": {
-     "won": 7,
+     "won": 12,
      "lost": 3,
-     "profit": -14.92
+     "profit": -8.94
     },
     "nfl_props": {
-     "won": 9,
+     "won": 14,
      "lost": 1,
-     "profit": -6.17
+     "profit": -4.12
     },
     "cfb_winner": {
-     "won": 9,
+     "won": 13,
      "lost": 1,
-     "profit": 0.79
+     "profit": 7.92
     },
     "cfb_extras": {
-     "won": 10,
+     "won": 14,
      "lost": 0,
-     "profit": 5.8
+     "profit": 12.09
     },
     "nba_winner": {
-     "won": 4,
-     "lost": 1,
-     "profit": 1.86
+     "won": 7,
+     "lost": 3,
+     "profit": 1.92
     },
     "nba_props": {
-     "won": 5,
+     "won": 10,
      "lost": 0,
-     "profit": 2.15
+     "profit": 4.3
     },
     "cbb_winner": {
-     "won": 5,
+     "won": 10,
      "lost": 0,
-     "profit": 0.68
+     "profit": 5.01
     },
     "cbb_extras": {
-     "won": 5,
-     "lost": 0,
-     "profit": 1.95
+     "won": 9,
+     "lost": 1,
+     "profit": -6.09
     }
    }
   },
   {
    "bot": "Coach",
    "idea": "NFL only: the team whose coach has the better career record, when that makes the price worth it. A lead from the stat hunt, not proven.",
-   "cash": 400,
-   "open": 9,
-   "atRisk": 90,
-   "won": 0,
-   "lost": 1,
-   "profit": -10.0,
-   "roi": -1.0,
+   "cash": 430.48,
+   "open": 5,
+   "atRisk": 50,
+   "won": 4,
+   "lost": 6,
+   "profit": -19.52,
+   "roi": -0.19519999999999998,
    "byCategory": {
     "nfl_winner": {
-     "won": 0,
-     "lost": 1,
-     "profit": -10.0
-    },
-    "nfl_props": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
-    },
-    "cfb_winner": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
-    },
-    "cfb_extras": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
-    },
-    "nba_winner": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
-    },
-    "nba_props": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
-    },
-    "cbb_winner": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
-    },
-    "cbb_extras": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
-    }
-   }
-  },
-  {
-   "bot": "Michaela",
-   "idea": "Bets where the numbers disagree with the price: the better-rated team under 75%, player history above the price, or a total the averages say goes over.",
-   "cash": 86.49,
-   "open": 39,
-   "atRisk": 390,
-   "won": 41,
-   "lost": 18,
-   "profit": -23.51,
-   "roi": -0.03984745762711864,
-   "byCategory": {
-    "nfl_winner": {
-     "won": 8,
-     "lost": 2,
-     "profit": 20.27
-    },
-    "nfl_props": {
-     "won": 3,
+     "won": 4,
      "lost": 6,
-     "profit": -26.92
+     "profit": -19.52
+    },
+    "nfl_props": {
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     },
     "cfb_winner": {
-     "won": 5,
-     "lost": 5,
-     "profit": -22.79
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     },
     "cfb_extras": {
-     "won": 10,
+     "won": 0,
      "lost": 0,
-     "profit": 6.53
+     "profit": 0
     },
     "nba_winner": {
-     "won": 4,
-     "lost": 1,
-     "profit": 22.72
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     },
     "nba_props": {
-     "won": 5,
+     "won": 0,
      "lost": 0,
-     "profit": 2.45
+     "profit": 0
     },
     "cbb_winner": {
-     "won": 2,
-     "lost": 3,
-     "profit": -17.53
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     },
     "cbb_extras": {
-     "won": 4,
-     "lost": 1,
-     "profit": -8.24
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     }
    }
   },
   {
    "bot": "Marcus",
    "idea": "Favorites at 60-70% (about -150 to -240); props priced 80-90 cents.",
-   "cash": 154.17,
-   "open": 32,
-   "atRisk": 320,
-   "won": 29,
-   "lost": 12,
-   "profit": -25.83,
-   "roi": -0.06299999999999997,
+   "cash": 202.42,
+   "open": 27,
+   "atRisk": 270,
+   "won": 51,
+   "lost": 19,
+   "profit": -27.58,
+   "roi": -0.03939999999999998,
    "byCategory": {
     "nfl_winner": {
-     "won": 4,
-     "lost": 3,
-     "profit": -10.87
+     "won": 6,
+     "lost": 7,
+     "profit": -42.22
     },
     "nfl_props": {
-     "won": 6,
+     "won": 11,
      "lost": 4,
-     "profit": -30.16
+     "profit": -21.96
     },
     "cfb_winner": {
-     "won": 5,
-     "lost": 1,
-     "profit": 13.53
+     "won": 6,
+     "lost": 2,
+     "profit": 8.12
     },
     "cfb_extras": {
-     "won": 5,
+     "won": 8,
      "lost": 1,
-     "profit": -2.17
+     "profit": 3.42
     },
     "nba_winner": {
-     "won": 1,
+     "won": 4,
      "lost": 1,
-     "profit": -5.41
+     "profit": 9.63
     },
     "nba_props": {
      "won": 0,
@@ -258,42 +205,95 @@
      "profit": 0
     },
     "cbb_winner": {
-     "won": 5,
-     "lost": 0,
-     "profit": 24.45
+     "won": 9,
+     "lost": 1,
+     "profit": 34.53
     },
     "cbb_extras": {
-     "won": 3,
-     "lost": 2,
-     "profit": -15.2
+     "won": 7,
+     "lost": 3,
+     "profit": -19.1
+    }
+   }
+  },
+  {
+   "bot": "Kamari",
+   "idea": "Picks at random. The control: a bot has to beat this before its idea means anything.",
+   "cash": 5.36,
+   "open": 43,
+   "atRisk": 430,
+   "won": 57,
+   "lost": 36,
+   "profit": -64.64,
+   "roi": -0.06950537634408602,
+   "byCategory": {
+    "nfl_winner": {
+     "won": 4,
+     "lost": 10,
+     "profit": -74.69
+    },
+    "nfl_props": {
+     "won": 7,
+     "lost": 7,
+     "profit": 37.3
+    },
+    "cfb_winner": {
+     "won": 5,
+     "lost": 6,
+     "profit": -38.6
+    },
+    "cfb_extras": {
+     "won": 14,
+     "lost": 0,
+     "profit": 13.64
+    },
+    "nba_winner": {
+     "won": 4,
+     "lost": 6,
+     "profit": -20.03
+    },
+    "nba_props": {
+     "won": 10,
+     "lost": 0,
+     "profit": 4.9
+    },
+    "cbb_winner": {
+     "won": 6,
+     "lost": 4,
+     "profit": 37.03
+    },
+    "cbb_extras": {
+     "won": 7,
+     "lost": 3,
+     "profit": -24.19
     }
    }
   },
   {
    "bot": "Kelton",
    "idea": "Underdogs with a real chance, best if they rate better on paper; props near 60 cents.",
-   "cash": 180.05,
-   "open": 25,
-   "atRisk": 250,
-   "won": 16,
-   "lost": 24,
-   "profit": -69.95,
-   "roi": -0.17487499999999997,
+   "cash": 162.48,
+   "open": 26,
+   "atRisk": 260,
+   "won": 26,
+   "lost": 36,
+   "profit": -77.52,
+   "roi": -0.12503225806451612,
    "byCategory": {
     "nfl_winner": {
-     "won": 3,
-     "lost": 7,
-     "profit": -27.6
+     "won": 6,
+     "lost": 9,
+     "profit": -4.1
     },
     "nfl_props": {
-     "won": 5,
-     "lost": 5,
-     "profit": -18.95
+     "won": 8,
+     "lost": 7,
+     "profit": -20.32
     },
     "cfb_winner": {
-     "won": 2,
-     "lost": 8,
-     "profit": -54.0
+     "won": 3,
+     "lost": 9,
+     "profit": -52.0
     },
     "cfb_extras": {
      "won": 0,
@@ -301,9 +301,9 @@
      "profit": 0
     },
     "nba_winner": {
-     "won": 2,
-     "lost": 3,
-     "profit": -2.4
+     "won": 4,
+     "lost": 6,
+     "profit": -9.9
     },
     "nba_props": {
      "won": 0,
@@ -311,9 +311,9 @@
      "profit": 0
     },
     "cbb_winner": {
-     "won": 4,
-     "lost": 1,
-     "profit": 33.0
+     "won": 5,
+     "lost": 5,
+     "profit": 8.8
     },
     "cbb_extras": {
      "won": 0,
@@ -324,6 +324,3394 @@
   }
  ],
  "bets": [
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873155",
+   "game": "NYG @ DET",
+   "date": "2026-12-29T01:15Z",
+   "label": "DET to win (NYG @ DET)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873155",
+   "team": "DET",
+   "price": -260,
+   "chance": 0.6939816388983339,
+   "ratingEdge": 63,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.85,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873154",
+   "game": "JAX @ DAL",
+   "date": "2026-12-28T01:20Z",
+   "label": "JAX to win (JAX @ DAL)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873154",
+   "team": "JAX",
+   "price": -205,
+   "chance": 0.6455755040381151,
+   "ratingEdge": 54,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.88,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873146",
+   "game": "TB @ ATL",
+   "date": "2026-12-27T18:00Z",
+   "label": "TB to win (TB @ ATL)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873146",
+   "team": "TB",
+   "price": -150,
+   "chance": 0.5755517826825127,
+   "ratingEdge": 27,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.67,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873145",
+   "game": "CIN @ IND",
+   "date": "2026-12-26T21:30Z",
+   "label": "CIN to win (CIN @ IND)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873145",
+   "team": "CIN",
+   "price": -331,
+   "chance": 0.7381165047363848,
+   "ratingEdge": 32,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.02,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873142",
+   "game": "BUF @ DEN",
+   "date": "2026-12-25T21:30Z",
+   "label": "BUF to win (BUF @ DEN)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873142",
+   "team": "BUF",
+   "price": -174,
+   "chance": 0.609708848498661,
+   "ratingEdge": 54,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.75,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:SFKC",
+   "game": "SFKC",
+   "date": "2026-12-27T21:25Z",
+   "label": "Emmett Johnson: 25+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC27SFKC-KCEJOHNSON10-25",
+   "price": 0.21,
+   "chance": 0.21,
+   "ours": 0.552,
+   "player": "Emmett Johnson",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 45.12,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:CARPIT",
+   "game": "CARPIT",
+   "date": "2026-12-27T18:00Z",
+   "label": "Roman Wilson: 20+ receiving yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRECYDS-26DEC27CARPIT-PITRWILSON14-20",
+   "price": 0.23,
+   "chance": 0.23,
+   "ours": 0.702,
+   "player": "Roman Wilson",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 41.25,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:WASMIN",
+   "game": "WASMIN",
+   "date": "2026-12-27T01:00Z",
+   "label": "Rachaad White: 15+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC26WASMIN-WASRWHITE1-15",
+   "price": 0.18,
+   "chance": 0.18,
+   "ours": 0.695,
+   "player": "Rachaad White",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 52.54,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:LARSEA",
+   "game": "LARSEA",
+   "date": "2026-12-26T01:15Z",
+   "label": "Kyren Williams: 40+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC25LARSEA-LARKWILLIAMS23-40",
+   "price": 0.2,
+   "chance": 0.2,
+   "ours": 0.704,
+   "player": "Kyren Williams",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 47.35,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:BUFDEN",
+   "game": "BUFDEN",
+   "date": "2026-12-25T21:30Z",
+   "label": "Jonah Coleman: 3+ receptions",
+   "kind": "kalshi",
+   "ticker": "KXNFLREC-26DEC25BUFDEN-DENJCOLEMAN20-3",
+   "price": 0.28,
+   "chance": 0.28,
+   "ours": 0.671,
+   "player": "Jonah Coleman",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 34.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910186",
+   "game": "GS @ LAC",
+   "date": "2026-12-24T03:30Z",
+   "label": "GS to win (GS @ LAC)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910186",
+   "team": "GS",
+   "price": -174,
+   "chance": 0.609708848498661,
+   "ratingEdge": 65,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.75,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910185",
+   "game": "DAL @ SAC",
+   "date": "2026-12-24T03:00Z",
+   "label": "DAL to win (DAL @ SAC)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910185",
+   "team": "DAL",
+   "price": -270,
+   "chance": 0.7008166895771004,
+   "ratingEdge": 108,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.7,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910182",
+   "game": "OKC @ NO",
+   "date": "2026-12-24T01:00Z",
+   "label": "OKC to win (OKC @ NO)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910182",
+   "team": "OKC",
+   "price": -140,
+   "chance": 0.5597945707997065,
+   "ratingEdge": 73,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 17.14,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910179",
+   "game": "HOU @ PHI",
+   "date": "2026-12-24T00:30Z",
+   "label": "HOU to win (HOU @ PHI)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910179",
+   "team": "HOU",
+   "price": -218,
+   "chance": 0.6582776333039609,
+   "ratingEdge": 93,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910178",
+   "game": "UTAH @ NY",
+   "date": "2026-12-24T00:30Z",
+   "label": "NY to win (UTAH @ NY)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910178",
+   "team": "NY",
+   "price": -242,
+   "chance": 0.6797752808988764,
+   "ratingEdge": 62,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.13,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910183",
+   "game": "IND @ PHX",
+   "date": "2026-12-24T02:00Z",
+   "label": "Over 196.5 points (IND @ PHX)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23INDPHX-197",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910180",
+   "game": "TOR @ MEM",
+   "date": "2026-12-24T01:00Z",
+   "label": "Over 189.5 points (TOR @ MEM)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23TORMEM-190",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910182",
+   "game": "OKC @ NO",
+   "date": "2026-12-24T01:00Z",
+   "label": "Over 197.5 points (OKC @ NO)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23OKCNOP-198",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910173",
+   "game": "CHA @ ORL",
+   "date": "2026-12-24T00:00Z",
+   "label": "Over 179.5 points (CHA @ ORL)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23CHAORL-180",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910172",
+   "game": "DET @ ATL",
+   "date": "2026-12-24T00:00Z",
+   "label": "Over 191.5 points (DET @ ATL)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23DETATL-192",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874395",
+   "game": "ISU @ LSU",
+   "date": "2027-01-03T00:30Z",
+   "label": "LSU to win (ISU @ LSU)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874395",
+   "team": "LSU",
+   "price": -278,
+   "chance": 0.705033164260632,
+   "ratingEdge": 83,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.6,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874321",
+   "game": "TEX @ WAKE",
+   "date": "2027-01-02T01:00Z",
+   "label": "WAKE to win (TEX @ WAKE)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874321",
+   "team": "WAKE",
+   "price": 140,
+   "chance": 0.4003612281757977,
+   "ratingEdge": 44,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 24.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874427",
+   "game": "LOU @ AUB",
+   "date": "2026-12-30T16:30Z",
+   "label": "LOU to win (LOU @ AUB)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874427",
+   "team": "LOU",
+   "price": 220,
+   "chance": 0.299837925445705,
+   "ratingEdge": 45,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 32.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874425",
+   "game": "OKST @ CLEM",
+   "date": "2026-12-29T22:30Z",
+   "label": "OKST to win (OKST @ CLEM)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874425",
+   "team": "OKST",
+   "price": 114,
+   "chance": 0.448558885283451,
+   "ratingEdge": 41,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 21.4,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401915245",
+   "game": "STAN @ ORST",
+   "date": "2026-12-24T00:30Z",
+   "label": "ORST to win (STAN @ ORST)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401915245",
+   "team": "ORST",
+   "price": -118,
+   "chance": 0.5173641257162701,
+   "ratingEdge": 65,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 18.47,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874427",
+   "game": "LOU @ AUB",
+   "date": "2026-12-30T16:30Z",
+   "label": "Over 33.5 points (LOU @ AUB)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC30LOUAUB-34",
+   "price": 0.89,
+   "chance": 0.89,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.15,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874423",
+   "game": "ARMY @ VT",
+   "date": "2026-12-28T19:00Z",
+   "label": "Over 29.5 points (ARMY @ VT)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC28ARMYVT-30",
+   "price": 0.91,
+   "chance": 0.91,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.92,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874422",
+   "game": "MINN @ UCF",
+   "date": "2026-12-27T00:30Z",
+   "label": "Over 21.5 points (MINN @ UCF)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC26MINNUCF-22",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874418",
+   "game": "JMU @ PITT",
+   "date": "2026-12-26T19:00Z",
+   "label": "Over 31.5 points (JMU @ PITT)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC26JMUPITT-32",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874414",
+   "game": "LIB @ UNM",
+   "date": "2026-12-24T02:00Z",
+   "label": "Over 24.5 points (LIB @ UNM)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC23LIBUNM-25",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401920577",
+   "game": "SJU @ HALL",
+   "date": "2026-12-24T01:00Z",
+   "label": "SJU to win (SJU @ HALL)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401920577",
+   "team": "SJU",
+   "price": -349,
+   "chance": 0.746072321317483,
+   "ratingEdge": 34,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.87,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401920576",
+   "game": "MARQ @ BTLR",
+   "date": "2026-12-23T23:00Z",
+   "label": "MARQ to win (MARQ @ BTLR)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401920576",
+   "team": "MARQ",
+   "price": -355,
+   "chance": 0.7492629432672967,
+   "ratingEdge": 35,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.82,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401917589",
+   "game": "SCU @ ORST",
+   "date": "2026-12-23T23:00Z",
+   "label": "ORST to win (SCU @ ORST)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401917589",
+   "team": "ORST",
+   "price": -155,
+   "chance": 0.5808678500986193,
+   "ratingEdge": 34,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.45,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401921738",
+   "game": "IDHO @ ASU",
+   "date": "2026-12-24T01:00Z",
+   "label": "Over 120.5 points (IDHO @ ASU)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23IDHOASU-121",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401920577",
+   "game": "SJU @ HALL",
+   "date": "2026-12-24T01:00Z",
+   "label": "Over 115.5 points (SJU @ HALL)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23SJUHALL-116",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401911194",
+   "game": "SELA @ DAY",
+   "date": "2026-12-24T00:00Z",
+   "label": "Over 117.5 points (SELA @ DAY)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23SELADAY-118",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401917589",
+   "game": "SCU @ ORST",
+   "date": "2026-12-23T23:00Z",
+   "label": "Over 142.5 points (SCU @ ORST)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23ORSTSCU-143",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873154",
+   "game": "JAX @ DAL",
+   "date": "2026-12-28T01:20Z",
+   "label": "JAX to win (JAX @ DAL)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873154",
+   "team": "JAX",
+   "price": -205,
+   "chance": 0.6455755040381151,
+   "ratingEdge": 54,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.88,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873153",
+   "game": "SF @ KC",
+   "date": "2026-12-27T21:25Z",
+   "label": "SF to win (SF @ KC)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873153",
+   "team": "SF",
+   "price": -182,
+   "chance": 0.6192482177576151,
+   "ratingEdge": 22,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873150",
+   "game": "LAC @ MIA",
+   "date": "2026-12-27T18:00Z",
+   "label": "LAC to win (LAC @ MIA)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873150",
+   "team": "LAC",
+   "price": -210,
+   "chance": 0.6507042253521127,
+   "ratingEdge": 9,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.76,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873143",
+   "game": "LAR @ SEA",
+   "date": "2026-12-26T01:15Z",
+   "label": "SEA to win (LAR @ SEA)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873143",
+   "team": "SEA",
+   "price": -196,
+   "chance": 0.6361132966168371,
+   "ratingEdge": 11,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.1,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873141",
+   "game": "GB @ CHI",
+   "date": "2026-12-25T18:00Z",
+   "label": "CHI to win (GB @ CHI)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873141",
+   "team": "CHI",
+   "price": -176,
+   "chance": 0.6126207051426006,
+   "ratingEdge": 14,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.68,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:SFKC",
+   "game": "SFKC",
+   "date": "2026-12-27T21:25Z",
+   "label": "Kaelon Black: 10+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC27SFKC-SFKBLACK26-10",
+   "price": 0.85,
+   "chance": 0.85,
+   "ours": 0.865,
+   "player": "Kaelon Black",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.64,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:CLEBAL",
+   "game": "CLEBAL",
+   "date": "2026-12-27T18:00Z",
+   "label": "Shedeur Sanders: 10+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC27CLEBAL-CLESSANDERS2-10",
+   "price": 0.85,
+   "chance": 0.85,
+   "ours": 0.636,
+   "player": "Shedeur Sanders",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.64,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:ARINO",
+   "game": "ARINO",
+   "date": "2026-12-27T18:00Z",
+   "label": "Travis Etienne Jr.: 25+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC27ARINO-NOTETIENNE3-25",
+   "price": 0.85,
+   "chance": 0.85,
+   "ours": 0.79,
+   "player": "Travis Etienne Jr.",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.64,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:WASMIN",
+   "game": "WASMIN",
+   "date": "2026-12-27T01:00Z",
+   "label": "Jordan Mason: 20+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC26WASMIN-MINJMASON27-20",
+   "price": 0.85,
+   "chance": 0.85,
+   "ours": 0.946,
+   "player": "Jordan Mason",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.64,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:BUFDEN",
+   "game": "BUFDEN",
+   "date": "2026-12-25T21:30Z",
+   "label": "Josh Allen: 175+ passing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLPASSYDS-26DEC25BUFDEN-BUFJALLEN17-175",
+   "price": 0.85,
+   "chance": 0.85,
+   "ours": 0.799,
+   "player": "Josh Allen",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.64,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910186",
+   "game": "GS @ LAC",
+   "date": "2026-12-24T03:30Z",
+   "label": "GS to win (GS @ LAC)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910186",
+   "team": "GS",
+   "price": -174,
+   "chance": 0.609708848498661,
+   "ratingEdge": 65,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.75,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910180",
+   "game": "TOR @ MEM",
+   "date": "2026-12-24T01:00Z",
+   "label": "MEM to win (TOR @ MEM)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910180",
+   "team": "MEM",
+   "price": -251,
+   "chance": 0.6870458375313178,
+   "ratingEdge": 52,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.98,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910179",
+   "game": "HOU @ PHI",
+   "date": "2026-12-24T00:30Z",
+   "label": "HOU to win (HOU @ PHI)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910179",
+   "team": "HOU",
+   "price": -218,
+   "chance": 0.6582776333039609,
+   "ratingEdge": 93,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910178",
+   "game": "UTAH @ NY",
+   "date": "2026-12-24T00:30Z",
+   "label": "NY to win (UTAH @ NY)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910178",
+   "team": "NY",
+   "price": -242,
+   "chance": 0.6797752808988764,
+   "ratingEdge": 62,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.13,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874396",
+   "game": "SMU @ UCLA",
+   "date": "2026-12-31T19:00Z",
+   "label": "UCLA to win (SMU @ UCLA)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874396",
+   "team": "UCLA",
+   "price": -198,
+   "chance": 0.6369041816941223,
+   "ratingEdge": 36,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.05,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401915453",
+   "game": "DUKE @ ARIZ",
+   "date": "2026-12-28T22:00Z",
+   "label": "ARIZ to win (DUKE @ ARIZ)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401915453",
+   "team": "ARIZ",
+   "price": -205,
+   "chance": 0.644729178800233,
+   "ratingEdge": 6,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.88,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874420",
+   "game": "MRSH @ CMU",
+   "date": "2026-12-26T22:30Z",
+   "label": "MRSH to win (MRSH @ CMU)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874420",
+   "team": "MRSH",
+   "price": -175,
+   "chance": 0.6092362344582594,
+   "ratingEdge": -26,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.71,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874419",
+   "game": "ILL @ UNC",
+   "date": "2026-12-26T20:30Z",
+   "label": "UNC to win (ILL @ UNC)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874419",
+   "team": "UNC",
+   "price": -238,
+   "chance": 0.6750312469954812,
+   "ratingEdge": 17,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.2,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874418",
+   "game": "JMU @ PITT",
+   "date": "2026-12-26T19:00Z",
+   "label": "JMU to win (JMU @ PITT)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874418",
+   "team": "JMU",
+   "price": -198,
+   "chance": 0.6369041816941223,
+   "ratingEdge": 30,
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.05,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874342",
+   "game": "BYU @ UGA",
+   "date": "2027-01-01T21:00Z",
+   "label": "Georgia wins by over 1.5 points (BYU @ UGA)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFSPREAD-27JAN01BYUUGA-UGA2",
+   "price": 0.9,
+   "chance": 0.9,
+   "extra": "spread",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.03,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874428",
+   "game": "PSU @ UK",
+   "date": "2026-12-30T20:00Z",
+   "label": "Over 28.5 points (PSU @ UK)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC30PSUUK-29",
+   "price": 0.89,
+   "chance": 0.89,
+   "extra": "total",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.15,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874427",
+   "game": "LOU @ AUB",
+   "date": "2026-12-30T16:30Z",
+   "label": "Over 33.5 points (LOU @ AUB)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC30LOUAUB-34",
+   "price": 0.89,
+   "chance": 0.89,
+   "extra": "total",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.15,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874425",
+   "game": "OKST @ CLEM",
+   "date": "2026-12-29T22:30Z",
+   "label": "Over 34.5 points (OKST @ CLEM)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC29OKSTCLEM-35",
+   "price": 0.88,
+   "chance": 0.88,
+   "extra": "total",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.27,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401915245",
+   "game": "STAN @ ORST",
+   "date": "2026-12-24T00:30Z",
+   "label": "Over 45.5 points (STAN @ ORST)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC23STANORST-46",
+   "price": 0.9,
+   "chance": 0.9,
+   "extra": "total",
+   "bot": "Marcus",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.03,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873152",
+   "game": "TEN @ LV",
+   "date": "2026-12-27T21:05Z",
+   "label": "TEN to win (TEN @ LV)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873152",
+   "team": "TEN",
+   "price": 130,
+   "chance": 0.4176257809930944,
+   "ratingEdge": -7,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873151",
+   "game": "NE @ NYJ",
+   "date": "2026-12-27T18:00Z",
+   "label": "NE to win (NE @ NYJ)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873151",
+   "team": "NE",
+   "price": 116,
+   "chance": 0.44471965773474437,
+   "ratingEdge": 14,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 21.6,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873146",
+   "game": "TB @ ATL",
+   "date": "2026-12-27T18:00Z",
+   "label": "ATL to win (TB @ ATL)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873146",
+   "team": "ATL",
+   "price": 126,
+   "chance": 0.42444821731748733,
+   "ratingEdge": -27,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 22.6,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873149",
+   "game": "CLE @ BAL",
+   "date": "2026-12-27T18:00Z",
+   "label": "CLE to win (CLE @ BAL)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873149",
+   "team": "CLE",
+   "price": 130,
+   "chance": 0.4176257809930944,
+   "ratingEdge": -2,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873144",
+   "game": "CAR @ PIT",
+   "date": "2026-12-27T18:00Z",
+   "label": "PIT to win (CAR @ PIT)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873144",
+   "team": "PIT",
+   "price": 132,
+   "chance": 0.4142931123770068,
+   "ratingEdge": -10,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.2,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:SFKC",
+   "game": "SFKC",
+   "date": "2026-12-27T21:25Z",
+   "label": "Brock Purdy: 250+ passing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLPASSYDS-26DEC27SFKC-SFBPURDY13-250",
+   "price": 0.6,
+   "chance": 0.6,
+   "ours": 0.58,
+   "player": "Brock Purdy",
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.21,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:NENYJ",
+   "game": "NENYJ",
+   "date": "2026-12-27T18:00Z",
+   "label": "Geno Smith: 200+ passing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLPASSYDS-26DEC27NENYJ-NYJGSMITH7-200",
+   "price": 0.6,
+   "chance": 0.6,
+   "ours": 0.61,
+   "player": "Geno Smith",
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.21,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:BUFDEN",
+   "game": "BUFDEN",
+   "date": "2026-12-25T21:30Z",
+   "label": "Josh Allen: 225+ passing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLPASSYDS-26DEC25BUFDEN-BUFJALLEN17-225",
+   "price": 0.6,
+   "chance": 0.6,
+   "ours": 0.583,
+   "player": "Josh Allen",
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.21,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:GBCHI",
+   "game": "GBCHI",
+   "date": "2026-12-25T18:00Z",
+   "label": "Jordan Love: 250+ passing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLPASSYDS-26DEC25GBCHI-GBJLOVE10-250",
+   "price": 0.6,
+   "chance": 0.6,
+   "ours": 0.618,
+   "player": "Jordan Love",
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.21,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:HOUPHI",
+   "game": "HOUPHI",
+   "date": "2026-12-25T01:15Z",
+   "label": "C.J. Stroud: 10+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC24HOUPHI-HOUCSTROUD7-10",
+   "price": 0.6,
+   "chance": 0.6,
+   "ours": 0.711,
+   "player": "C.J. Stroud",
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.21,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910184",
+   "game": "DEN @ LAL",
+   "date": "2026-12-24T03:00Z",
+   "label": "DEN to win (DEN @ LAL)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910184",
+   "team": "DEN",
+   "price": 139,
+   "chance": 0.4013640341612095,
+   "ratingEdge": -41,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.9,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910183",
+   "game": "IND @ PHX",
+   "date": "2026-12-24T02:00Z",
+   "label": "IND to win (IND @ PHX)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910183",
+   "team": "IND",
+   "price": 105,
+   "chance": 0.46842325386867417,
+   "ratingEdge": 14,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 20.5,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910182",
+   "game": "OKC @ NO",
+   "date": "2026-12-24T01:00Z",
+   "label": "NO to win (OKC @ NO)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910182",
+   "team": "NO",
+   "price": 118,
+   "chance": 0.4402054292002935,
+   "ratingEdge": -73,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 21.8,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910172",
+   "game": "DET @ ATL",
+   "date": "2026-12-24T00:00Z",
+   "label": "DET to win (DET @ ATL)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910172",
+   "team": "DET",
+   "price": 112,
+   "chance": 0.45246232717104246,
+   "ratingEdge": 14,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 21.2,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910173",
+   "game": "CHA @ ORL",
+   "date": "2026-12-24T00:00Z",
+   "label": "CHA to win (CHA @ ORL)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910173",
+   "team": "CHA",
+   "price": 140,
+   "chance": 0.4003612281757977,
+   "ratingEdge": -14,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 24.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874432",
+   "game": "OU @ WIS",
+   "date": "2027-01-02T17:00Z",
+   "label": "WIS to win (OU @ WIS)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874432",
+   "team": "WIS",
+   "price": 136,
+   "chance": 0.4066302458405761,
+   "ratingEdge": 20,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.6,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874431",
+   "game": "BAY @ MIZ",
+   "date": "2027-01-01T00:30Z",
+   "label": "BAY to win (BAY @ MIZ)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874431",
+   "team": "BAY",
+   "price": 130,
+   "chance": 0.4170073589533933,
+   "ratingEdge": 3,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874429",
+   "game": "FLA @ NEB",
+   "date": "2026-12-31T17:00Z",
+   "label": "NEB to win (FLA @ NEB)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874429",
+   "team": "NEB",
+   "price": 124,
+   "chance": 0.42794036443953615,
+   "ratingEdge": 28,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 22.4,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874428",
+   "game": "PSU @ UK",
+   "date": "2026-12-30T20:00Z",
+   "label": "PSU to win (PSU @ UK)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874428",
+   "team": "PSU",
+   "price": 130,
+   "chance": 0.4170073589533933,
+   "ratingEdge": 36,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874425",
+   "game": "OKST @ CLEM",
+   "date": "2026-12-29T22:30Z",
+   "label": "OKST to win (OKST @ CLEM)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874425",
+   "team": "OKST",
+   "price": 114,
+   "chance": 0.448558885283451,
+   "ratingEdge": 41,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 21.4,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401920577",
+   "game": "SJU @ HALL",
+   "date": "2026-12-24T01:00Z",
+   "label": "HALL to win (SJU @ HALL)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401920577",
+   "team": "HALL",
+   "price": 278,
+   "chance": 0.25392767868251687,
+   "ratingEdge": -34,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 37.8,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401917589",
+   "game": "SCU @ ORST",
+   "date": "2026-12-23T23:00Z",
+   "label": "SCU to win (SCU @ ORST)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401917589",
+   "team": "SCU",
+   "price": 128,
+   "chance": 0.4191321499013807,
+   "ratingEdge": -34,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 22.8,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401920576",
+   "game": "MARQ @ BTLR",
+   "date": "2026-12-23T23:00Z",
+   "label": "BTLR to win (MARQ @ BTLR)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401920576",
+   "team": "BTLR",
+   "price": 283,
+   "chance": 0.2507370567327033,
+   "ratingEdge": -35,
+   "bot": "Kelton",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 38.3,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873153",
+   "game": "SF @ KC",
+   "date": "2026-12-27T21:25Z",
+   "label": "KC to win (SF @ KC)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873153",
+   "team": "KC",
+   "price": 152,
+   "chance": 0.38075178224238493,
+   "ratingEdge": -22,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 25.2,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873152",
+   "game": "TEN @ LV",
+   "date": "2026-12-27T21:05Z",
+   "label": "LV to win (TEN @ LV)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873152",
+   "team": "LV",
+   "price": -154,
+   "chance": 0.5823742190069057,
+   "ratingEdge": 7,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873151",
+   "game": "NE @ NYJ",
+   "date": "2026-12-27T18:00Z",
+   "label": "NE to win (NE @ NYJ)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873151",
+   "team": "NE",
+   "price": 116,
+   "chance": 0.44471965773474437,
+   "ratingEdge": 14,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 21.6,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873142",
+   "game": "BUF @ DEN",
+   "date": "2026-12-25T21:30Z",
+   "label": "BUF to win (BUF @ DEN)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873142",
+   "team": "BUF",
+   "price": -174,
+   "chance": 0.609708848498661,
+   "ratingEdge": 54,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 15.75,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873141",
+   "game": "GB @ CHI",
+   "date": "2026-12-25T18:00Z",
+   "label": "GB to win (GB @ CHI)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873141",
+   "team": "GB",
+   "price": 148,
+   "chance": 0.3873792948573995,
+   "ratingEdge": -14,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 24.8,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:TENLV",
+   "game": "TENLV",
+   "date": "2026-12-27T21:05Z",
+   "label": "Tony Pollard: 1+ touchdowns",
+   "kind": "kalshi",
+   "ticker": "KXNFLTD-26DEC27TENLV-TENTPOLLARD20-1",
+   "price": 0.66,
+   "chance": 0.66,
+   "ours": 0.462,
+   "player": "Tony Pollard",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.8,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:ARINO",
+   "game": "ARINO",
+   "date": "2026-12-27T18:00Z",
+   "label": "Reggie Virgil: 50+ receiving yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRECYDS-26DEC27ARINO-ARIRVIRGIL82-50",
+   "price": 0.29,
+   "chance": 0.29,
+   "ours": 0.269,
+   "player": "Reggie Virgil",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 32.85,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:BUFDEN",
+   "game": "BUFDEN",
+   "date": "2026-12-25T21:30Z",
+   "label": "James Cook III: 15+ receiving yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRECYDS-26DEC25BUFDEN-BUFJCOOK4-15",
+   "price": 0.34,
+   "chance": 0.34,
+   "ours": 0.406,
+   "player": "James Cook III",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 28.11,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:GBCHI",
+   "game": "GBCHI",
+   "date": "2026-12-25T18:00Z",
+   "label": "Kyle Monangai: 10+ receiving yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRECYDS-26DEC25GBCHI-CHIKMONANGAI25-10",
+   "price": 0.4,
+   "chance": 0.4,
+   "ours": 0.542,
+   "player": "Kyle Monangai",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.99,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:HOUPHI",
+   "game": "HOUPHI",
+   "date": "2026-12-25T01:15Z",
+   "label": "Dalton Schultz: 20+ receiving yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRECYDS-26DEC24HOUPHI-HOUDSCHULTZ86-20",
+   "price": 0.57,
+   "chance": 0.57,
+   "ours": 0.677,
+   "player": "Dalton Schultz",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 17.03,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910184",
+   "game": "DEN @ LAL",
+   "date": "2026-12-24T03:00Z",
+   "label": "DEN to win (DEN @ LAL)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910184",
+   "team": "DEN",
+   "price": 139,
+   "chance": 0.4013640341612095,
+   "ratingEdge": -41,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.9,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910181",
+   "game": "MIN @ MIL",
+   "date": "2026-12-24T01:00Z",
+   "label": "MIL to win (MIN @ MIL)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910181",
+   "team": "MIL",
+   "price": 393,
+   "chance": 0.1948948294433336,
+   "ratingEdge": -144,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 49.3,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910176",
+   "game": "SA @ BKN",
+   "date": "2026-12-24T00:30Z",
+   "label": "SA to win (SA @ BKN)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910176",
+   "team": "SA",
+   "price": -492,
+   "chance": 0.7985599760449701,
+   "ratingEdge": 132,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.03,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910177",
+   "game": "CHI @ MIA",
+   "date": "2026-12-24T00:30Z",
+   "label": "MIA to win (CHI @ MIA)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910177",
+   "team": "MIA",
+   "price": -345,
+   "chance": 0.7445758236712202,
+   "ratingEdge": 45,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.9,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910173",
+   "game": "CHA @ ORL",
+   "date": "2026-12-24T00:00Z",
+   "label": "ORL to win (CHA @ ORL)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910173",
+   "team": "ORL",
+   "price": -166,
+   "chance": 0.5996387718242023,
+   "ratingEdge": 14,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.02,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910184",
+   "game": "DEN @ LAL",
+   "date": "2026-12-24T03:00Z",
+   "label": "Austin Reaves: 2+ assists (DEN @ LAL)",
+   "kind": "kalshi",
+   "ticker": "KXNBAAST-26DEC23DENLAL-LALAREAVES15-2",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "assists",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910183",
+   "game": "IND @ PHX",
+   "date": "2026-12-24T02:00Z",
+   "label": "Devin Booker: 2+ assists (IND @ PHX)",
+   "kind": "kalshi",
+   "ticker": "KXNBAAST-26DEC23INDPHX-PHXDBOOKER15-2",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "assists",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910179",
+   "game": "HOU @ PHI",
+   "date": "2026-12-24T00:30Z",
+   "label": "Kevin Durant: 2+ rebounds (HOU @ PHI)",
+   "kind": "kalshi",
+   "ticker": "KXNBAREB-26DEC23HOUPHI-HOUKDURANT7-2",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "rebounds",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910173",
+   "game": "CHA @ ORL",
+   "date": "2026-12-24T00:00Z",
+   "label": "Over 179.5 points (CHA @ ORL)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23CHAORL-180",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910172",
+   "game": "DET @ ATL",
+   "date": "2026-12-24T00:00Z",
+   "label": "Dyson Daniels: 4+ rebounds (DET @ ATL)",
+   "kind": "kalshi",
+   "ticker": "KXNBAREB-26DEC23DETATL-ATLDDANIELS5-4",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "rebounds",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874320",
+   "game": "IOWA @ ND",
+   "date": "2027-01-01T17:00Z",
+   "label": "ND to win (IOWA @ ND)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874320",
+   "team": "ND",
+   "price": -380,
+   "chance": 0.7600000000000001,
+   "ratingEdge": 45,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.63,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874430",
+   "game": "USC @ MISS",
+   "date": "2026-12-31T20:45Z",
+   "label": "MISS to win (USC @ MISS)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874430",
+   "team": "MISS",
+   "price": -102,
+   "chance": 0.4826358742837298,
+   "ratingEdge": 1,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 19.8,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401915453",
+   "game": "DUKE @ ARIZ",
+   "date": "2026-12-28T22:00Z",
+   "label": "ARIZ to win (DUKE @ ARIZ)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401915453",
+   "team": "ARIZ",
+   "price": -205,
+   "chance": 0.644729178800233,
+   "ratingEdge": 6,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 14.88,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874418",
+   "game": "JMU @ PITT",
+   "date": "2026-12-26T19:00Z",
+   "label": "PITT to win (JMU @ PITT)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874418",
+   "team": "PITT",
+   "price": 164,
+   "chance": 0.3630958183058778,
+   "ratingEdge": -30,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 26.4,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874416",
+   "game": "SDSU @ UNLV",
+   "date": "2026-12-25T00:00Z",
+   "label": "SDSU to win (SDSU @ UNLV)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874416",
+   "team": "SDSU",
+   "price": 124,
+   "chance": 0.42794036443953615,
+   "ratingEdge": -34,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 22.4,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874428",
+   "game": "PSU @ UK",
+   "date": "2026-12-30T20:00Z",
+   "label": "Over 28.5 points (PSU @ UK)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC30PSUUK-29",
+   "price": 0.89,
+   "chance": 0.89,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.15,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874426",
+   "game": "HOU @ ORE",
+   "date": "2026-12-30T02:00Z",
+   "label": "Over 36.5 points (HOU @ ORE)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC29HOUORE-37",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874425",
+   "game": "OKST @ CLEM",
+   "date": "2026-12-29T22:30Z",
+   "label": "Over 34.5 points (OKST @ CLEM)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC29OKSTCLEM-35",
+   "price": 0.88,
+   "chance": 0.88,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.27,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401915453",
+   "game": "DUKE @ ARIZ",
+   "date": "2026-12-28T22:00Z",
+   "label": "Over 31.5 points (DUKE @ ARIZ)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC28DUKEARIZ-32",
+   "price": 0.92,
+   "chance": 0.92,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.81,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874414",
+   "game": "LIB @ UNM",
+   "date": "2026-12-24T02:00Z",
+   "label": "Over 24.5 points (LIB @ UNM)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC23LIBUNM-25",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401921738",
+   "game": "IDHO @ ASU",
+   "date": "2026-12-24T01:00Z",
+   "label": "ASU to win (IDHO @ ASU)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401921738",
+   "team": "ASU",
+   "price": -4500,
+   "chance": 0.9535822401614531,
+   "ratingEdge": 13,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.22,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401920577",
+   "game": "SJU @ HALL",
+   "date": "2026-12-24T01:00Z",
+   "label": "SJU to win (SJU @ HALL)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401920577",
+   "team": "SJU",
+   "price": -349,
+   "chance": 0.746072321317483,
+   "ratingEdge": 34,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.87,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401911194",
+   "game": "SELA @ DAY",
+   "date": "2026-12-24T00:00Z",
+   "label": "SELA to win (SELA @ DAY)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401911194",
+   "team": "SELA",
+   "price": 1180,
+   "chance": 0.07588035951082953,
+   "ratingEdge": -75,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 128.0,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401920576",
+   "game": "MARQ @ BTLR",
+   "date": "2026-12-23T23:00Z",
+   "label": "BTLR to win (MARQ @ BTLR)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401920576",
+   "team": "BTLR",
+   "price": 283,
+   "chance": 0.2507370567327033,
+   "ratingEdge": -35,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 38.3,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401917589",
+   "game": "SCU @ ORST",
+   "date": "2026-12-23T23:00Z",
+   "label": "ORST to win (SCU @ ORST)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401917589",
+   "team": "ORST",
+   "price": -155,
+   "chance": 0.5808678500986193,
+   "ratingEdge": 34,
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.45,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401921738",
+   "game": "IDHO @ ASU",
+   "date": "2026-12-24T01:00Z",
+   "label": "Over 120.5 points (IDHO @ ASU)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23IDHOASU-121",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401920577",
+   "game": "SJU @ HALL",
+   "date": "2026-12-24T01:00Z",
+   "label": "Over 115.5 points (SJU @ HALL)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23SJUHALL-116",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401911194",
+   "game": "SELA @ DAY",
+   "date": "2026-12-24T00:00Z",
+   "label": "Over 117.5 points (SELA @ DAY)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23SELADAY-118",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401917589",
+   "game": "SCU @ ORST",
+   "date": "2026-12-23T23:00Z",
+   "label": "Over 142.5 points (SCU @ ORST)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23ORSTSCU-143",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Kamari",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873153",
+   "game": "SF @ KC",
+   "date": "2026-12-27T21:25Z",
+   "label": "KC to win (SF @ KC)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873153",
+   "team": "KC",
+   "price": 152,
+   "chance": 0.38075178224238493,
+   "ratingEdge": -22,
+   "bot": "Coach",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 25.2,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873152",
+   "game": "TEN @ LV",
+   "date": "2026-12-27T21:05Z",
+   "label": "LV to win (TEN @ LV)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873152",
+   "team": "LV",
+   "price": -154,
+   "chance": 0.5823742190069057,
+   "ratingEdge": 7,
+   "bot": "Coach",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873151",
+   "game": "NE @ NYJ",
+   "date": "2026-12-27T18:00Z",
+   "label": "NE to win (NE @ NYJ)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873151",
+   "team": "NE",
+   "price": 116,
+   "chance": 0.44471965773474437,
+   "ratingEdge": 14,
+   "bot": "Coach",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 21.6,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873144",
+   "game": "CAR @ PIT",
+   "date": "2026-12-27T18:00Z",
+   "label": "PIT to win (CAR @ PIT)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873144",
+   "team": "PIT",
+   "price": 132,
+   "chance": 0.4142931123770068,
+   "ratingEdge": -10,
+   "bot": "Coach",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 23.2,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873142",
+   "game": "BUF @ DEN",
+   "date": "2026-12-25T21:30Z",
+   "label": "DEN to win (BUF @ DEN)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873142",
+   "team": "DEN",
+   "price": 146,
+   "chance": 0.390291151501339,
+   "ratingEdge": -54,
+   "bot": "Coach",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 24.6,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873155",
+   "game": "NYG @ DET",
+   "date": "2026-12-29T01:15Z",
+   "label": "DET to win (NYG @ DET)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873155",
+   "team": "DET",
+   "price": -260,
+   "chance": 0.6939816388983339,
+   "ratingEdge": 63,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.85,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873148",
+   "game": "ARI @ NO",
+   "date": "2026-12-27T18:00Z",
+   "label": "NO to win (ARI @ NO)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873148",
+   "team": "NO",
+   "price": -274,
+   "chance": 0.7042309213127719,
+   "ratingEdge": 8,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.65,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873147",
+   "game": "WSH @ MIN",
+   "date": "2026-12-27T01:00Z",
+   "label": "MIN to win (WSH @ MIN)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873147",
+   "team": "MIN",
+   "price": -315,
+   "chance": 0.7293331159302137,
+   "ratingEdge": 17,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.17,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873145",
+   "game": "CIN @ IND",
+   "date": "2026-12-26T21:30Z",
+   "label": "CIN to win (CIN @ IND)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873145",
+   "team": "CIN",
+   "price": -331,
+   "chance": 0.7381165047363848,
+   "ratingEdge": 32,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.02,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_winner",
+   "key": "nfl_winner:401873140",
+   "game": "HOU @ PHI",
+   "date": "2026-12-25T01:15Z",
+   "label": "HOU to win (HOU @ PHI)",
+   "kind": "ml",
+   "sport": "nfl",
+   "gid": "401873140",
+   "team": "HOU",
+   "price": -358,
+   "chance": 0.7515541427533009,
+   "ratingEdge": 69,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.79,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:CARPIT",
+   "game": "CARPIT",
+   "date": "2026-12-27T18:00Z",
+   "label": "Bryce Young: 150+ passing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLPASSYDS-26DEC27CARPIT-CARBYOUNG9-150",
+   "price": 0.91,
+   "chance": 0.91,
+   "ours": 0.917,
+   "player": "Bryce Young",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.92,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:CININD",
+   "game": "CININD",
+   "date": "2026-12-26T21:30Z",
+   "label": "Anthony Richardson Sr.: 20+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC26CININD-INDARICHARDSON5-20",
+   "price": 0.9,
+   "chance": 0.9,
+   "ours": 0.613,
+   "player": "Anthony Richardson Sr.",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.03,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:LARSEA",
+   "game": "LARSEA",
+   "date": "2026-12-26T01:15Z",
+   "label": "Jaxon Smith-Njigba: 4+ receptions",
+   "kind": "kalshi",
+   "ticker": "KXNFLREC-26DEC25LARSEA-SEAJSMITHNJIGBA11-4",
+   "price": 0.91,
+   "chance": 0.91,
+   "ours": 0.927,
+   "player": "Jaxon Smith-Njigba",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.92,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:BUFDEN",
+   "game": "BUFDEN",
+   "date": "2026-12-25T21:30Z",
+   "label": "Pat Bryant: 2+ receptions",
+   "kind": "kalshi",
+   "ticker": "KXNFLREC-26DEC25BUFDEN-DENPBRYANT13-2",
+   "price": 0.96,
+   "chance": 0.96,
+   "ours": 0.853,
+   "player": "Pat Bryant",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nfl_props",
+   "key": "nfl_props:GBCHI",
+   "game": "GBCHI",
+   "date": "2026-12-25T18:00Z",
+   "label": "Kyle Monangai: 15+ rushing yards",
+   "kind": "kalshi",
+   "ticker": "KXNFLRSHYDS-26DEC25GBCHI-CHIKMONANGAI25-15",
+   "price": 0.94,
+   "chance": 0.94,
+   "ours": 0.854,
+   "player": "Kyle Monangai",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910181",
+   "game": "MIN @ MIL",
+   "date": "2026-12-24T01:00Z",
+   "label": "MIN to win (MIN @ MIL)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910181",
+   "team": "MIN",
+   "price": -517,
+   "chance": 0.8051051705566664,
+   "ratingEdge": 144,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.93,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910176",
+   "game": "SA @ BKN",
+   "date": "2026-12-24T00:30Z",
+   "label": "SA to win (SA @ BKN)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910176",
+   "team": "SA",
+   "price": -492,
+   "chance": 0.7985599760449701,
+   "ratingEdge": 132,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.03,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910175",
+   "game": "POR @ BOS",
+   "date": "2026-12-24T00:30Z",
+   "label": "BOS to win (POR @ BOS)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910175",
+   "team": "BOS",
+   "price": -463,
+   "chance": 0.7902024937209804,
+   "ratingEdge": 45,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.16,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910177",
+   "game": "CHI @ MIA",
+   "date": "2026-12-24T00:30Z",
+   "label": "MIA to win (CHI @ MIA)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910177",
+   "team": "MIA",
+   "price": -345,
+   "chance": 0.7445758236712202,
+   "ratingEdge": 45,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.9,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_winner",
+   "key": "nba_winner:401910174",
+   "game": "CLE @ WSH",
+   "date": "2026-12-24T00:00Z",
+   "label": "CLE to win (CLE @ WSH)",
+   "kind": "ml",
+   "sport": "nba",
+   "gid": "401910174",
+   "team": "CLE",
+   "price": -336,
+   "chance": 0.7403525488327775,
+   "ratingEdge": 52,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.98,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910176",
+   "game": "SA @ BKN",
+   "date": "2026-12-24T00:30Z",
+   "label": "Dylan Harper: 2+ assists (SA @ BKN)",
+   "kind": "kalshi",
+   "ticker": "KXNBAAST-26DEC23SASBKN-SASDHARPER2-2",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "assists",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910177",
+   "game": "CHI @ MIA",
+   "date": "2026-12-24T00:30Z",
+   "label": "Over 208.5 points (CHI @ MIA)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23CHIMIA-209",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910172",
+   "game": "DET @ ATL",
+   "date": "2026-12-24T00:00Z",
+   "label": "Over 191.5 points (DET @ ATL)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23DETATL-192",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910173",
+   "game": "CHA @ ORL",
+   "date": "2026-12-24T00:00Z",
+   "label": "Over 179.5 points (CHA @ ORL)",
+   "kind": "kalshi",
+   "ticker": "KXNBATOTAL-26DEC23CHAORL-180",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "nba_props",
+   "key": "nba_props:401910174",
+   "game": "CLE @ WSH",
+   "date": "2026-12-24T00:00Z",
+   "label": "Evan Mobley: 4+ rebounds (CLE @ WSH)",
+   "kind": "kalshi",
+   "ticker": "KXNBAREB-26DEC23CLEWAS-CLEEMOBLEY4-4",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "rebounds",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401923399",
+   "game": "OHIO @ NDSU",
+   "date": "2027-01-02T21:30Z",
+   "label": "NDSU to win (OHIO @ NDSU)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401923399",
+   "team": "NDSU",
+   "price": -395,
+   "chance": 0.7659021045164341,
+   "ratingEdge": 34,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.53,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874433",
+   "game": "MEM @ LT",
+   "date": "2027-01-02T20:30Z",
+   "label": "MEM to win (MEM @ LT)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874433",
+   "team": "MEM",
+   "price": -325,
+   "chance": 0.7335423197492164,
+   "ratingEdge": 22,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 13.08,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874342",
+   "game": "BYU @ UGA",
+   "date": "2027-01-01T21:00Z",
+   "label": "UGA to win (BYU @ UGA)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874342",
+   "team": "UGA",
+   "price": -900,
+   "chance": 0.863013698630137,
+   "ratingEdge": 50,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.11,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874320",
+   "game": "IOWA @ ND",
+   "date": "2027-01-01T17:00Z",
+   "label": "ND to win (IOWA @ ND)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874320",
+   "team": "ND",
+   "price": -380,
+   "chance": 0.7600000000000001,
+   "ratingEdge": 45,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.63,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_winner",
+   "key": "cfb_winner:401874424",
+   "game": "ECU @ SC",
+   "date": "2026-12-29T19:00Z",
+   "label": "SC to win (ECU @ SC)",
+   "kind": "ml",
+   "sport": "cfb",
+   "gid": "401874424",
+   "team": "SC",
+   "price": -650,
+   "chance": 0.8316498316498315,
+   "ratingEdge": 10,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 11.54,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874320",
+   "game": "IOWA @ ND",
+   "date": "2027-01-01T17:00Z",
+   "label": "Over 23.5 points (IOWA @ ND)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-27JAN01IOWAND-24",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874426",
+   "game": "HOU @ ORE",
+   "date": "2026-12-30T02:00Z",
+   "label": "Over 36.5 points (HOU @ ORE)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC29HOUORE-37",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874419",
+   "game": "ILL @ UNC",
+   "date": "2026-12-26T20:30Z",
+   "label": "Over 27.5 points (ILL @ UNC)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC26ILLUNC-28",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874418",
+   "game": "JMU @ PITT",
+   "date": "2026-12-26T19:00Z",
+   "label": "Over 31.5 points (JMU @ PITT)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC26JMUPITT-32",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cfb_extras",
+   "key": "cfb_extras:401874414",
+   "game": "LIB @ UNM",
+   "date": "2026-12-24T02:00Z",
+   "label": "Over 24.5 points (LIB @ UNM)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAFTOTAL-26DEC23LIBUNM-25",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401921738",
+   "game": "IDHO @ ASU",
+   "date": "2026-12-24T01:00Z",
+   "label": "ASU to win (IDHO @ ASU)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401921738",
+   "team": "ASU",
+   "price": -4500,
+   "chance": 0.9535822401614531,
+   "ratingEdge": 13,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.22,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401920577",
+   "game": "SJU @ HALL",
+   "date": "2026-12-24T01:00Z",
+   "label": "SJU to win (SJU @ HALL)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401920577",
+   "team": "SJU",
+   "price": -349,
+   "chance": 0.746072321317483,
+   "ratingEdge": 34,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.87,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401911194",
+   "game": "SELA @ DAY",
+   "date": "2026-12-24T00:00Z",
+   "label": "DAY to win (SELA @ DAY)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401911194",
+   "team": "DAY",
+   "price": -1960,
+   "chance": 0.9241196404891705,
+   "ratingEdge": 75,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.51,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401920576",
+   "game": "MARQ @ BTLR",
+   "date": "2026-12-23T23:00Z",
+   "label": "MARQ to win (MARQ @ BTLR)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401920576",
+   "team": "MARQ",
+   "price": -355,
+   "chance": 0.7492629432672967,
+   "ratingEdge": 35,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 12.82,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401917589",
+   "game": "SCU @ ORST",
+   "date": "2026-12-23T23:00Z",
+   "label": "ORST to win (SCU @ ORST)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401917589",
+   "team": "ORST",
+   "price": -155,
+   "chance": 0.5808678500986193,
+   "ratingEdge": 34,
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 16.45,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401920577",
+   "game": "SJU @ HALL",
+   "date": "2026-12-24T01:00Z",
+   "label": "Over 115.5 points (SJU @ HALL)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23SJUHALL-116",
+   "price": 0.96,
+   "chance": 0.96,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.39,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401921738",
+   "game": "IDHO @ ASU",
+   "date": "2026-12-24T01:00Z",
+   "label": "Arizona St. wins by over 3.5 points (IDHO @ ASU)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBSPREAD-26DEC23IDHOASU-ASU4",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "spread",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401911194",
+   "game": "SELA @ DAY",
+   "date": "2026-12-24T00:00Z",
+   "label": "Over 117.5 points (SELA @ DAY)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23SELADAY-118",
+   "price": 0.95,
+   "chance": 0.95,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.49,
+   "status": "open",
+   "payout": null
+  },
+  {
+   "cat": "cbb_extras",
+   "key": "cbb_extras:401917589",
+   "game": "SCU @ ORST",
+   "date": "2026-12-23T23:00Z",
+   "label": "Over 142.5 points (SCU @ ORST)",
+   "kind": "kalshi",
+   "ticker": "KXNCAAMBTOTAL-26DEC23ORSTSCU-143",
+   "price": 0.94,
+   "chance": 0.94,
+   "extra": "total",
+   "bot": "Arrington",
+   "round": "2026-12-21",
+   "placed": "2026-12-23T22:49:12.863466+00:00",
+   "stake": 10,
+   "toWin": 10.59,
+   "status": "open",
+   "payout": null
+  },
   {
    "cat": "nfl_winner",
    "key": "nfl_winner:401873136",
@@ -342,8 +3730,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 13.85,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 13.85
   },
   {
    "cat": "nfl_winner",
@@ -363,8 +3751,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 13.92,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -384,8 +3772,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 16.9,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.9
   },
   {
    "cat": "nfl_winner",
@@ -405,8 +3793,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 17.14,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -426,8 +3814,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 13.89,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 13.89
   },
   {
    "cat": "nfl_props",
@@ -446,8 +3834,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 38.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -466,8 +3854,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 39.56,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -486,8 +3874,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 59.03,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 59.03
   },
   {
    "cat": "nfl_props",
@@ -506,8 +3894,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 27.33,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -526,8 +3914,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 35.24,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -547,8 +3935,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 19.17,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -568,8 +3956,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.37,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.37
   },
   {
    "cat": "nba_winner",
@@ -589,8 +3977,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 18.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 18.0
   },
   {
    "cat": "nba_winner",
@@ -610,8 +3998,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 17.04,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -631,8 +4019,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 18.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_props",
@@ -650,8 +4038,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -669,8 +4057,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -688,8 +4076,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -707,8 +4095,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -726,8 +4114,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cfb_winner",
@@ -810,8 +4198,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 16.76,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.76
   },
   {
    "cat": "cfb_winner",
@@ -831,8 +4219,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.0
   },
   {
    "cat": "cfb_extras",
@@ -850,8 +4238,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 10.7,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.7
   },
   {
    "cat": "cfb_extras",
@@ -869,8 +4257,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.77,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.77
   },
   {
    "cat": "cfb_extras",
@@ -888,8 +4276,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cfb_extras",
@@ -907,8 +4295,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cbb_winner",
@@ -928,8 +4316,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.21,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.21
   },
   {
    "cat": "cbb_winner",
@@ -949,8 +4337,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 19.9,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -970,8 +4358,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 60.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 60.0
   },
   {
    "cat": "cbb_winner",
@@ -991,8 +4379,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 13.06,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 13.06
   },
   {
    "cat": "cbb_winner",
@@ -1012,8 +4400,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.71,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.71
   },
   {
    "cat": "cbb_extras",
@@ -1031,8 +4419,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "cbb_extras",
@@ -1050,8 +4438,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.81,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.81
   },
   {
    "cat": "cbb_extras",
@@ -1069,8 +4457,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_extras",
@@ -1088,8 +4476,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "cbb_extras",
@@ -1107,8 +4495,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nfl_winner",
@@ -1128,8 +4516,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.65,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.65
   },
   {
    "cat": "nfl_winner",
@@ -1149,8 +4537,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.26,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -1170,8 +4558,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.2,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -1191,8 +4579,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.0
   },
   {
    "cat": "nfl_winner",
@@ -1212,8 +4600,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.62,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -1232,8 +4620,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 11.64,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.64
   },
   {
    "cat": "nfl_props",
@@ -1252,8 +4640,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 11.64,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.64
   },
   {
    "cat": "nfl_props",
@@ -1272,8 +4660,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 11.64,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.64
   },
   {
    "cat": "nfl_props",
@@ -1292,8 +4680,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 11.64,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.64
   },
   {
    "cat": "nfl_props",
@@ -1312,8 +4700,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 11.64,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.64
   },
   {
    "cat": "nba_winner",
@@ -1333,8 +4721,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 15.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.59
   },
   {
    "cat": "nba_winner",
@@ -1354,8 +4742,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 15.08,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.08
   },
   {
    "cat": "nba_winner",
@@ -1375,8 +4763,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.37,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.37
   },
   {
    "cat": "cfb_winner",
@@ -1459,8 +4847,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.59
   },
   {
    "cat": "cfb_winner",
@@ -1480,8 +4868,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.05,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cfb_extras",
@@ -1499,8 +4887,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.77,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.77
   },
   {
    "cat": "cfb_extras",
@@ -1518,8 +4906,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cfb_extras",
@@ -1537,8 +4925,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cbb_winner",
@@ -1558,8 +4946,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.21,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -1579,8 +4967,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 14.55,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.55
   },
   {
    "cat": "cbb_winner",
@@ -1600,8 +4988,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.21,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.21
   },
   {
    "cat": "cbb_winner",
@@ -1621,8 +5009,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.61,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.61
   },
   {
    "cat": "cbb_winner",
@@ -1642,8 +5030,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.71,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.71
   },
   {
    "cat": "cbb_extras",
@@ -1661,8 +5049,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.52,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.52
   },
   {
    "cat": "cbb_extras",
@@ -1680,8 +5068,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 12.18,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_extras",
@@ -1699,8 +5087,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.52,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.52
   },
   {
    "cat": "cbb_extras",
@@ -1718,8 +5106,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.15,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.15
   },
   {
    "cat": "cbb_extras",
@@ -1737,8 +5125,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "nfl_winner",
@@ -1758,8 +5146,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 21.7,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -1779,8 +5167,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 25.9,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 25.9
   },
   {
    "cat": "nfl_winner",
@@ -1800,8 +5188,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 24.9,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 24.9
   },
   {
    "cat": "nfl_winner",
@@ -1821,8 +5209,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 22.7,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 22.7
   },
   {
    "cat": "nfl_winner",
@@ -1842,8 +5230,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 23.8,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -1862,8 +5250,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 16.21,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -1882,8 +5270,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 16.21,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.21
   },
   {
    "cat": "nfl_props",
@@ -1902,8 +5290,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 16.21,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.21
   },
   {
    "cat": "nfl_props",
@@ -1922,8 +5310,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 16.21,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.21
   },
   {
    "cat": "nfl_props",
@@ -1942,8 +5330,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 16.21,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -1963,8 +5351,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 29.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -1984,8 +5372,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 20.5,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -2005,8 +5393,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 21.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -2026,8 +5414,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 22.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 22.0
   },
   {
    "cat": "nba_winner",
@@ -2047,8 +5435,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 20.5,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 20.5
   },
   {
    "cat": "cfb_winner",
@@ -2131,8 +5519,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 22.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 22.0
   },
   {
    "cat": "cfb_winner",
@@ -2152,8 +5540,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 20.5,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -2173,8 +5561,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 25.8,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 25.8
   },
   {
    "cat": "cbb_winner",
@@ -2194,8 +5582,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 25.8,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -2215,8 +5603,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 27.7,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -2236,8 +5624,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 24.4,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -2257,8 +5645,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 36.2,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -2278,8 +5666,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 22.1,
-   "status": "open",
-   "payout": null
+   "status": "void",
+   "payout": 10
   },
   {
    "cat": "nfl_winner",
@@ -2299,8 +5687,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 15.26,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -2320,8 +5708,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 46.4,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -2341,8 +5729,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 17.35,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -2362,8 +5750,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.48,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.48
   },
   {
    "cat": "nfl_props",
@@ -2382,8 +5770,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 16.75,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -2402,8 +5790,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 20.1,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 20.1
   },
   {
    "cat": "nfl_props",
@@ -2422,8 +5810,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 62.92,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -2442,8 +5830,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 14.38,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -2462,8 +5850,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 29.83,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -2483,8 +5871,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 18.55,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -2504,8 +5892,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.37,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.37
   },
   {
    "cat": "nba_winner",
@@ -2525,8 +5913,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 18.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 18.0
   },
   {
    "cat": "nba_winner",
@@ -2546,8 +5934,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 21.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -2567,8 +5955,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 18.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_props",
@@ -2586,8 +5974,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nba_props",
@@ -2605,8 +5993,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "nba_props",
@@ -2624,8 +6012,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nba_props",
@@ -2643,8 +6031,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "nba_props",
@@ -2662,8 +6050,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cfb_winner",
@@ -2767,8 +6155,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 17.41,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 17.41
   },
   {
    "cat": "cfb_extras",
@@ -2786,8 +6174,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 10.7,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.7
   },
   {
    "cat": "cfb_extras",
@@ -2805,8 +6193,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.77,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.77
   },
   {
    "cat": "cfb_extras",
@@ -2824,8 +6212,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cfb_extras",
@@ -2843,8 +6231,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cbb_winner",
@@ -2864,8 +6252,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 12.61,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.61
   },
   {
    "cat": "cbb_winner",
@@ -2885,8 +6273,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 25.8,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 25.8
   },
   {
    "cat": "cbb_winner",
@@ -2906,8 +6294,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 25.8,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -2927,8 +6315,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 18.4,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 18.4
   },
   {
    "cat": "cbb_winner",
@@ -2948,8 +6336,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 89.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_extras",
@@ -2967,8 +6355,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "cbb_extras",
@@ -2986,8 +6374,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.81,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.81
   },
   {
    "cat": "cbb_extras",
@@ -3005,8 +6393,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.7,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.7
   },
   {
    "cat": "cbb_extras",
@@ -3024,8 +6412,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cbb_extras",
@@ -3043,8 +6431,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -3064,8 +6452,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 24.8,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -3085,8 +6473,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 79.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -3106,8 +6494,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 22.2,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -3127,8 +6515,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 24.9,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 24.9
   },
   {
    "cat": "nfl_winner",
@@ -3148,8 +6536,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 16.1,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.1
   },
   {
    "cat": "nfl_winner",
@@ -3169,8 +6557,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.77,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.77
   },
   {
    "cat": "nfl_winner",
@@ -3190,8 +6578,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.94,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.94
   },
   {
    "cat": "nfl_winner",
@@ -3211,8 +6599,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 12.12,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.12
   },
   {
    "cat": "nfl_winner",
@@ -3232,8 +6620,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.48,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.48
   },
   {
    "cat": "nfl_winner",
@@ -3253,8 +6641,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.67,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.67
   },
   {
    "cat": "nfl_props",
@@ -3273,8 +6661,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nfl_props",
@@ -3293,8 +6681,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nfl_props",
@@ -3313,8 +6701,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 10.29,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.29
   },
   {
    "cat": "nfl_props",
@@ -3333,8 +6721,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nfl_props",
@@ -3353,8 +6741,8 @@
    "placed": "2026-12-13T17:15:36.260952+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nba_winner",
@@ -3374,8 +6762,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 14.37,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.37
   },
   {
    "cat": "nba_winner",
@@ -3395,8 +6783,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 18.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 18.0
   },
   {
    "cat": "nba_winner",
@@ -3416,8 +6804,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 17.69,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 17.69
   },
   {
    "cat": "nba_winner",
@@ -3437,8 +6825,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 17.04,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -3458,8 +6846,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 18.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_props",
@@ -3477,8 +6865,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -3496,8 +6884,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -3515,8 +6903,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "nba_props",
@@ -3534,8 +6922,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -3553,8 +6941,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cfb_winner",
@@ -3595,8 +6983,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 12.35,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.35
   },
   {
    "cat": "cfb_winner",
@@ -3616,8 +7004,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.69,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.69
   },
   {
    "cat": "cfb_winner",
@@ -3637,8 +7025,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.82,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.82
   },
   {
    "cat": "cfb_winner",
@@ -3658,8 +7046,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 12.27,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.27
   },
   {
    "cat": "cfb_extras",
@@ -3677,8 +7065,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 10.7,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.7
   },
   {
    "cat": "cfb_extras",
@@ -3696,8 +7084,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.77,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.77
   },
   {
    "cat": "cfb_extras",
@@ -3715,8 +7103,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cfb_extras",
@@ -3734,8 +7122,8 @@
    "placed": "2026-12-13T17:25:07.102492+00:00",
    "stake": 10,
    "toWin": 11.91,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.91
   },
   {
    "cat": "cbb_winner",
@@ -3755,8 +7143,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.43,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.43
   },
   {
    "cat": "cbb_winner",
@@ -3776,8 +7164,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.81,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.81
   },
   {
    "cat": "cbb_winner",
@@ -3797,8 +7185,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.86,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.86
   },
   {
    "cat": "cbb_winner",
@@ -3818,8 +7206,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 11.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.0
   },
   {
    "cat": "cbb_winner",
@@ -3839,8 +7227,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.23,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.23
   },
   {
    "cat": "cbb_extras",
@@ -3858,8 +7246,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "cbb_extras",
@@ -3877,8 +7265,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "cbb_extras",
@@ -3896,8 +7284,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "cbb_extras",
@@ -3915,8 +7303,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_extras",
@@ -3934,8 +7322,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nfl_winner",
@@ -4760,8 +8148,8 @@
    "placed": "2026-12-06T01:26:56.564850+00:00",
    "stake": 10,
    "toWin": 15.41,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -6572,8 +9960,8 @@
    "placed": "2026-12-06T01:26:56.564850+00:00",
    "stake": 10,
    "toWin": 22.8,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -6593,8 +9981,8 @@
    "placed": "2026-12-06T01:26:56.564850+00:00",
    "stake": 10,
    "toWin": 23.8,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 23.8
   },
   {
    "cat": "nfl_winner",
@@ -6614,8 +10002,8 @@
    "placed": "2026-12-06T01:26:56.564850+00:00",
    "stake": 10,
    "toWin": 15.68,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.68
   },
   {
    "cat": "nfl_winner",
@@ -6635,8 +10023,8 @@
    "placed": "2026-12-06T01:26:56.564850+00:00",
    "stake": 10,
    "toWin": 19.09,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",

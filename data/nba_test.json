@@ -1,0 +1,576 @@
+{
+ "games": 9914,
+ "tried": 19,
+ "passed": 0,
+ "rules": [
+  {
+   "name": "on a 5-game win streak",
+   "against": true,
+   "fitRoi": 0.0997,
+   "n": 384,
+   "won": 0.3594,
+   "roi": -0.0369,
+   "z": -0.47,
+   "p": 0.6816,
+   "beatsRandom": 0.6,
+   "favoriteRoi": -0.0227,
+   "seasons": {
+    "2024": 0.0612,
+    "2025": -0.1273,
+    "2026": -0.1041,
+    "2027": 0.264
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "underdog our ratings like better",
+   "against": true,
+   "fitRoi": -0.0306,
+   "n": 509,
+   "won": 0.5855,
+   "roi": -0.0433,
+   "z": -1.19,
+   "p": 0.8836,
+   "beatsRandom": 0.476,
+   "favoriteRoi": -0.0583,
+   "seasons": {
+    "2024": 0.081,
+    "2025": 0.0184,
+    "2026": -0.2118,
+    "2027": -0.2687
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": true,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "home favorite",
+   "against": true,
+   "fitRoi": -0.0257,
+   "n": 2052,
+   "won": 0.3026,
+   "roi": -0.0473,
+   "z": -1.31,
+   "p": 0.9056,
+   "beatsRandom": 0.511,
+   "favoriteRoi": -0.0485,
+   "seasons": {
+    "2024": -0.0577,
+    "2025": -0.0543,
+    "2026": -0.0739,
+    "2027": 0.1446
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": true,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "team with fewer games in the last 4 days",
+   "against": false,
+   "fitRoi": -0.02,
+   "n": 36,
+   "won": 0.5278,
+   "roi": -0.0492,
+   "z": -0.27,
+   "p": 0.6079,
+   "beatsRandom": 0.493,
+   "favoriteRoi": -0.1472,
+   "seasons": {
+    "2024": -0.368,
+    "2025": -0.1056,
+    "2026": 0.3281,
+    "2027": -1.0
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": true,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "favorite of 60-70%",
+   "against": false,
+   "fitRoi": -0.0292,
+   "n": 913,
+   "won": 0.6396,
+   "roi": -0.0523,
+   "z": -2.22,
+   "p": 0.9867,
+   "beatsRandom": 0.341,
+   "favoriteRoi": -0.0523,
+   "seasons": {
+    "2024": -0.0558,
+    "2025": -0.0669,
+    "2026": -0.0309,
+    "2027": -0.0597
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "unlucky team (scores better than its record)",
+   "against": false,
+   "fitRoi": 0.0074,
+   "n": 908,
+   "won": 0.4626,
+   "roi": -0.0609,
+   "z": -1.48,
+   "p": 0.9309,
+   "beatsRandom": 0.517,
+   "favoriteRoi": -0.0446,
+   "seasons": {
+    "2024": -0.1024,
+    "2025": -0.0189,
+    "2026": -0.0047,
+    "2027": -0.166
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "host of a team on its 4th road game in a row",
+   "against": true,
+   "fitRoi": -0.0372,
+   "n": 520,
+   "won": 0.4385,
+   "roi": -0.0652,
+   "z": -1.07,
+   "p": 0.8581,
+   "beatsRandom": 0.59,
+   "favoriteRoi": 0.009,
+   "seasons": {
+    "2024": -0.1216,
+    "2025": -0.076,
+    "2026": 0.021,
+    "2027": -0.1257
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "lost the last meeting",
+   "against": false,
+   "fitRoi": 0.0097,
+   "n": 2437,
+   "won": 0.405,
+   "roi": -0.0716,
+   "z": -2.5,
+   "p": 0.9939,
+   "beatsRandom": 0.242,
+   "favoriteRoi": -0.0382,
+   "seasons": {
+    "2024": -0.0097,
+    "2025": -0.1781,
+    "2026": -0.0634,
+    "2027": 0.1885
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "Denver or Utah at home vs a tired team",
+   "against": false,
+   "fitRoi": 0.0283,
+   "n": 42,
+   "won": 0.5476,
+   "roi": -0.0747,
+   "z": -0.49,
+   "p": 0.6891,
+   "beatsRandom": 0.566,
+   "favoriteRoi": -0.0056,
+   "seasons": {
+    "2024": 0.0657,
+    "2025": 0.2364,
+    "2026": -0.4175,
+    "2027": -0.35
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "hotter last 10 games (4+)",
+   "against": true,
+   "fitRoi": -0.0295,
+   "n": 1730,
+   "won": 0.4555,
+   "roi": -0.0915,
+   "z": -2.99,
+   "p": 0.9986,
+   "beatsRandom": 0.073,
+   "favoriteRoi": -0.0451,
+   "seasons": {
+    "2024": -0.0488,
+    "2025": -0.1084,
+    "2026": -0.1052,
+    "2027": -0.1409
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "rested team vs team that played yesterday",
+   "against": true,
+   "fitRoi": -0.0158,
+   "n": 900,
+   "won": 0.4478,
+   "roi": -0.1015,
+   "z": -2.39,
+   "p": 0.9917,
+   "beatsRandom": 0.09,
+   "favoriteRoi": -0.0476,
+   "seasons": {
+    "2024": -0.075,
+    "2025": -0.246,
+    "2026": -0.0409,
+    "2027": 0.2184
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "better point difference (3+)",
+   "against": true,
+   "fitRoi": -0.0214,
+   "n": 2539,
+   "won": 0.2915,
+   "roi": -0.1024,
+   "z": -3.2,
+   "p": 0.9993,
+   "beatsRandom": 0.056,
+   "favoriteRoi": -0.033,
+   "seasons": {
+    "2024": -0.0978,
+    "2025": -0.0772,
+    "2026": -0.166,
+    "2027": 0.0324
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "bounce back after a 20-point loss",
+   "against": false,
+   "fitRoi": -0.0194,
+   "n": 643,
+   "won": 0.3826,
+   "roi": -0.1028,
+   "z": -1.8,
+   "p": 0.9644,
+   "beatsRandom": 0.192,
+   "favoriteRoi": -0.0049,
+   "seasons": {
+    "2024": -0.0877,
+    "2025": -0.1486,
+    "2026": -0.0512,
+    "2027": -0.2163
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "better point difference, schedule-adjusted (3+)",
+   "against": true,
+   "fitRoi": -0.0216,
+   "n": 2468,
+   "won": 0.2897,
+   "roi": -0.1036,
+   "z": -3.18,
+   "p": 0.9993,
+   "beatsRandom": 0.051,
+   "favoriteRoi": -0.0329,
+   "seasons": {
+    "2024": -0.1017,
+    "2025": -0.1007,
+    "2026": -0.1564,
+    "2027": 0.0851
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "home underdog",
+   "against": false,
+   "fitRoi": -0.0364,
+   "n": 1401,
+   "won": 0.3141,
+   "roi": -0.1124,
+   "z": -2.92,
+   "p": 0.9983,
+   "beatsRandom": 0.046,
+   "favoriteRoi": -0.0203,
+   "seasons": {
+    "2024": -0.1601,
+    "2025": -0.1271,
+    "2026": -0.0989,
+    "2027": 0.0674
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "home team in a near coin flip",
+   "against": false,
+   "fitRoi": -0.0361,
+   "n": 451,
+   "won": 0.459,
+   "roi": -0.1183,
+   "z": -2.61,
+   "p": 0.9955,
+   "beatsRandom": 0.045,
+   "favoriteRoi": -0.1062,
+   "seasons": {
+    "2024": -0.0782,
+    "2025": -0.264,
+    "2026": -0.0351,
+    "2027": -0.1
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "better team last season, first 10 games",
+   "against": true,
+   "fitRoi": 0.0253,
+   "n": 365,
+   "won": 0.3397,
+   "roi": -0.15,
+   "z": -2.26,
+   "p": 0.9882,
+   "beatsRandom": 0.165,
+   "favoriteRoi": -0.0378,
+   "seasons": {
+    "2024": -0.1239,
+    "2025": -0.0042,
+    "2026": -0.1483,
+    "2027": -0.321
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "all the stats together (model)",
+   "against": false,
+   "fitRoi": 0.1212,
+   "n": 519,
+   "won": 0.2004,
+   "roi": -0.157,
+   "z": -1.89,
+   "p": 0.9705,
+   "beatsRandom": 0.093,
+   "favoriteRoi": -0.0144,
+   "seasons": {
+    "2024": -0.0287,
+    "2025": -0.186,
+    "2026": -0.2363,
+    "2027": -0.5146
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  },
+  {
+   "name": "favorite of 80% or more",
+   "against": true,
+   "fitRoi": 0.0347,
+   "n": 735,
+   "won": 0.1374,
+   "roi": -0.1585,
+   "z": -1.99,
+   "p": 0.9769,
+   "beatsRandom": 0.094,
+   "favoriteRoi": -0.0377,
+   "seasons": {
+    "2024": -0.1379,
+    "2025": -0.2328,
+    "2026": -0.1457,
+    "2027": 0.1693
+   },
+   "bar": {
+    "made money": false,
+    "3 of 4 seasons": false,
+    "beats random": false,
+    "beats favorite": false,
+    "without best 5": false,
+    "luck-proof": false
+   },
+   "passed": false
+  }
+ ],
+ "parlays": [
+  {
+   "legs": 1,
+   "days": 1354,
+   "hit": 0.8323,
+   "priced": 0.821,
+   "back": 9.71,
+   "roi": -0.0287,
+   "se": 0.0122
+  },
+  {
+   "legs": 2,
+   "days": 1314,
+   "hit": 0.6446,
+   "priced": 0.6327,
+   "back": 9.34,
+   "roi": -0.0655,
+   "se": 0.0202
+  },
+  {
+   "legs": 3,
+   "days": 1252,
+   "hit": 0.4888,
+   "priced": 0.4671,
+   "back": 9.24,
+   "roi": -0.0761,
+   "se": 0.0288
+  },
+  {
+   "legs": 4,
+   "days": 1169,
+   "hit": 0.3524,
+   "priced": 0.3319,
+   "back": 8.88,
+   "roi": -0.1123,
+   "se": 0.0387
+  },
+  {
+   "legs": 6,
+   "days": 958,
+   "hit": 0.1608,
+   "priced": 0.1544,
+   "back": 8.23,
+   "roi": -0.1771,
+   "se": 0.0712
+  },
+  {
+   "legs": 8,
+   "days": 671,
+   "hit": 0.07,
+   "priced": 0.067,
+   "back": 7.38,
+   "roi": -0.2621,
+   "se": 0.1204
+  }
+ ]
+}

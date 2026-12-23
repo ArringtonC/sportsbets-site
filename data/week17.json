@@ -14,7 +14,7 @@
    "broadcast": [
     "Prime Video"
    ],
-   "tickets": "Tickets as low as $230",
+   "tickets": "Tickets as low as $199",
    "neutral": false,
    "home": {
     "abbr": "CIN",
@@ -22,7 +22,7 @@
     "full": "Cincinnati Bengals",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
     "color": "#fb4f14",
-    "record": "9-4"
+    "record": "9-5"
    },
    "away": {
     "abbr": "BAL",
@@ -30,57 +30,61 @@
     "full": "Baltimore Ravens",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
     "color": "#29126f",
-    "record": "4-9"
+    "record": "4-9-1"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
+   "spread": -7.0,
+   "spreadDetails": "CIN -7",
+   "total": 50.5,
+   "mlHome": -330,
+   "mlAway": 266,
+   "provider": "DraftKings"
   },
   {
-   "id": "401873157",
-   "date": "2027-01-03T05:00Z",
-   "name": "Denver Broncos at New England Patriots",
-   "note": "Flex Game: 1/2 or 1/3",
-   "venue": "Gillette Stadium",
-   "city": "Foxborough, MA",
-   "broadcast": [],
-   "tickets": "Tickets as low as $117",
+   "id": "401873160",
+   "date": "2027-01-02T21:30Z",
+   "name": "Washington Commanders at Jacksonville Jaguars",
+   "note": null,
+   "venue": "EverBank Stadium",
+   "city": "Jacksonville, FL",
+   "broadcast": [
+    "NBC"
+   ],
+   "tickets": "Tickets as low as $172",
    "neutral": false,
    "home": {
-    "abbr": "NE",
-    "name": "Patriots",
-    "full": "New England Patriots",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
-    "color": "#002a5c",
-    "record": "7-6"
+    "abbr": "JAX",
+    "name": "Jaguars",
+    "full": "Jacksonville Jaguars",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+    "color": "#007487",
+    "record": "10-4"
    },
    "away": {
-    "abbr": "DEN",
-    "name": "Broncos",
-    "full": "Denver Broncos",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-    "color": "#0a2343",
-    "record": "10-3"
+    "abbr": "WSH",
+    "name": "Commanders",
+    "full": "Washington Commanders",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+    "color": "#5a1414",
+    "record": "6-7-1"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -7.5,
+   "spreadDetails": "JAX -7.5",
+   "total": 46.5,
+   "mlHome": -435,
+   "mlAway": 340,
    "provider": null
   },
   {
    "id": "401873158",
-   "date": "2027-01-03T05:00Z",
+   "date": "2027-01-03T01:00Z",
    "name": "Kansas City Chiefs at Los Angeles Chargers",
-   "note": "Flex Game: 1/2 or 1/3",
+   "note": null,
    "venue": "SoFi Stadium",
    "city": "Inglewood, CA",
-   "broadcast": [],
-   "tickets": "Tickets as low as $31",
+   "broadcast": [
+    "Peacock"
+   ],
+   "tickets": "Tickets as low as $35",
    "neutral": false,
    "home": {
     "abbr": "LAC",
@@ -96,79 +100,13 @@
     "full": "Kansas City Chiefs",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
     "color": "#e31837",
-    "record": "9-4"
+    "record": "9-5"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401873159",
-   "date": "2027-01-03T05:00Z",
-   "name": "Los Angeles Rams at Tampa Bay Buccaneers",
-   "note": "Flex Game: 1/2 or 1/3",
-   "venue": "Raymond James Stadium",
-   "city": "Tampa, FL",
-   "broadcast": [],
-   "tickets": "Tickets as low as $67",
-   "neutral": false,
-   "home": {
-    "abbr": "TB",
-    "name": "Buccaneers",
-    "full": "Tampa Bay Buccaneers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-    "color": "#bd1c36",
-    "record": "5-8"
-   },
-   "away": {
-    "abbr": "LAR",
-    "name": "Rams",
-    "full": "Los Angeles Rams",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-    "color": "#003594",
-    "record": "7-6"
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401873160",
-   "date": "2027-01-03T05:00Z",
-   "name": "Washington Commanders at Jacksonville Jaguars",
-   "note": "Flex Game: 1/2 or 1/3",
-   "venue": "EverBank Stadium",
-   "city": "Jacksonville, FL",
-   "broadcast": [],
-   "tickets": "Tickets as low as $151",
-   "neutral": false,
-   "home": {
-    "abbr": "JAX",
-    "name": "Jaguars",
-    "full": "Jacksonville Jaguars",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-    "color": "#007487",
-    "record": "9-4"
-   },
-   "away": {
-    "abbr": "WSH",
-    "name": "Commanders",
-    "full": "Washington Commanders",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-    "color": "#5a1414",
-    "record": "6-6-1"
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": 7.5,
+   "spreadDetails": "KC -7.5",
+   "total": 45.5,
+   "mlHome": 343,
+   "mlAway": -440,
    "provider": null
   },
   {
@@ -181,7 +119,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $58",
+   "tickets": "Tickets as low as $54",
    "neutral": false,
    "home": {
     "abbr": "ATL",
@@ -189,7 +127,7 @@
     "full": "Atlanta Falcons",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
     "color": "#a71930",
-    "record": "3-10"
+    "record": "4-10"
    },
    "away": {
     "abbr": "NO",
@@ -197,13 +135,13 @@
     "full": "New Orleans Saints",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
     "color": "#d3bc8d",
-    "record": "3-10"
+    "record": "4-10"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -1.5,
+   "spreadDetails": "ATL -1.5",
+   "total": 45.5,
+   "mlHome": -119,
+   "mlAway": 101,
    "provider": null
   },
   {
@@ -216,7 +154,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $47",
+   "tickets": "Tickets as low as $48",
    "neutral": false,
    "home": {
     "abbr": "CLE",
@@ -224,7 +162,7 @@
     "full": "Cleveland Browns",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
     "color": "#472a08",
-    "record": "8-5"
+    "record": "8-6"
    },
    "away": {
     "abbr": "IND",
@@ -232,13 +170,13 @@
     "full": "Indianapolis Colts",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
     "color": "#003b75",
-    "record": "4-9"
+    "record": "4-10"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -6.0,
+   "spreadDetails": "CLE -6",
+   "total": 40.5,
+   "mlHome": -248,
+   "mlAway": 205,
    "provider": null
   },
   {
@@ -251,7 +189,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $28",
+   "tickets": "Tickets as low as $29",
    "neutral": false,
    "home": {
     "abbr": "DAL",
@@ -259,7 +197,7 @@
     "full": "Dallas Cowboys",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
     "color": "#002a5c",
-    "record": "5-8"
+    "record": "5-9"
    },
    "away": {
     "abbr": "NYG",
@@ -267,13 +205,13 @@
     "full": "New York Giants",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
     "color": "#003c7f",
-    "record": "7-5-1"
+    "record": "8-5-1"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -2.5,
+   "spreadDetails": "DAL -2.5",
+   "total": 52.5,
+   "mlHome": -143,
+   "mlAway": 121,
    "provider": null
   },
   {
@@ -286,7 +224,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $113",
+   "tickets": "Tickets as low as $106",
    "neutral": false,
    "home": {
     "abbr": "TEN",
@@ -294,7 +232,7 @@
     "full": "Tennessee Titans",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
     "color": "#4495d2",
-    "record": "2-11"
+    "record": "3-11"
    },
    "away": {
     "abbr": "PIT",
@@ -302,13 +240,13 @@
     "full": "Pittsburgh Steelers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
     "color": "#000000",
-    "record": "8-5"
+    "record": "8-5-1"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": 2.5,
+   "spreadDetails": "PIT -2.5",
+   "total": 41.5,
+   "mlHome": 115,
+   "mlAway": -136,
    "provider": null
   },
   {
@@ -321,7 +259,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $141",
+   "tickets": "Tickets as low as $144",
    "neutral": false,
    "home": {
     "abbr": "MIA",
@@ -329,7 +267,7 @@
     "full": "Miami Dolphins",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
     "color": "#008e97",
-    "record": "1-12"
+    "record": "1-13"
    },
    "away": {
     "abbr": "BUF",
@@ -337,13 +275,13 @@
     "full": "Buffalo Bills",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
     "color": "#00338d",
-    "record": "11-2"
+    "record": "12-2"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": 15.5,
+   "spreadDetails": "BUF -15.5",
+   "total": 46.5,
+   "mlHome": 900,
+   "mlAway": -1600,
    "provider": null
   },
   {
@@ -356,7 +294,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $72",
+   "tickets": "Tickets as low as $64",
    "neutral": false,
    "home": {
     "abbr": "NYJ",
@@ -364,7 +302,7 @@
     "full": "New York Jets",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
     "color": "#115740",
-    "record": "4-9"
+    "record": "5-9"
    },
    "away": {
     "abbr": "MIN",
@@ -372,13 +310,48 @@
     "full": "Minnesota Vikings",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
     "color": "#4f2683",
-    "record": "10-3"
+    "record": "10-4"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": 3.5,
+   "spreadDetails": "MIN -3.5",
+   "total": 42.5,
+   "mlHome": 168,
+   "mlAway": -201,
+   "provider": null
+  },
+  {
+   "id": "401873159",
+   "date": "2027-01-03T18:00Z",
+   "name": "Los Angeles Rams at Tampa Bay Buccaneers",
+   "note": null,
+   "venue": "Raymond James Stadium",
+   "city": "Tampa, FL",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": "Tickets as low as $51",
+   "neutral": false,
+   "home": {
+    "abbr": "TB",
+    "name": "Buccaneers",
+    "full": "Tampa Bay Buccaneers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+    "color": "#bd1c36",
+    "record": "5-9"
+   },
+   "away": {
+    "abbr": "LAR",
+    "name": "Rams",
+    "full": "Los Angeles Rams",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+    "color": "#003594",
+    "record": "8-6"
+   },
+   "spread": 4.5,
+   "spreadDetails": "LAR -4.5",
+   "total": 42.5,
+   "mlHome": 171,
+   "mlAway": -205,
    "provider": null
   },
   {
@@ -389,9 +362,9 @@
    "venue": "Bank of America Stadium",
    "city": "Charlotte, NC",
    "broadcast": [
-    "Fox"
+    "CBS"
    ],
-   "tickets": "Tickets as low as $73",
+   "tickets": "Tickets as low as $101",
    "neutral": false,
    "home": {
     "abbr": "CAR",
@@ -399,7 +372,7 @@
     "full": "Carolina Panthers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
     "color": "#0085ca",
-    "record": "7-6"
+    "record": "8-6"
    },
    "away": {
     "abbr": "SEA",
@@ -407,13 +380,13 @@
     "full": "Seattle Seahawks",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
     "color": "#002a5c",
-    "record": "8-5"
+    "record": "9-5"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": 3.5,
+   "spreadDetails": "SEA -3.5",
+   "total": 46.5,
+   "mlHome": 161,
+   "mlAway": -192,
    "provider": null
   },
   {
@@ -426,7 +399,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $94",
+   "tickets": "Tickets as low as $97",
    "neutral": false,
    "home": {
     "abbr": "ARI",
@@ -434,7 +407,7 @@
     "full": "Arizona Cardinals",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
     "color": "#a40227",
-    "record": "4-9"
+    "record": "4-10"
    },
    "away": {
     "abbr": "LV",
@@ -442,13 +415,13 @@
     "full": "Las Vegas Raiders",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
     "color": "#000000",
-    "record": "5-8"
+    "record": "5-9"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": 3.0,
+   "spreadDetails": "LV -3",
+   "total": 45.5,
+   "mlHome": 138,
+   "mlAway": -164,
    "provider": null
   },
   {
@@ -469,7 +442,7 @@
     "full": "Chicago Bears",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
     "color": "#0b1c3a",
-    "record": "11-2"
+    "record": "11-3"
    },
    "away": {
     "abbr": "DET",
@@ -477,26 +450,26 @@
     "full": "Detroit Lions",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
     "color": "#0076b6",
-    "record": "10-3"
+    "record": "11-3"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -3.5,
+   "spreadDetails": "CHI -3.5",
+   "total": 52.5,
+   "mlHome": -181,
+   "mlAway": 152,
    "provider": null
   },
   {
    "id": "401873170",
-   "date": "2027-01-04T01:20Z",
+   "date": "2027-01-03T21:25Z",
    "name": "Philadelphia Eagles at San Francisco 49ers",
    "note": null,
    "venue": "Levi's Stadium",
    "city": "Santa Clara, CA",
    "broadcast": [
-    "NBC"
+    "Fox"
    ],
-   "tickets": "Tickets as low as $227",
+   "tickets": "Tickets as low as $235",
    "neutral": false,
    "home": {
     "abbr": "SF",
@@ -512,13 +485,48 @@
     "full": "Philadelphia Eagles",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
     "color": "#06424d",
-    "record": "4-9"
+    "record": "4-10"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -16.5,
+   "spreadDetails": "SF -16.5",
+   "total": 46.5,
+   "mlHome": -1520,
+   "mlAway": 880,
+   "provider": null
+  },
+  {
+   "id": "401873157",
+   "date": "2027-01-04T01:20Z",
+   "name": "Denver Broncos at New England Patriots",
+   "note": null,
+   "venue": "Gillette Stadium",
+   "city": "Foxborough, MA",
+   "broadcast": [
+    "NBC"
+   ],
+   "tickets": "Tickets as low as $159",
+   "neutral": false,
+   "home": {
+    "abbr": "NE",
+    "name": "Patriots",
+    "full": "New England Patriots",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+    "color": "#002a5c",
+    "record": "8-6"
+   },
+   "away": {
+    "abbr": "DEN",
+    "name": "Broncos",
+    "full": "Denver Broncos",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+    "color": "#0a2343",
+    "record": "11-3"
+   },
+   "spread": 3.5,
+   "spreadDetails": "DEN -3.5",
+   "total": 39.5,
+   "mlHome": 144,
+   "mlAway": -171,
    "provider": null
   },
   {
@@ -531,7 +539,7 @@
    "broadcast": [
     "ESPN"
    ],
-   "tickets": "Tickets as low as $98",
+   "tickets": "Tickets as low as $73",
    "neutral": false,
    "home": {
     "abbr": "GB",
@@ -539,7 +547,7 @@
     "full": "Green Bay Packers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
     "color": "#204e32",
-    "record": "7-6"
+    "record": "8-6"
    },
    "away": {
     "abbr": "HOU",
@@ -547,13 +555,13 @@
     "full": "Houston Texans",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
     "color": "#021018",
-    "record": "5-8"
+    "record": "5-9"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -4.5,
+   "spreadDetails": "GB -4.5",
+   "total": 46.5,
+   "mlHome": -217,
+   "mlAway": 181,
    "provider": null
   }
  ]
