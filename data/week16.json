@@ -5,146 +5,6 @@
  "detail": "Dec 23-29",
  "games": [
   {
-   "id": "401873140",
-   "date": "2026-12-25T01:15Z",
-   "name": "Houston Texans at Philadelphia Eagles",
-   "note": null,
-   "venue": "Lincoln Financial Field",
-   "city": "Philadelphia, PA",
-   "broadcast": [
-    "Prime Video"
-   ],
-   "tickets": "Tickets as low as $16",
-   "neutral": false,
-   "home": {
-    "abbr": "PHI",
-    "name": "Eagles",
-    "full": "Philadelphia Eagles",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-    "color": "#06424d",
-    "record": "4-10"
-   },
-   "away": {
-    "abbr": "HOU",
-    "name": "Texans",
-    "full": "Houston Texans",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-    "color": "#021018",
-    "record": "5-9"
-   },
-   "spread": 7.0,
-   "spreadDetails": "HOU -7",
-   "total": 35.5,
-   "mlHome": 287,
-   "mlAway": -359,
-   "provider": "DraftKings"
-  },
-  {
-   "id": "401873141",
-   "date": "2026-12-25T18:00Z",
-   "name": "Green Bay Packers at Chicago Bears",
-   "note": null,
-   "venue": "Soldier Field",
-   "city": "Chicago, IL",
-   "broadcast": [
-    "Netflix"
-   ],
-   "tickets": "Tickets as low as $488",
-   "neutral": false,
-   "home": {
-    "abbr": "CHI",
-    "name": "Bears",
-    "full": "Chicago Bears",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-    "color": "#0b1c3a",
-    "record": "11-3"
-   },
-   "away": {
-    "abbr": "GB",
-    "name": "Packers",
-    "full": "Green Bay Packers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-    "color": "#204e32",
-    "record": "8-6"
-   },
-   "spread": -3.5,
-   "spreadDetails": "CHI -3.5",
-   "total": 48.5,
-   "mlHome": -176,
-   "mlAway": 148,
-   "provider": null
-  },
-  {
-   "id": "401873142",
-   "date": "2026-12-25T21:30Z",
-   "name": "Buffalo Bills at Denver Broncos",
-   "note": null,
-   "venue": "Empower Field at Mile High",
-   "city": "Denver, CO",
-   "broadcast": [
-    "Netflix"
-   ],
-   "tickets": "Tickets as low as $316",
-   "neutral": false,
-   "home": {
-    "abbr": "DEN",
-    "name": "Broncos",
-    "full": "Denver Broncos",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-    "color": "#0a2343",
-    "record": "11-3"
-   },
-   "away": {
-    "abbr": "BUF",
-    "name": "Bills",
-    "full": "Buffalo Bills",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-    "color": "#00338d",
-    "record": "12-2"
-   },
-   "spread": 3.0,
-   "spreadDetails": "BUF -3",
-   "total": 52.5,
-   "mlHome": 146,
-   "mlAway": -174,
-   "provider": null
-  },
-  {
-   "id": "401873143",
-   "date": "2026-12-26T01:15Z",
-   "name": "Los Angeles Rams at Seattle Seahawks",
-   "note": null,
-   "venue": "Lumen Field",
-   "city": "Seattle, WA",
-   "broadcast": [
-    "Fox"
-   ],
-   "tickets": "Tickets as low as $231",
-   "neutral": false,
-   "home": {
-    "abbr": "SEA",
-    "name": "Seahawks",
-    "full": "Seattle Seahawks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-    "color": "#002a5c",
-    "record": "9-5"
-   },
-   "away": {
-    "abbr": "LAR",
-    "name": "Rams",
-    "full": "Los Angeles Rams",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-    "color": "#003594",
-    "record": "8-6"
-   },
-   "spread": -3.5,
-   "spreadDetails": "SEA -3.5",
-   "total": 40.5,
-   "mlHome": -195,
-   "mlAway": 163,
-   "provider": null
-  },
-  {
    "id": "401873145",
    "date": "2026-12-26T21:30Z",
    "name": "Cincinnati Bengals at Indianapolis Colts",
@@ -154,7 +14,7 @@
    "broadcast": [
     "NFL Net"
    ],
-   "tickets": "Tickets as low as $174",
+   "tickets": "Tickets as low as $235",
    "neutral": false,
    "home": {
     "abbr": "IND",
@@ -172,12 +32,12 @@
     "color": "#fb4f14",
     "record": "9-5"
    },
-   "spread": 7.0,
-   "spreadDetails": "CIN -7",
+   "spread": 9.5,
+   "spreadDetails": "CIN -9.5",
    "total": 53.5,
-   "mlHome": 271,
-   "mlAway": -336,
-   "provider": null
+   "mlHome": 367,
+   "mlAway": -474,
+   "provider": "DraftKings"
   },
   {
    "id": "401873147",
@@ -189,7 +49,7 @@
    "broadcast": [
     "NFL Net"
    ],
-   "tickets": "Tickets as low as $102",
+   "tickets": "Tickets as low as $180",
    "neutral": false,
    "home": {
     "abbr": "MIN",
@@ -209,9 +69,149 @@
    },
    "spread": -7.0,
    "spreadDetails": "MIN -7",
-   "total": 42.5,
-   "mlHome": -315,
-   "mlAway": 255,
+   "total": 41.5,
+   "mlHome": -330,
+   "mlAway": 266,
+   "provider": null
+  },
+  {
+   "id": "401873140",
+   "date": "2026-12-25T01:15Z",
+   "name": "Houston Texans at Philadelphia Eagles",
+   "note": null,
+   "venue": "Lincoln Financial Field",
+   "city": "Philadelphia, PA",
+   "broadcast": [
+    "Prime Video"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "PHI",
+    "name": "Eagles",
+    "full": "Philadelphia Eagles",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+    "color": "#06424d",
+    "record": "4-11"
+   },
+   "away": {
+    "abbr": "HOU",
+    "name": "Texans",
+    "full": "Houston Texans",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+    "color": "#021018",
+    "record": "6-9"
+   },
+   "spread": 7.0,
+   "spreadDetails": "HOU -7",
+   "total": 35.5,
+   "mlHome": 287,
+   "mlAway": -359,
+   "provider": "DraftKings"
+  },
+  {
+   "id": "401873141",
+   "date": "2026-12-25T18:00Z",
+   "name": "Green Bay Packers at Chicago Bears",
+   "note": null,
+   "venue": "Soldier Field",
+   "city": "Chicago, IL",
+   "broadcast": [
+    "Netflix"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "CHI",
+    "name": "Bears",
+    "full": "Chicago Bears",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+    "color": "#0b1c3a",
+    "record": "12-3"
+   },
+   "away": {
+    "abbr": "GB",
+    "name": "Packers",
+    "full": "Green Bay Packers",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+    "color": "#204e32",
+    "record": "8-7"
+   },
+   "spread": -3.5,
+   "spreadDetails": "CHI -3.5",
+   "total": 48.5,
+   "mlHome": -176,
+   "mlAway": 148,
+   "provider": null
+  },
+  {
+   "id": "401873142",
+   "date": "2026-12-25T21:30Z",
+   "name": "Buffalo Bills at Denver Broncos",
+   "note": null,
+   "venue": "Empower Field at Mile High",
+   "city": "Denver, CO",
+   "broadcast": [
+    "Netflix"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "DEN",
+    "name": "Broncos",
+    "full": "Denver Broncos",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+    "color": "#0a2343",
+    "record": "11-4"
+   },
+   "away": {
+    "abbr": "BUF",
+    "name": "Bills",
+    "full": "Buffalo Bills",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+    "color": "#00338d",
+    "record": "13-2"
+   },
+   "spread": 3.0,
+   "spreadDetails": "BUF -3",
+   "total": 52.5,
+   "mlHome": 146,
+   "mlAway": -174,
+   "provider": null
+  },
+  {
+   "id": "401873143",
+   "date": "2026-12-26T01:15Z",
+   "name": "Los Angeles Rams at Seattle Seahawks",
+   "note": null,
+   "venue": "Lumen Field",
+   "city": "Seattle, WA",
+   "broadcast": [
+    "Fox"
+   ],
+   "tickets": null,
+   "neutral": false,
+   "home": {
+    "abbr": "SEA",
+    "name": "Seahawks",
+    "full": "Seattle Seahawks",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+    "color": "#002a5c",
+    "record": "10-5"
+   },
+   "away": {
+    "abbr": "LAR",
+    "name": "Rams",
+    "full": "Los Angeles Rams",
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+    "color": "#003594",
+    "record": "8-7"
+   },
+   "spread": -3.5,
+   "spreadDetails": "SEA -3.5",
+   "total": 40.5,
+   "mlHome": -195,
+   "mlAway": 163,
    "provider": null
   },
   {
@@ -224,7 +224,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $27",
+   "tickets": "Tickets as low as $25",
    "neutral": false,
    "home": {
     "abbr": "ATL",
@@ -242,11 +242,11 @@
     "color": "#bd1c36",
     "record": "5-9"
    },
-   "spread": 3.0,
-   "spreadDetails": "TB -3",
-   "total": 42.5,
-   "mlHome": 128,
-   "mlAway": -151,
+   "spread": 3.5,
+   "spreadDetails": "TB -3.5",
+   "total": 41.5,
+   "mlHome": 144,
+   "mlAway": -172,
    "provider": null
   },
   {
@@ -259,7 +259,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $53",
+   "tickets": "Tickets as low as $44",
    "neutral": false,
    "home": {
     "abbr": "MIA",
@@ -279,7 +279,7 @@
    },
    "spread": 4.5,
    "spreadDetails": "LAC -4.5",
-   "total": 41.5,
+   "total": 42.5,
    "mlHome": 174,
    "mlAway": -208,
    "provider": null
@@ -294,7 +294,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $21",
+   "tickets": "Tickets as low as $24",
    "neutral": false,
    "home": {
     "abbr": "NO",
@@ -312,10 +312,10 @@
     "color": "#a40227",
     "record": "4-10"
    },
-   "spread": -6.0,
-   "spreadDetails": "NO -6",
-   "total": 44.5,
-   "mlHome": -273,
+   "spread": -6.5,
+   "spreadDetails": "NO -6.5",
+   "total": 45.5,
+   "mlHome": -274,
    "mlAway": 224,
    "provider": null
   },
@@ -329,7 +329,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $64",
+   "tickets": "Tickets as low as $80",
    "neutral": false,
    "home": {
     "abbr": "NYJ",
@@ -350,8 +350,8 @@
    "spread": -2.5,
    "spreadDetails": "NYJ -2.5",
    "total": 40.5,
-   "mlHome": -141,
-   "mlAway": 119,
+   "mlHome": -138,
+   "mlAway": 117,
    "provider": null
   },
   {
@@ -364,7 +364,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $63",
+   "tickets": "Tickets as low as $68",
    "neutral": false,
    "home": {
     "abbr": "PIT",
@@ -385,8 +385,8 @@
    "spread": 3.0,
    "spreadDetails": "CAR -3",
    "total": 42.5,
-   "mlHome": 132,
-   "mlAway": -157,
+   "mlHome": 129,
+   "mlAway": -153,
    "provider": null
   },
   {
@@ -420,8 +420,8 @@
    "spread": -3.0,
    "spreadDetails": "BAL -3",
    "total": 41.5,
-   "mlHome": -155,
-   "mlAway": 131,
+   "mlHome": -157,
+   "mlAway": 133,
    "provider": null
   },
   {
@@ -434,7 +434,7 @@
    "broadcast": [
     "Fox"
    ],
-   "tickets": "Tickets as low as $116",
+   "tickets": "Tickets as low as $115",
    "neutral": false,
    "home": {
     "abbr": "LV",
@@ -455,8 +455,8 @@
    "spread": -3.0,
    "spreadDetails": "LV -3",
    "total": 51.5,
-   "mlHome": -153,
-   "mlAway": 130,
+   "mlHome": -156,
+   "mlAway": 132,
    "provider": null
   },
   {
@@ -469,7 +469,7 @@
    "broadcast": [
     "CBS"
    ],
-   "tickets": "Tickets as low as $303",
+   "tickets": "Tickets as low as $238",
    "neutral": false,
    "home": {
     "abbr": "KC",
@@ -487,11 +487,11 @@
     "color": "#aa0000",
     "record": "13-1"
    },
-   "spread": 3.0,
-   "spreadDetails": "SF -3",
+   "spread": 2.5,
+   "spreadDetails": "SF -2.5",
    "total": 46.5,
-   "mlHome": 152,
-   "mlAway": -182,
+   "mlHome": 130,
+   "mlAway": -154,
    "provider": null
   },
   {
@@ -504,7 +504,7 @@
    "broadcast": [
     "NBC"
    ],
-   "tickets": "Tickets as low as $27",
+   "tickets": "Tickets as low as $23",
    "neutral": false,
    "home": {
     "abbr": "DAL",
@@ -524,9 +524,9 @@
    },
    "spread": 3.5,
    "spreadDetails": "JAX -3.5",
-   "total": 54.5,
-   "mlHome": 171,
-   "mlAway": -205,
+   "total": 55.5,
+   "mlHome": 176,
+   "mlAway": -211,
    "provider": null
   },
   {
@@ -540,7 +540,7 @@
     "ESPN",
     "ABC"
    ],
-   "tickets": "Tickets as low as $363",
+   "tickets": "Tickets as low as $373",
    "neutral": false,
    "home": {
     "abbr": "DET",
@@ -558,11 +558,11 @@
     "color": "#003c7f",
     "record": "8-5-1"
    },
-   "spread": -5.5,
-   "spreadDetails": "DET -5.5",
+   "spread": -6.0,
+   "spreadDetails": "DET -6",
    "total": 50.5,
-   "mlHome": -260,
-   "mlAway": 214,
+   "mlHome": -272,
+   "mlAway": 223,
    "provider": null
   }
  ]

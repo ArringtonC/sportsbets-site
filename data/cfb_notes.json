@@ -1,12 +1,86 @@
 {
- "_about": "Hand-written injury notes from news checks (ESPN has no college injury feed). Key = team name as the site shows it. Update before each Saturday.",
- "asOf": "2026-10-31",
+ "_about": "Hand-written injury and opt-out notes from news checks (ESPN has no college injury feed). Key = team name as the site shows it. The page hides notes more than 7 days old.",
+ "asOf": "2026-12-26",
+ "sources": [
+  "https://www.covers.com/ncaaf/bowl-game-opt-out-tracker",
+  "https://sports.yahoo.com/college-football/articles/2026-college-football-bowl-news-170047705.html"
+ ],
  "notes": {
-  "Ohio State": {"risk": true, "text": "Starting QB Julian Sayin out for weeks; true freshman Luke Fahey starts."},
-  "Oregon": {"risk": true, "text": "Starting QB Dante Moore out for the season; Dylan Raiola starts."},
-  "Oklahoma": {"risk": true, "text": "About 10 players out, incl. 3 offensive linemen and 2 cornerbacks."},
-  "Kansas": {"risk": true, "text": "Starting QB Isaiah Marshall questionable (helps TCU)."},
-  "South Carolina": {"risk": true, "text": "7 out, incl. 3 offensive linemen and their RB."},
-  "Florida St": {"risk": false, "text": "QB Malachi Marshall off the injury report."}
+  "Illinois": {
+   "risk": true,
+   "text": "QB Katin Houser out (hand). Backup also gone."
+  },
+  "North Carolina": {
+   "risk": true,
+   "text": "QB not settled; Billy Edwards hurt. Offensive coordinator left."
+  },
+  "C Michigan": {
+   "risk": true,
+   "text": "QB not settled; Angel Flores and other starters out."
+  },
+  "Minnesota": {
+   "risk": true,
+   "text": "QB Drake Lindsey in the transfer portal. Offensive coordinator fired."
+  },
+  "Virginia Tech": {
+   "risk": true,
+   "text": "RB Marcellous Hawkins and 2 offensive linemen hurt. Defensive coordinator gone."
+  },
+  "South Carolina": {
+   "risk": true,
+   "text": "At least 2 players sitting out; WR Nyck Harbor out. QB LaNorris Sellers says he will play."
+  },
+  "Oklahoma St": {
+   "risk": true,
+   "text": "QB Drew Mestemaker sitting out for the NFL Draft."
+  },
+  "Clemson": {
+   "risk": true,
+   "text": "QB Tait Reynolds out (knee). 2 defensive starters sitting out."
+  },
+  "Oregon": {
+   "risk": true,
+   "text": "QB Dante Moore out for the season. Offensive coordinator fired."
+  },
+  "Houston": {
+   "risk": true,
+   "text": "QB Conner Weigman uncertain; missed the last 2 games."
+  },
+  "Louisville": {
+   "risk": true,
+   "text": "QB Lincoln Kienholz out (leg). 4 more players sitting out."
+  },
+  "Penn State": {
+   "risk": true,
+   "text": "3 players sitting out, others hurt."
+  },
+  "UCLA": {
+   "risk": true,
+   "text": "QB Nico Iamaleava out (knee)."
+  },
+  "USC": {
+   "risk": true,
+   "text": "At least 2 players sitting out."
+  },
+  "Ole Miss": {
+   "risk": true,
+   "text": "RB Kewan Lacy listed as hurt. Offensive coordinator left."
+  },
+  "Baylor": {
+   "risk": true,
+   "text": "QB DJ Lagway in the transfer portal."
+  },
+  "Missouri": {
+   "risk": true,
+   "text": "QB Austin Simmons sitting out for the NFL Draft."
+  },
+  "Notre Dame": {
+   "risk": true,
+   "text": "6 players listed as hurt."
+  },
+  "Georgia": {
+   "risk": true,
+   "text": "RB Nate Frazier listed as hurt."
+  }
  }
 }

@@ -2162,7 +2162,7 @@ async function renderBoard(sport) {
       B.data = await (await fetch(B.url)).json();
       if (sport === 'college') {
         try { confStats = await (await fetch('data/conf.json')).json(); } catch { confStats = null; }
-        try { cfbNotes = (await (await fetch('data/cfb_notes.json')).json()).notes; } catch { cfbNotes = {}; }
+        try { const n = await (await fetch('data/cfb_notes.json')).json(); cfbNotes = new Date() - new Date(n.asOf) < 8 * 864e5 ? n.notes : {}; } catch { cfbNotes = {}; }
       }
       if (B.bt) { try { B.btData = await (await fetch(B.bt)).json(); } catch { B.btData = null; } }
     } catch {

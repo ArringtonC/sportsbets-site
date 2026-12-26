@@ -1,218 +1,8 @@
 {
  "league": "College basketball",
- "date": "2026-12-23",
- "label": "Dec 23 to Dec 29",
+ "date": "2026-12-26",
+ "label": "Dec 26 to Jan 1",
  "games": [
-  {
-   "id": "401920576",
-   "date": "2026-12-23T23:00Z",
-   "name": "Marquette Golden Eagles at Butler Bulldogs",
-   "venue": "Hinkle Fieldhouse",
-   "city": "Indianapolis, IN",
-   "broadcast": [
-    "FS1"
-   ],
-   "neutral": false,
-   "conf": true,
-   "home": {
-    "id": "2086",
-    "abbr": "BTLR",
-    "name": "Butler",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
-    "record": "8-5",
-    "rank": 99
-   },
-   "away": {
-    "id": "269",
-    "abbr": "MARQ",
-    "name": "Marquette",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
-    "record": "9-4",
-    "rank": 99
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401917589",
-   "date": "2026-12-23T23:00Z",
-   "name": "Santa Clara Broncos at Oregon State Beavers",
-   "venue": "Pavilion (CA)",
-   "city": "San Juan Capistrano, CA",
-   "broadcast": [
-    "USA Net"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "204",
-    "abbr": "ORST",
-    "name": "Oregon St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
-    "record": "13-1",
-    "rank": 99
-   },
-   "away": {
-    "id": "2541",
-    "abbr": "SCU",
-    "name": "Santa Clara",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
-    "record": "9-5",
-    "rank": 99
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401920863",
-   "date": "2026-12-24T00:00Z",
-   "name": "WVU Tech Golden Bears at Marshall Thundering Herd",
-   "venue": "Cam Henderson Center",
-   "city": "Huntington, WV",
-   "broadcast": [
-    "ESPN+"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "276",
-    "abbr": "MRSH",
-    "name": "Marshall",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-    "record": "7-6",
-    "rank": 99
-   },
-   "away": {
-    "id": "2706",
-    "abbr": "WVUT",
-    "name": "WVU Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2706.png",
-    "record": "",
-    "rank": 99
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401911194",
-   "date": "2026-12-24T00:00Z",
-   "name": "SE Louisiana Lions at Dayton Flyers",
-   "venue": "UD Arena",
-   "city": "Dayton, OH",
-   "broadcast": [
-    "ESPN+"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "2168",
-    "abbr": "DAY",
-    "name": "Dayton",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
-    "record": "6-7",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "away": {
-    "id": "2545",
-    "abbr": "SELA",
-    "name": "SE Louisiana",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
-    "record": "6-8",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "spread": -16.5,
-   "spreadDetails": "DAY -16.5",
-   "total": 142.5,
-   "mlHome": -1960,
-   "mlAway": 1180,
-   "provider": "DraftKings"
-  },
-  {
-   "id": "401920577",
-   "date": "2026-12-24T01:00Z",
-   "name": "St. John's Red Storm at Seton Hall Pirates",
-   "venue": "Prudential Center",
-   "city": "Newark, NJ",
-   "broadcast": [
-    "FS1"
-   ],
-   "neutral": false,
-   "conf": true,
-   "home": {
-    "id": "2550",
-    "abbr": "HALL",
-    "name": "Seton Hall",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
-    "record": "12-1",
-    "rank": 99,
-    "last5": "5-0"
-   },
-   "away": {
-    "id": "2599",
-    "abbr": "SJU",
-    "name": "St John's",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
-    "record": "11-2",
-    "rank": 14,
-    "last5": "4-1"
-   },
-   "spread": 7.5,
-   "spreadDetails": "SJU -7.5",
-   "total": 140.5,
-   "mlHome": 278,
-   "mlAway": -349,
-   "provider": null
-  },
-  {
-   "id": "401921738",
-   "date": "2026-12-24T01:00Z",
-   "name": "Idaho Vandals at Arizona State Sun Devils",
-   "venue": "Desert Financial Arena",
-   "city": "Tempe, AZ",
-   "broadcast": [
-    "ESPN+"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "9",
-    "abbr": "ASU",
-    "name": "Arizona St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "record": "9-3",
-    "rank": 99,
-    "last5": "4-1"
-   },
-   "away": {
-    "id": "70",
-    "abbr": "IDHO",
-    "name": "Idaho",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-    "record": "6-7",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "spread": -21.5,
-   "spreadDetails": "ASU -21.5",
-   "total": 145.5,
-   "mlHome": -4500,
-   "mlAway": 2000,
-   "provider": null
-  },
   {
    "id": "401925784",
    "date": "2026-12-27T19:00Z",
@@ -1594,12 +1384,12 @@
     "record": "12-1",
     "rank": 7
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
+   "spread": 10.5,
+   "spreadDetails": "UVA -10.5",
+   "total": 140.5,
    "mlHome": null,
    "mlAway": null,
-   "provider": null
+   "provider": "DraftKings"
   },
   {
    "id": "401925102",
@@ -2162,7 +1952,8 @@
     "name": "Florida St",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
     "record": "10-4",
-    "rank": 99
+    "rank": 99,
+    "last5": "3-2"
    },
    "away": {
     "id": "183",
@@ -2170,13 +1961,14 @@
     "name": "Syracuse",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
     "record": "11-2",
-    "rank": 99
+    "rank": 99,
+    "last5": "5-0"
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
+   "spread": -1.5,
+   "spreadDetails": "FSU -1.5",
+   "total": 160.5,
+   "mlHome": -113,
+   "mlAway": -106,
    "provider": null
   },
   {
@@ -2214,6 +2006,40 @@
    "provider": null
   },
   {
+   "id": "401911285",
+   "date": "2026-12-29T23:00Z",
+   "name": "Marywood Pacers at Binghamton Bearcats",
+   "venue": "Events Center (Binghamton)",
+   "city": "Binghamton, NY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2066",
+    "abbr": "BING",
+    "name": "Binghamton",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2374",
+    "abbr": "MWD",
+    "name": "Marywood",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
    "id": "401911065",
    "date": "2026-12-29T23:00Z",
    "name": "Aquinas Saints at Bowling Green Falcons",
@@ -2236,40 +2062,6 @@
     "id": "486",
     "abbr": "AQUI",
     "name": "Aquinas",
-    "logo": "",
-    "record": "",
-    "rank": 99
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401911285",
-   "date": "2026-12-29T23:07Z",
-   "name": "Marywood Pacers at Binghamton Bearcats",
-   "venue": "Events Center (Binghamton)",
-   "city": "Binghamton, NY",
-   "broadcast": [
-    "ESPN+"
-   ],
-   "neutral": false,
-   "conf": false,
-   "home": {
-    "id": "2066",
-    "abbr": "BING",
-    "name": "Binghamton",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2066.png",
-    "record": "8-6",
-    "rank": 99
-   },
-   "away": {
-    "id": "2374",
-    "abbr": "MWD",
-    "name": "Marywood",
     "logo": "",
     "record": "",
     "rank": 99
@@ -3258,9 +3050,9 @@
     "record": "10-4",
     "rank": 99
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
+   "spread": -10.5,
+   "spreadDetails": "MIA -10.5",
+   "total": 156.5,
    "mlHome": null,
    "mlAway": null,
    "provider": null
@@ -3485,7 +3277,7 @@
     "abbr": "SCU",
     "name": "Santa Clara",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2541.png",
-    "record": "9-5",
+    "record": "10-5",
     "rank": 99
    },
    "away": {
@@ -3961,7 +3753,7 @@
     "abbr": "ASU",
     "name": "Arizona St",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "record": "9-3",
+    "record": "10-3",
     "rank": 99
    },
    "away": {
@@ -4006,9 +3798,9 @@
     "record": "10-2",
     "rank": 99
    },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
+   "spread": -9.5,
+   "spreadDetails": "UCLA -9.5",
+   "total": 148.5,
    "mlHome": null,
    "mlAway": null,
    "provider": null
@@ -4216,218 +4008,3806 @@
    "mlHome": null,
    "mlAway": null,
    "provider": null
+  },
+  {
+   "id": "401925736",
+   "date": "2026-12-30T17:00Z",
+   "name": "Toledo Rockets at Michigan Wolverines",
+   "venue": "Crisler Center",
+   "city": "Ann Arbor, MI",
+   "broadcast": [
+    "BTN"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "130",
+    "abbr": "MICH",
+    "name": "Michigan",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/130.png",
+    "record": "8-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "2649",
+    "abbr": "TOL",
+    "name": "Toledo",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2649.png",
+    "record": "6-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911837",
+   "date": "2026-12-30T18:00Z",
+   "name": "Chattanooga Mocs at Western Carolina Catamounts",
+   "venue": "Ramsey Center",
+   "city": "Cullowhee, NC",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2717",
+    "abbr": "WCU",
+    "name": "W Carolina",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2717.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "236",
+    "abbr": "UTC",
+    "name": "Chattanooga",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/236.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401926066",
+   "date": "2026-12-30T19:00Z",
+   "name": "New Haven Chargers at Nebraska Cornhuskers",
+   "venue": "Pinnacle Bank Arena",
+   "city": "Lincoln, NE",
+   "broadcast": [
+    "BTN"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "158",
+    "abbr": "NEB",
+    "name": "Nebraska",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
+    "record": "12-1",
+    "rank": 20
+   },
+   "away": {
+    "id": "2441",
+    "abbr": "NHVN",
+    "name": "New Haven",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2441.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401929052",
+   "date": "2026-12-30T19:00Z",
+   "name": "Culver Stockton Wildcats at Western Illinois Leathernecks",
+   "venue": "Western Hall",
+   "city": "Macomb, IL",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2710",
+    "abbr": "WIU",
+    "name": "W Illinois",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2710.png",
+    "record": "4-11",
+    "rank": 99
+   },
+   "away": {
+    "id": "510",
+    "abbr": "CUST",
+    "name": "Culver Stock",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927750",
+   "date": "2026-12-30T19:00Z",
+   "name": "Temple Owls at Rice Owls",
+   "venue": "Tudor Fieldhouse",
+   "city": "Houston, TX",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "242",
+    "abbr": "RICE",
+    "name": "Rice",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/242.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "218",
+    "abbr": "TEM",
+    "name": "Temple",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/218.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401921291",
+   "date": "2026-12-30T19:00Z",
+   "name": "Army Black Knights at Holy Cross Crusaders",
+   "venue": "Hart Center Arena",
+   "city": "Worcester, MA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "107",
+    "abbr": "HC",
+    "name": "Holy Cross",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/107.png",
+    "record": "3-11",
+    "rank": 99
+   },
+   "away": {
+    "id": "349",
+    "abbr": "ARMY",
+    "name": "Army",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401921271",
+   "date": "2026-12-30T19:00Z",
+   "name": "Boston University Terriers at Loyola Maryland Greyhounds",
+   "venue": "Reitz Arena",
+   "city": "Baltimore, MD",
+   "broadcast": [
+    "ESPN+",
+    "Patriot League TV"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2352",
+    "abbr": "L-MD",
+    "name": "Loyola MD",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2352.png",
+    "record": "4-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "104",
+    "abbr": "BU",
+    "name": "Boston U",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/104.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401918097",
+   "date": "2026-12-30T19:00Z",
+   "name": "Stanford Cardinal at Notre Dame Fighting Irish",
+   "venue": "Purcell Pavilion",
+   "city": "South Bend, IN",
+   "broadcast": [
+    "ACC Network"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "87",
+    "abbr": "ND",
+    "name": "Notre Dame",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
+    "record": "11-3",
+    "rank": 99
+   },
+   "away": {
+    "id": "24",
+    "abbr": "STAN",
+    "name": "Stanford",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/24.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401921891",
+   "date": "2026-12-30T21:00Z",
+   "name": "Oregon Ducks at Ohio State Buckeyes",
+   "venue": "Schottenstein Center",
+   "city": "Columbus, OH",
+   "broadcast": [
+    "BTN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "194",
+    "abbr": "OSU",
+    "name": "Ohio State",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/194.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2483",
+    "abbr": "ORE",
+    "name": "Oregon",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
+    "record": "8-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401921248",
+   "date": "2026-12-30T21:00Z",
+   "name": "Lafayette Leopards at Navy Midshipmen",
+   "venue": "Alumni Hall (Navy)",
+   "city": "Annapolis, MD",
+   "broadcast": [
+    "ESPN+",
+    "Patriot League TV"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2426",
+    "abbr": "NAVY",
+    "name": "Navy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2426.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "322",
+    "abbr": "LAF",
+    "name": "Lafayette",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/322.png",
+    "record": "5-9",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920580",
+   "date": "2026-12-30T21:00Z",
+   "name": "Seton Hall Pirates at DePaul Blue Demons",
+   "venue": "Wintrust Arena",
+   "city": "Chicago, IL",
+   "broadcast": [
+    "truTV"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "305",
+    "abbr": "DEP",
+    "name": "DePaul",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/305.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "2550",
+    "abbr": "HALL",
+    "name": "Seton Hall",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
+    "record": "12-2",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401918096",
+   "date": "2026-12-30T21:00Z",
+   "name": "California Golden Bears at North Carolina Tar Heels",
+   "venue": "Dean E. Smith Center",
+   "city": "Chapel Hill, NC",
+   "broadcast": [
+    "ACC Network"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "153",
+    "abbr": "UNC",
+    "name": "North Carolina",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "25",
+    "abbr": "CAL",
+    "name": "California",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/25.png",
+    "record": "11-3",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924926",
+   "date": "2026-12-30T21:30Z",
+   "name": "American University Eagles at Lehigh Mountain Hawks",
+   "venue": "Stabler Arena",
+   "city": "Bethlehem, PA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2329",
+    "abbr": "LEH",
+    "name": "Lehigh",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2329.png",
+    "record": "6-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "44",
+    "abbr": "AMER",
+    "name": "American",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/44.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920581",
+   "date": "2026-12-30T23:00Z",
+   "name": "St. John's Red Storm at Providence Friars",
+   "venue": "Amica Mutual Pavilion",
+   "city": "Providence, RI",
+   "broadcast": [
+    "FS1"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2507",
+    "abbr": "PROV",
+    "name": "Providence",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2507.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2599",
+    "abbr": "SJU",
+    "name": "St John's",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
+    "record": "12-2",
+    "rank": 14
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401921892",
+   "date": "2026-12-30T23:00Z",
+   "name": "USC Trojans at Purdue Boilermakers",
+   "venue": "Mackey Arena",
+   "city": "West Lafayette, IN",
+   "broadcast": [
+    "BTN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2509",
+    "abbr": "PUR",
+    "name": "Purdue",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2509.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "30",
+    "abbr": "USC",
+    "name": "USC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
+    "record": "13-1",
+    "rank": 15
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401925667",
+   "date": "2026-12-30T23:00Z",
+   "name": "Talladega Tornadoes at Alabama State Hornets",
+   "venue": "Dunn-Oliver Acadome",
+   "city": "Montgomery, AL",
+   "broadcast": [
+    "SWAC TV"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2011",
+    "abbr": "ALST",
+    "name": "Alabama St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2011.png",
+    "record": "4-10",
+    "rank": 99
+   },
+   "away": {
+    "id": "2625",
+    "abbr": "TLDG",
+    "name": "Talladega",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2625.png",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401919216",
+   "date": "2026-12-30T23:00Z",
+   "name": "Northern Illinois Huskies at Youngstown State Penguins",
+   "venue": "Zidian Family Arena at Beeghly Center",
+   "city": "Youngstown, OH",
+   "broadcast": [
+    "ESPN2",
+    "ESPN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2754",
+    "abbr": "YSU",
+    "name": "Youngstown St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2754.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2459",
+    "abbr": "NIU",
+    "name": "N Illinois",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2459.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911838",
+   "date": "2026-12-30T23:00Z",
+   "name": "Tennessee Tech Golden Eagles at Wofford Terriers",
+   "venue": "Jerry Richardson Indoor Stadium",
+   "city": "Spartanburg, SC",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2747",
+    "abbr": "WOF",
+    "name": "Wofford",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2747.png",
+    "record": "7-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2635",
+    "abbr": "TNTC",
+    "name": "Tennessee Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2635.png",
+    "record": "12-3",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911836",
+   "date": "2026-12-30T23:00Z",
+   "name": "Furman Paladins at VMI Keydets",
+   "venue": "Cameron Hall",
+   "city": "Lexington, VA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2678",
+    "abbr": "VMI",
+    "name": "VMI",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2678.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "231",
+    "abbr": "FUR",
+    "name": "Furman",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/231.png",
+    "record": "12-3",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911835",
+   "date": "2026-12-30T23:00Z",
+   "name": "East Tennessee State Buccaneers at Mercer Bears",
+   "venue": "Hawkins Arena",
+   "city": "Macon, GA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2382",
+    "abbr": "MER",
+    "name": "Mercer",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2382.png",
+    "record": "7-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2193",
+    "abbr": "ETSU",
+    "name": "ETSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2193.png",
+    "record": "10-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401929422",
+   "date": "2026-12-31T00:00Z",
+   "name": "Thomas Night Hawks at Florida A&M Rattlers",
+   "venue": "Al Lawson Center",
+   "city": "Tallahassee, FL",
+   "broadcast": [
+    "SWAC TV"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "50",
+    "abbr": "FAMU",
+    "name": "Florida A&M",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/50.png",
+    "record": "0-13",
+    "rank": 99
+   },
+   "away": {
+    "id": "7639",
+    "abbr": "THMU",
+    "name": "Thomas",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927339",
+   "date": "2026-12-31T00:00Z",
+   "name": "Saint Louis Billikens at Fordham Rams",
+   "venue": "Rose Hill Gym",
+   "city": "Bronx, NY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2230",
+    "abbr": "FOR",
+    "name": "Fordham",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2230.png",
+    "record": "12-2",
+    "rank": 99
+   },
+   "away": {
+    "id": "139",
+    "abbr": "SLU",
+    "name": "Saint Louis",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/139.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927338",
+   "date": "2026-12-31T00:00Z",
+   "name": "Richmond Spiders at George Mason Patriots",
+   "venue": "EagleBank Arena",
+   "city": "Fairfax, VA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2244",
+    "abbr": "GMU",
+    "name": "George Mason",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2244.png",
+    "record": "11-2",
+    "rank": 99
+   },
+   "away": {
+    "id": "257",
+    "abbr": "RICH",
+    "name": "Richmond",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/257.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927337",
+   "date": "2026-12-31T00:00Z",
+   "name": "Rhode Island Rams at Saint Joseph's Hawks",
+   "venue": "Michael J. Hagan '85 Arena",
+   "city": "Philadelphia, PA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2603",
+    "abbr": "JOES",
+    "name": "Saint Joseph's",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2603.png",
+    "record": "11-2",
+    "rank": 99
+   },
+   "away": {
+    "id": "227",
+    "abbr": "URI",
+    "name": "Rhode Island",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/227.png",
+    "record": "11-2",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927336",
+   "date": "2026-12-31T00:00Z",
+   "name": "La Salle Explorers at Dayton Flyers",
+   "venue": "UD Arena",
+   "city": "Dayton, OH",
+   "broadcast": [
+    "ESPN+",
+    "Spectrum News 1"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2168",
+    "abbr": "DAY",
+    "name": "Dayton",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2325",
+    "abbr": "LAS",
+    "name": "La Salle",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2325.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927334",
+   "date": "2026-12-31T00:00Z",
+   "name": "Davidson Wildcats at Duquesne Dukes",
+   "venue": "UPMC Cooper Fieldhouse",
+   "city": "Pittsburgh, PA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2184",
+    "abbr": "DUQ",
+    "name": "Duquesne",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2184.png",
+    "record": "8-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "2166",
+    "abbr": "DAV",
+    "name": "Davidson",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2166.png",
+    "record": "12-2",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401925644",
+   "date": "2026-12-31T00:00Z",
+   "name": "William Carey Crusaders at Alabama A&M Bulldogs",
+   "venue": "Event Center",
+   "city": "Huntsville, AL",
+   "broadcast": [
+    "SWAC TV"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2010",
+    "abbr": "AAMU",
+    "name": "Alabama A&M",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2010.png",
+    "record": "6-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2730",
+    "abbr": "WILC",
+    "name": "William Carey",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920780",
+   "date": "2026-12-31T00:00Z",
+   "name": "Colgate Raiders at Bucknell Bison",
+   "venue": "Sojka Pavilion",
+   "city": "Lewisburg, PA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2083",
+    "abbr": "BUCK",
+    "name": "Bucknell",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2083.png",
+    "record": "5-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "2142",
+    "abbr": "COLG",
+    "name": "Colgate",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2142.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401919219",
+   "date": "2026-12-31T00:00Z",
+   "name": "Robert Morris Colonials at Purdue Fort Wayne Mastodons",
+   "venue": "Memorial Coliseum (IN)",
+   "city": "Fort Wayne, IN",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2870",
+    "abbr": "PFW",
+    "name": "Purdue FW",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2870.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2523",
+    "abbr": "RMU",
+    "name": "Robert Morris",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2523.png",
+    "record": "3-11",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401919218",
+   "date": "2026-12-31T00:00Z",
+   "name": "Wright State Raiders at Cleveland State Vikings",
+   "venue": "Wolstein Center",
+   "city": "Cleveland, OH",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "325",
+    "abbr": "CLE",
+    "name": "Cleveland St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/325.png",
+    "record": "6-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2750",
+    "abbr": "WRST",
+    "name": "Wright St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2750.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401919217",
+   "date": "2026-12-31T00:00Z",
+   "name": "IU Indianapolis Jaguars at Northern Kentucky Norse",
+   "venue": "Truist Arena",
+   "city": "Highland Heights, KY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "94",
+    "abbr": "NKU",
+    "name": "N Kentucky",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/94.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "85",
+    "abbr": "IUIN",
+    "name": "IU Indy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/85.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401919215",
+   "date": "2026-12-31T00:00Z",
+   "name": "Milwaukee Panthers at Detroit Mercy Titans",
+   "venue": "Calihan Hall",
+   "city": "Detroit, MI",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2174",
+    "abbr": "DETM",
+    "name": "Detroit Mercy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2174.png",
+    "record": "2-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "270",
+    "abbr": "MILW",
+    "name": "Milwaukee",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/270.png",
+    "record": "2-12",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401919214",
+   "date": "2026-12-31T00:00Z",
+   "name": "Green Bay Phoenix at Oakland Golden Grizzlies",
+   "venue": "OU Credit Union O'rena",
+   "city": "Rochester, MI",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2473",
+    "abbr": "OAK",
+    "name": "Oakland",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2473.png",
+    "record": "1-13",
+    "rank": 99
+   },
+   "away": {
+    "id": "2739",
+    "abbr": "GB",
+    "name": "Green Bay",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2739.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911834",
+   "date": "2026-12-31T00:00Z",
+   "name": "The Citadel Bulldogs at UNC Greensboro Spartans",
+   "venue": "Bodford Arena",
+   "city": "Greensboro, NC",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2430",
+    "abbr": "UNCG",
+    "name": "UNC Greensboro",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2430.png",
+    "record": "5-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "2643",
+    "abbr": "CIT",
+    "name": "The Citadel",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2643.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401918098",
+   "date": "2026-12-31T00:30Z",
+   "name": "Duke Blue Devils at Georgia Tech Yellow Jackets",
+   "venue": "McCamish Pavilion",
+   "city": "Atlanta, GA",
+   "broadcast": [
+    "ESPN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "59",
+    "abbr": "GT",
+    "name": "Georgia Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/59.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "150",
+    "abbr": "DUKE",
+    "name": "Duke",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
+    "record": "11-2",
+    "rank": 6
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927748",
+   "date": "2026-12-31T00:30Z",
+   "name": "Tulane Green Wave at UAB Blazers",
+   "venue": "Bartow Arena",
+   "city": "Birmingham, AL",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "5",
+    "abbr": "UAB",
+    "name": "UAB",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/5.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2655",
+    "abbr": "TULN",
+    "name": "Tulane",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2655.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401926160",
+   "date": "2026-12-31T00:30Z",
+   "name": "Covenant Fighting Scots at Samford Bulldogs",
+   "venue": "Pete Hanna Center",
+   "city": "Homewood, AL",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2535",
+    "abbr": "SAM",
+    "name": "Samford",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2535.png",
+    "record": "8-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "2157",
+    "abbr": "COV",
+    "name": "Covenant",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927751",
+   "date": "2026-12-31T01:00Z",
+   "name": "South Florida Bulls at Tulsa Golden Hurricane",
+   "venue": "Reynolds Center",
+   "city": "Tulsa, OK",
+   "broadcast": [
+    "ESPN2"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "202",
+    "abbr": "TLSA",
+    "name": "Tulsa",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/202.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "58",
+    "abbr": "USF",
+    "name": "South Florida",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/58.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927340",
+   "date": "2026-12-31T01:00Z",
+   "name": "VCU Rams at St. Bonaventure Bonnies",
+   "venue": "Reilly Center",
+   "city": "Saint Bonaventure, NY",
+   "broadcast": [
+    "CBSSN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "179",
+    "abbr": "SBU",
+    "name": "St Bonaventure",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/179.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "2670",
+    "abbr": "VCU",
+    "name": "VCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2670.png",
+    "record": "10-3",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927335",
+   "date": "2026-12-31T01:00Z",
+   "name": "George Washington Revolutionaries at Loyola Chicago Ramblers",
+   "venue": "Gentile Arena",
+   "city": "Chicago, IL",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2350",
+    "abbr": "LUC",
+    "name": "Loyola Chicago",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2350.png",
+    "record": "8-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "45",
+    "abbr": "GW",
+    "name": "G Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/45.png",
+    "record": "12-2",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401922245",
+   "date": "2026-12-31T01:00Z",
+   "name": "Stetson Hatters at Little Rock Trojans",
+   "venue": "Jack Stephens Center",
+   "city": "Little Rock, AR",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2031",
+    "abbr": "LR",
+    "name": "Little Rock",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2031.png",
+    "record": "5-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "56",
+    "abbr": "STET",
+    "name": "Stetson",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/56.png",
+    "record": "4-10",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920899",
+   "date": "2026-12-31T01:00Z",
+   "name": "Colorado State Rams at Wisconsin Badgers",
+   "venue": "Kohl Center",
+   "city": "Madison, WI",
+   "broadcast": [
+    "BTN"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "275",
+    "abbr": "WIS",
+    "name": "Wisconsin",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
+    "record": "8-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "36",
+    "abbr": "CSU",
+    "name": "Colorado St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/36.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920579",
+   "date": "2026-12-31T01:00Z",
+   "name": "Xavier Musketeers at Georgetown Hoyas",
+   "venue": "Capital One Arena",
+   "city": "Washington, DC",
+   "broadcast": [
+    "FS1"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "46",
+    "abbr": "GTWN",
+    "name": "Georgetown",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/46.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "2752",
+    "abbr": "XAV",
+    "name": "Xavier",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2752.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401918099",
+   "date": "2026-12-31T01:00Z",
+   "name": "Louisville Cardinals at Virginia Tech Hokies",
+   "venue": "Cassell Coliseum",
+   "city": "Blacksburg, VA",
+   "broadcast": [
+    "CW"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "259",
+    "abbr": "VT",
+    "name": "Virginia Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
+    "record": "11-3",
+    "rank": 99
+   },
+   "away": {
+    "id": "97",
+    "abbr": "LOU",
+    "name": "Louisville",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401921017",
+   "date": "2026-12-31T01:30Z",
+   "name": "Lincoln (MO) Blue Tigers at Kansas City Roos",
+   "venue": "Swinney Center",
+   "city": "Kansas City, MO",
+   "broadcast": [
+    "Summit League Network",
+    "Midco Sports Plus"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "140",
+    "abbr": "KC",
+    "name": "Kansas City",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/140.png",
+    "record": "9-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2876",
+    "abbr": "LNMO",
+    "name": "Lincoln (MO)",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2876.png",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401929414",
+   "date": "2026-12-31T02:00Z",
+   "name": "Minnesota Morris Cougars at North Dakota Fighting Hawks",
+   "venue": "Betty Engelstad Sioux Center",
+   "city": "Grand Forks, ND",
+   "broadcast": [
+    "Summit League Network",
+    "Midco Sports Plus"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "155",
+    "abbr": "UND",
+    "name": "North Dakota",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/155.png",
+    "record": "8-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2399",
+    "abbr": "MNMO",
+    "name": "Minn Morris",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2399.png",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911577",
+   "date": "2026-12-31T02:00Z",
+   "name": "Morehead State Eagles at UT Martin Skyhawks",
+   "venue": "Kathleen and Tom Elam Center",
+   "city": "Martin, TN",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2630",
+    "abbr": "UTM",
+    "name": "UT Martin",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2630.png",
+    "record": "9-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2413",
+    "abbr": "MORE",
+    "name": "Morehead St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2413.png",
+    "record": "7-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911563",
+   "date": "2026-12-31T02:00Z",
+   "name": "Lindenwood Lions at SIU Edwardsville Cougars",
+   "venue": "First Community Arena",
+   "city": "Edwardsville, IL",
+   "broadcast": [
+    "ESPNU"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2565",
+    "abbr": "SIUE",
+    "name": "SIUE",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2565.png",
+    "record": "7-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2815",
+    "abbr": "LIN",
+    "name": "Lindenwood",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2815.png",
+    "record": "6-9",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927749",
+   "date": "2026-12-31T02:30Z",
+   "name": "East Carolina Pirates at Memphis Tigers",
+   "venue": "FedExForum",
+   "city": "Memphis, TN",
+   "broadcast": [
+    "ESPN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "235",
+    "abbr": "MEM",
+    "name": "Memphis",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
+    "record": "8-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "151",
+    "abbr": "ECU",
+    "name": "East Carolina",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
+    "record": "5-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401929195",
+   "date": "2026-12-31T03:00Z",
+   "name": "Western Oregon Wolves at Oregon State Beavers",
+   "venue": "Gill Coliseum",
+   "city": "Corvallis, OR",
+   "broadcast": [
+    "USA Net"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "204",
+    "abbr": "ORST",
+    "name": "Oregon St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/204.png",
+    "record": "13-2",
+    "rank": 99
+   },
+   "away": {
+    "id": "2848",
+    "abbr": "WORU",
+    "name": "West Oregon",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2848.png",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401932056",
+   "date": "2026-12-31T18:00Z",
+   "name": "Bowie State Bulldogs at Howard Bison",
+   "venue": "Burr Gymnasium",
+   "city": "Washington, DC",
+   "broadcast": [],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "47",
+    "abbr": "HOW",
+    "name": "Howard",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/47.png",
+    "record": "8-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2075",
+    "abbr": "BOWE",
+    "name": "Bowie St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2075.png",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401926829",
+   "date": "2026-12-31T18:00Z",
+   "name": "Regent Regent Royals at Hampton Pirates",
+   "venue": "Convocation Center (VA)",
+   "city": "Hampton, VA",
+   "broadcast": [
+    "FloSports"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2261",
+    "abbr": "HAMP",
+    "name": "Hampton",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2261.png",
+    "record": "4-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "131784",
+    "abbr": "RGNT",
+    "name": "Regent",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924709",
+   "date": "2026-12-31T18:00Z",
+   "name": "Sarah Lawrence Gryphons at Columbia Lions",
+   "venue": "Levien Gymnasium",
+   "city": "New York, NY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "171",
+    "abbr": "COLU",
+    "name": "Columbia",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/171.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "108862",
+    "abbr": "SLC",
+    "name": "Sarah Lawrence",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911960",
+   "date": "2026-12-31T18:00Z",
+   "name": "Southern Miss Golden Eagles at Georgia State Panthers",
+   "venue": "GSU Convocation Center",
+   "city": "Atlanta, GA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2247",
+    "abbr": "GAST",
+    "name": "Georgia St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2247.png",
+    "record": "6-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "2572",
+    "abbr": "USM",
+    "name": "Southern Miss",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2572.png",
+    "record": "6-9",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911957",
+   "date": "2026-12-31T18:00Z",
+   "name": "Troy Trojans at App State Mountaineers",
+   "venue": "Holmes Convocation Center",
+   "city": "Boone, NC",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2026",
+    "abbr": "APP",
+    "name": "App State",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2026.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "2653",
+    "abbr": "TROY",
+    "name": "Troy",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2653.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905212",
+   "date": "2026-12-31T18:00Z",
+   "name": "Monmouth Hawks at Stony Brook Seawolves",
+   "venue": "Stony Brook Arena",
+   "city": "Stony Brook, NY",
+   "broadcast": [
+    "SNY",
+    "FloSports"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2619",
+    "abbr": "STBK",
+    "name": "Stony Brook",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2619.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "2405",
+    "abbr": "MONM",
+    "name": "Monmouth",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2405.png",
+    "record": "2-12",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401929398",
+   "date": "2026-12-31T19:00Z",
+   "name": "Park University Gilbert Buccaneers at Omaha Mavericks",
+   "venue": "Baxter Arena",
+   "city": "Omaha, NE",
+   "broadcast": [
+    "Summit League Network",
+    "Midco Sports Plus"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2437",
+    "abbr": "OMA",
+    "name": "Omaha",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2437.png",
+    "record": "6-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "123350",
+    "abbr": "PUGB",
+    "name": "Park U Gilbert",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401929393",
+   "date": "2026-12-31T19:00Z",
+   "name": "Concordia (NE) Clippers at North Dakota State Bison",
+   "venue": "Scheels Center",
+   "city": "Fargo, ND",
+   "broadcast": [
+    "WDAY",
+    "Summit League Network",
+    "Midco Sports Plus"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2449",
+    "abbr": "NDSU",
+    "name": "N Dakota St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2449.png",
+    "record": "5-12",
+    "rank": 99
+   },
+   "away": {
+    "id": "507",
+    "abbr": "CUNE",
+    "name": "Concordia (NE)",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401921113",
+   "date": "2026-12-31T19:00Z",
+   "name": "North Alabama Lions at Bellarmine Knights",
+   "venue": "Knights Hall",
+   "city": "Louisville, KY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "91",
+    "abbr": "BELL",
+    "name": "Bellarmine",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/91.png",
+    "record": "9-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2453",
+    "abbr": "UNA",
+    "name": "North Alabama",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2453.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917960",
+   "date": "2026-12-31T19:00Z",
+   "name": "Austin Peay Governors at Queens University Royals",
+   "venue": "Curry Arena",
+   "city": "Charlotte, NC",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2511",
+    "abbr": "QUC",
+    "name": "Queens",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2511.png",
+    "record": "8-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2046",
+    "abbr": "APSU",
+    "name": "Austin Peay",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2046.png",
+    "record": "5-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917947",
+   "date": "2026-12-31T19:00Z",
+   "name": "Florida Gulf Coast Eagles at Central Arkansas Bears",
+   "venue": "Farris Center",
+   "city": "Conway, AR",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2110",
+    "abbr": "CARK",
+    "name": "C Arkansas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2110.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "526",
+    "abbr": "FGCU",
+    "name": "FGCU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/526.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911963",
+   "date": "2026-12-31T19:00Z",
+   "name": "UL Monroe Warhawks at Old Dominion Monarchs",
+   "venue": "Chartway Arena",
+   "city": "Norfolk, VA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "295",
+    "abbr": "ODU",
+    "name": "Old Dominion",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/295.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "2433",
+    "abbr": "ULM",
+    "name": "UL Monroe",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2433.png",
+    "record": "3-11",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911961",
+   "date": "2026-12-31T19:00Z",
+   "name": "Arkansas State Red Wolves at James Madison Dukes",
+   "venue": "Atlantic Union Bank Center",
+   "city": "Harrisonburg, VA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "256",
+    "abbr": "JMU",
+    "name": "James Madison",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "2032",
+    "abbr": "ARST",
+    "name": "Arkansas St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2032.png",
+    "record": "12-3",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905215",
+   "date": "2026-12-31T19:00Z",
+   "name": "Campbell Fighting Camels at UNC Wilmington Seahawks",
+   "venue": "Trask Coliseum",
+   "city": "Wilmington, NC",
+   "broadcast": [
+    "FloSports"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "350",
+    "abbr": "UNCW",
+    "name": "UNC Wilmington",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/350.png",
+    "record": "12-1",
+    "rank": 99
+   },
+   "away": {
+    "id": "2097",
+    "abbr": "CAM",
+    "name": "Campbell",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2097.png",
+    "record": "6-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905214",
+   "date": "2026-12-31T19:00Z",
+   "name": "North Carolina A&T Aggies at Elon Phoenix",
+   "venue": "Schar Center",
+   "city": "Elon, NC",
+   "broadcast": [
+    "FloSports"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2210",
+    "abbr": "ELON",
+    "name": "Elon",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2210.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2448",
+    "abbr": "NCAT",
+    "name": "NC A&T",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2448.png",
+    "record": "7-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905213",
+   "date": "2026-12-31T19:00Z",
+   "name": "Drexel Dragons at William & Mary Tribe",
+   "venue": "Kaplan Arena",
+   "city": "Williamsburg, VA",
+   "broadcast": [
+    "CBSSN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2729",
+    "abbr": "W&M",
+    "name": "William & Mary",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2729.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "2182",
+    "abbr": "DREX",
+    "name": "Drexel",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2182.png",
+    "record": "7-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920885",
+   "date": "2026-12-31T20:00Z",
+   "name": "Jacksonville Dolphins at UT Arlington Mavericks",
+   "venue": "College Park Center",
+   "city": "Arlington, TX",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "250",
+    "abbr": "UTA",
+    "name": "UT Arlington",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/250.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "294",
+    "abbr": "JAX",
+    "name": "Jacksonville",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/294.png",
+    "record": "4-10",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917911",
+   "date": "2026-12-31T20:00Z",
+   "name": "West Georgia Wolves at Lipscomb Bisons",
+   "venue": "Allen Arena",
+   "city": "Nashville, TN",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "288",
+    "abbr": "LIP",
+    "name": "Lipscomb",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/288.png",
+    "record": "5-11",
+    "rank": 99
+   },
+   "away": {
+    "id": "2698",
+    "abbr": "WGA",
+    "name": "West Georgia",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2698.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911959",
+   "date": "2026-12-31T20:00Z",
+   "name": "Louisiana Ragin' Cajuns at Georgia Southern Eagles",
+   "venue": "Jack and Ruth Ann Hill Convocation Center",
+   "city": "Statesboro, GA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "290",
+    "abbr": "GASO",
+    "name": "GA Southern",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/290.png",
+    "record": "5-10",
+    "rank": 99
+   },
+   "away": {
+    "id": "309",
+    "abbr": "UL",
+    "name": "Louisiana",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/309.png",
+    "record": "4-9",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911958",
+   "date": "2026-12-31T20:00Z",
+   "name": "Louisiana Tech Bulldogs at Coastal Carolina Chanticleers",
+   "venue": "The HTC Center",
+   "city": "Conway, SC",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "324",
+    "abbr": "CCU",
+    "name": "Coastal",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/324.png",
+    "record": "8-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2348",
+    "abbr": "LT",
+    "name": "Louisiana Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
+    "record": "10-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905606",
+   "date": "2026-12-31T20:30Z",
+   "name": "Missouri State Bears at Sam Houston Bearkats",
+   "venue": "Bernard G. Johnson Coliseum",
+   "city": "Huntsville, TX",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2534",
+    "abbr": "SHSU",
+    "name": "Sam Houston",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2534.png",
+    "record": "7-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2623",
+    "abbr": "MOST",
+    "name": "Missouri St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2623.png",
+    "record": "5-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401922259",
+   "date": "2026-12-31T21:00Z",
+   "name": "Eastern Kentucky Colonels at West Florida Argonauts",
+   "venue": "UWF Field House",
+   "city": "Pensacola, FL",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2697",
+    "abbr": "UWF",
+    "name": "West Florida",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2697.png",
+    "record": "4-11",
+    "rank": 99
+   },
+   "away": {
+    "id": "2198",
+    "abbr": "EKU",
+    "name": "E Kentucky",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2198.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917975",
+   "date": "2026-12-31T21:00Z",
+   "name": "North Florida Ospreys at Abilene Christian Wildcats",
+   "venue": "Moody Coliseum (Abilene)",
+   "city": "Abilene, TX",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2000",
+    "abbr": "ACU",
+    "name": "Abilene Chrstn",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2000.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2454",
+    "abbr": "UNF",
+    "name": "North Florida",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2454.png",
+    "record": "9-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917391",
+   "date": "2026-12-31T21:00Z",
+   "name": "Cal State Northridge Matadors at Sacramento State Hornets",
+   "venue": "Hornet Pavilion",
+   "city": "Sacramento, CA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "16",
+    "abbr": "SAC",
+    "name": "Sacramento St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/16.png",
+    "record": "3-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2463",
+    "abbr": "CSUN",
+    "name": "CSU Northridge",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2463.png",
+    "record": "7-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917390",
+   "date": "2026-12-31T21:00Z",
+   "name": "Cal State Bakersfield Roadrunners at Utah Valley Wolverines",
+   "venue": "UCCU Center",
+   "city": "Orem, UT",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "3084",
+    "abbr": "UVU",
+    "name": "Utah Valley",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3084.png",
+    "record": "7-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "2934",
+    "abbr": "CSUB",
+    "name": "Bakersfield",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2934.png",
+    "record": "7-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401913430",
+   "date": "2026-12-31T21:00Z",
+   "name": "Northern Arizona Lumberjacks at Weber State Wildcats",
+   "venue": "Dee Events Center",
+   "city": "Ogden, UT",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2692",
+    "abbr": "WEB",
+    "name": "Weber St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2692.png",
+    "record": "4-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "2464",
+    "abbr": "NAU",
+    "name": "N Arizona",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2464.png",
+    "record": "5-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401913429",
+   "date": "2026-12-31T21:00Z",
+   "name": "Portland State Vikings at Montana State Bobcats",
+   "venue": "Worthington Arena",
+   "city": "Bozeman, MT",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "147",
+    "abbr": "MTST",
+    "name": "Montana St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/147.png",
+    "record": "7-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2502",
+    "abbr": "PRST",
+    "name": "Portland St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2502.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911962",
+   "date": "2026-12-31T21:00Z",
+   "name": "South Alabama Jaguars at Marshall Thundering Herd",
+   "venue": "Cam Henderson Center",
+   "city": "Huntington, WV",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "276",
+    "abbr": "MRSH",
+    "name": "Marshall",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "6",
+    "abbr": "USA",
+    "name": "South Alabama",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/6.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905603",
+   "date": "2026-12-31T21:00Z",
+   "name": "Florida International Panthers at New Mexico State Aggies",
+   "venue": "Pan American Center",
+   "city": "Las Cruces, NM",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "166",
+    "abbr": "NMSU",
+    "name": "New Mexico St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/166.png",
+    "record": "5-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2229",
+    "abbr": "FIU",
+    "name": "FIU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2229.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905211",
+   "date": "2026-12-31T21:00Z",
+   "name": "Northeastern Huskies at Charleston Cougars",
+   "venue": "TD Arena",
+   "city": "Charleston, SC",
+   "broadcast": [
+    "CBSSN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "232",
+    "abbr": "COFC",
+    "name": "Charleston",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/232.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "111",
+    "abbr": "NE",
+    "name": "Northeastern",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/111.png",
+    "record": "5-9",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911547",
+   "date": "2026-12-31T21:30Z",
+   "name": "Southeast Missouri State Redhawks at Eastern Illinois Panthers",
+   "venue": "Groniger Arena",
+   "city": "Charleston, IL",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2197",
+    "abbr": "EIU",
+    "name": "E Illinois",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2197.png",
+    "record": "4-11",
+    "rank": 99
+   },
+   "away": {
+    "id": "2546",
+    "abbr": "SEMO",
+    "name": "SE Missouri",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2546.png",
+    "record": "7-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401929147",
+   "date": "2026-12-31T22:00Z",
+   "name": "Life Pacific Warriors at San Diego State Aztecs",
+   "venue": "Viejas Arena",
+   "city": "San Diego, CA",
+   "broadcast": [
+    "YouTube"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "21",
+    "abbr": "SDSU",
+    "name": "San Diego St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/21.png",
+    "record": "10-2",
+    "rank": 99
+   },
+   "away": {
+    "id": "109670",
+    "abbr": "LPU",
+    "name": "Life Pacific",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920582",
+   "date": "2026-12-31T22:00Z",
+   "name": "Marquette Golden Eagles at Creighton Bluejays",
+   "venue": "CHI Health Center Omaha",
+   "city": "Omaha, NE",
+   "broadcast": [
+    "NBCSN"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "156",
+    "abbr": "CREI",
+    "name": "Creighton",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/156.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "269",
+    "abbr": "MARQ",
+    "name": "Marquette",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/269.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917387",
+   "date": "2026-12-31T22:00Z",
+   "name": "UC San Diego Tritons at Cal State Fullerton Titans",
+   "venue": "Titan Gym",
+   "city": "Fullerton, CA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2239",
+    "abbr": "CSUF",
+    "name": "Fullerton",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2239.png",
+    "record": "8-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "28",
+    "abbr": "UCSD",
+    "name": "UC San Diego",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/28.png",
+    "record": "5-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917386",
+   "date": "2026-12-31T22:00Z",
+   "name": "Cal Poly Mustangs at UC Riverside Highlanders",
+   "venue": "SRC Arena",
+   "city": "Riverside, CA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "27",
+    "abbr": "UCR",
+    "name": "UC Riverside",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/27.png",
+    "record": "4-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "13",
+    "abbr": "CP",
+    "name": "Cal Poly",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/13.png",
+    "record": "3-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401913426",
+   "date": "2026-12-31T22:00Z",
+   "name": "Southern Utah Thunderbirds at Eastern Washington Eagles",
+   "venue": "Reese Court",
+   "city": "Cheney, WA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "331",
+    "abbr": "EWU",
+    "name": "E Washington",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/331.png",
+    "record": "5-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "253",
+    "abbr": "SUU",
+    "name": "Southern Utah",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/253.png",
+    "record": "3-11",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905604",
+   "date": "2026-12-31T22:00Z",
+   "name": "Middle Tennessee Blue Raiders at Jacksonville State Gamecocks",
+   "venue": "Pete Mathews Coliseum",
+   "city": "Jacksonville, AL",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "55",
+    "abbr": "JXST",
+    "name": "Jax State",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/55.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2393",
+    "abbr": "MTSU",
+    "name": "MTSU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2393.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927752",
+   "date": "2026-12-31T23:00Z",
+   "name": "Charlotte 49ers at Florida Atlantic Owls",
+   "venue": "Abessinio Court at Eleanor R. Baldwin Arena",
+   "city": "Boca Raton, FL",
+   "broadcast": [
+    "ESPNU"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2226",
+    "abbr": "FAU",
+    "name": "FAU",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2226.png",
+    "record": "7-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "2429",
+    "abbr": "CLT",
+    "name": "Charlotte",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2429.png",
+    "record": "12-2",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917388",
+   "date": "2026-12-31T23:00Z",
+   "name": "UC Irvine Anteaters at Long Beach State Beach",
+   "venue": "LBS Financial Credit Union Pyramid",
+   "city": "Long Beach, CA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "299",
+    "abbr": "LBSU",
+    "name": "Long Beach St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/299.png",
+    "record": "4-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "300",
+    "abbr": "UCI",
+    "name": "UC Irvine",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/300.png",
+    "record": "9-3",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401913428",
+   "date": "2026-12-31T23:00Z",
+   "name": "Northern Colorado Bears at Montana Grizzlies",
+   "venue": "Dahlberg Arena",
+   "city": "Missoula, MT",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "149",
+    "abbr": "MONT",
+    "name": "Montana",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/149.png",
+    "record": "6-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2458",
+    "abbr": "UNCO",
+    "name": "N Colorado",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2458.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401905605",
+   "date": "2026-12-31T23:00Z",
+   "name": "Western Kentucky Hilltoppers at Kennesaw State Owls",
+   "venue": "VyStar Arena",
+   "city": "Kennesaw, GA",
+   "broadcast": [
+    "ESPN2",
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "338",
+    "abbr": "KENN",
+    "name": "Kennesaw St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/338.png",
+    "record": "10-3",
+    "rank": 99
+   },
+   "away": {
+    "id": "98",
+    "abbr": "WKU",
+    "name": "Western KY",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/98.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920583",
+   "date": "2027-01-01T00:00Z",
+   "name": "UConn Huskies at Butler Bulldogs",
+   "venue": "Hinkle Fieldhouse",
+   "city": "Indianapolis, IN",
+   "broadcast": [
+    "FS1"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2086",
+    "abbr": "BTLR",
+    "name": "Butler",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2086.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "away": {
+    "id": "41",
+    "abbr": "CONN",
+    "name": "UConn",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/41.png",
+    "record": "9-4",
+    "rank": 21
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401927753",
+   "date": "2027-01-01T01:00Z",
+   "name": "North Texas Mean Green at Wichita State Shockers",
+   "venue": "Charles Koch Arena",
+   "city": "Wichita, KS",
+   "broadcast": [
+    "ESPNU"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2724",
+    "abbr": "WICH",
+    "name": "Wichita St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2724.png",
+    "record": "11-3",
+    "rank": 99
+   },
+   "away": {
+    "id": "249",
+    "abbr": "UNT",
+    "name": "North Texas",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/249.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924727",
+   "date": "2027-01-01T01:00Z",
+   "name": "Cornell Big Red at Gonzaga Bulldogs",
+   "venue": "McCarthey Athletic Center",
+   "city": "Spokane, WA",
+   "broadcast": [
+    "CW"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "2250",
+    "abbr": "GONZ",
+    "name": "Gonzaga",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2250.png",
+    "record": "7-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "172",
+    "abbr": "COR",
+    "name": "Cornell",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/172.png",
+    "record": "8-5",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401911711",
+   "date": "2027-01-01T01:30Z",
+   "name": "Tennessee State Tigers at Southern Indiana Screaming Eagles",
+   "venue": "Liberty Arena (IN)",
+   "city": "Evansville, IN",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "88",
+    "abbr": "USI",
+    "name": "S Indiana",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/88.png",
+    "record": "5-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "2634",
+    "abbr": "TNST",
+    "name": "Tennessee St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2634.png",
+    "record": "7-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401917389",
+   "date": "2027-01-01T02:00Z",
+   "name": "UC Santa Barbara Gauchos at California Baptist Lancers",
+   "venue": "Dale E. and Sarah Ann Fowler Events Center",
+   "city": "Riverside, CA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2856",
+    "abbr": "CBU",
+    "name": "CA Baptist",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2856.png",
+    "record": "5-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2540",
+    "abbr": "UCSB",
+    "name": "Santa Barbara",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2540.png",
+    "record": "10-2",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401913427",
+   "date": "2027-01-01T02:00Z",
+   "name": "Utah Tech Trailblazers at Idaho Vandals",
+   "venue": "ICCU Arena",
+   "city": "Moscow, ID",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "70",
+    "abbr": "IDHO",
+    "name": "Idaho",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "3101",
+    "abbr": "UTU",
+    "name": "Utah Tech",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/3101.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924865",
+   "date": "2027-01-01T19:00Z",
+   "name": "Saint Peter's Peacocks at Quinnipiac Bobcats",
+   "venue": "M&T Bank Arena",
+   "city": "Hamden, CT",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2514",
+    "abbr": "QUIN",
+    "name": "Quinnipiac",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2514.png",
+    "record": "4-9",
+    "rank": 99
+   },
+   "away": {
+    "id": "2612",
+    "abbr": "SPU",
+    "name": "Saint Peter's",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2612.png",
+    "record": "3-9",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924849",
+   "date": "2027-01-01T19:00Z",
+   "name": "Niagara Purple Eagles at Sacred Heart Pioneers",
+   "venue": "William H. Pitt Center",
+   "city": "Fairfield, CT",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2529",
+    "abbr": "SHU",
+    "name": "Sacred Heart",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2529.png",
+    "record": "4-10",
+    "rank": 99
+   },
+   "away": {
+    "id": "315",
+    "abbr": "NIA",
+    "name": "Niagara",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/315.png",
+    "record": "6-7",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924783",
+   "date": "2027-01-01T19:00Z",
+   "name": "Merrimack Warriors at Manhattan Jaspers",
+   "venue": "Draddy Gymnasium",
+   "city": "Riverdale, NY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2363",
+    "abbr": "MAN",
+    "name": "Manhattan",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2363.png",
+    "record": "7-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2771",
+    "abbr": "MRMK",
+    "name": "Merrimack",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2771.png",
+    "record": "5-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924034",
+   "date": "2027-01-01T19:00Z",
+   "name": "UNC Asheville Bulldogs at South Carolina Upstate Spartans",
+   "venue": "G.B. Hodge Center",
+   "city": "Spartanburg, SC",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2908",
+    "abbr": "UPST",
+    "name": "SC Upstate",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2908.png",
+    "record": "5-10",
+    "rank": 99
+   },
+   "away": {
+    "id": "2427",
+    "abbr": "UNCA",
+    "name": "UNC Asheville",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2427.png",
+    "record": "5-10",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924032",
+   "date": "2027-01-01T19:00Z",
+   "name": "Gardner-Webb Runnin' Bulldogs at Winthrop Eagles",
+   "venue": "Winthrop Coliseum",
+   "city": "Rock Hill, SC",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2737",
+    "abbr": "WIN",
+    "name": "Winthrop",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2737.png",
+    "record": "4-11",
+    "rank": 99
+   },
+   "away": {
+    "id": "2241",
+    "abbr": "GWEB",
+    "name": "Gardner-Webb",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2241.png",
+    "record": "4-10",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401920284",
+   "date": "2027-01-01T19:00Z",
+   "name": "Canisius Golden Griffins at Marist Red Foxes",
+   "venue": "McCann Arena",
+   "city": "Poughkeepsie, NY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2368",
+    "abbr": "MRST",
+    "name": "Marist",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2368.png",
+    "record": "4-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2099",
+    "abbr": "CAN",
+    "name": "Canisius",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2099.png",
+    "record": "4-10",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401921197",
+   "date": "2027-01-01T20:00Z",
+   "name": "Iona Gaels at Siena Saints",
+   "venue": "MVP Arena",
+   "city": "Albany, NY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2561",
+    "abbr": "SIE",
+    "name": "Siena",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2561.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "away": {
+    "id": "314",
+    "abbr": "IONA",
+    "name": "Iona",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/314.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401929294",
+   "date": "2027-01-01T21:00Z",
+   "name": "Westminster (UT) Griffins at Utah State Aggies",
+   "venue": "Dee Glen Smith Spectrum",
+   "city": "Logan, UT",
+   "broadcast": [
+    "YouTube"
+   ],
+   "neutral": false,
+   "conf": false,
+   "home": {
+    "id": "328",
+    "abbr": "USU",
+    "name": "Utah State",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/328.png",
+    "record": "11-2",
+    "rank": 17
+   },
+   "away": {
+    "id": "224",
+    "abbr": "WUUT",
+    "name": "Westminster UT",
+    "logo": "",
+    "record": "",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924033",
+   "date": "2027-01-01T21:00Z",
+   "name": "Presbyterian Blue Hose at Radford Highlanders",
+   "venue": "The Dedmon Center",
+   "city": "Radford, VA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2515",
+    "abbr": "RAD",
+    "name": "Radford",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2515.png",
+    "record": "7-8",
+    "rank": 99
+   },
+   "away": {
+    "id": "2506",
+    "abbr": "PRES",
+    "name": "Presbyterian",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2506.png",
+    "record": "6-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401922526",
+   "date": "2027-01-01T21:00Z",
+   "name": "Drake Bulldogs at Murray State Racers",
+   "venue": "CFSB Center",
+   "city": "Murray, KY",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "93",
+    "abbr": "MUR",
+    "name": "Murray St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/93.png",
+    "record": "13-1",
+    "rank": 99
+   },
+   "away": {
+    "id": "2181",
+    "abbr": "DRKE",
+    "name": "Drake",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2181.png",
+    "record": "8-6",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924031",
+   "date": "2027-01-01T22:00Z",
+   "name": "Charleston Southern Buccaneers at Longwood Lancers",
+   "venue": "Joan Perry Brock Center",
+   "city": "Farmville, VA",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2344",
+    "abbr": "LONG",
+    "name": "Longwood",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2344.png",
+    "record": "8-7",
+    "rank": 99
+   },
+   "away": {
+    "id": "2127",
+    "abbr": "CHSO",
+    "name": "Charleston So",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2127.png",
+    "record": "7-8",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401922527",
+   "date": "2027-01-01T22:00Z",
+   "name": "UIC Flames at Belmont Bruins",
+   "venue": "Curb Event Center Arena",
+   "city": "Nashville, TN",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2057",
+    "abbr": "BEL",
+    "name": "Belmont",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2057.png",
+    "record": "9-5",
+    "rank": 99
+   },
+   "away": {
+    "id": "82",
+    "abbr": "UIC",
+    "name": "UIC",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/82.png",
+    "record": "10-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
+  },
+  {
+   "id": "401924768",
+   "date": "2027-01-02T00:00Z",
+   "name": "Fairfield Stags at Rider Broncs",
+   "venue": "Canastra Hammer Arena",
+   "city": "Lawrenceville, NJ",
+   "broadcast": [
+    "ESPN+"
+   ],
+   "neutral": false,
+   "conf": true,
+   "home": {
+    "id": "2520",
+    "abbr": "RID",
+    "name": "Rider",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2520.png",
+    "record": "3-10",
+    "rank": 99
+   },
+   "away": {
+    "id": "2217",
+    "abbr": "FAIR",
+    "name": "Fairfield",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2217.png",
+    "record": "9-4",
+    "rank": 99
+   },
+   "spread": null,
+   "spreadDetails": null,
+   "total": null,
+   "mlHome": null,
+   "mlAway": null,
+   "provider": null
   }
  ],
  "matchups": [
   {
-   "gid": "401911194",
-   "game": "SELA @ DAY",
-   "date": "2026-12-24T00:00Z",
-   "spread": "DAY -16.5",
-   "total": 142.5,
+   "gid": "401918093",
+   "game": "SYR @ FSU",
+   "date": "2026-12-29T23:00Z",
+   "spread": "FSU -1.5",
+   "total": 160.5,
    "home": {
-    "abbr": "DAY",
-    "name": "Dayton",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2168.png",
-    "record": "6-7",
-    "ml": -1960,
-    "fair": 0.9241196404891705,
-    "off": 49,
-    "def": 45,
-    "ptsFor": 77.15385,
-    "ptsAgainst": 73.07692,
-    "last5": "2-3"
+    "abbr": "FSU",
+    "name": "Florida St",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/52.png",
+    "record": "10-4",
+    "ml": -113,
+    "fair": 0.50763258897418,
+    "off": 89,
+    "def": 40,
+    "ptsFor": 86.57143,
+    "ptsAgainst": 73.78571,
+    "last5": "3-2"
    },
    "away": {
-    "abbr": "SELA",
-    "name": "SE Louisiana",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2545.png",
-    "record": "6-8",
-    "ml": 1180,
-    "fair": 0.07588035951082953,
-    "off": 10,
-    "def": 9,
-    "ptsFor": 67.5,
-    "ptsAgainst": 80.5,
-    "last5": "2-3"
-   },
-   "winner": "DAY",
-   "winChance": 0.9241196404891705,
-   "pick": {
-    "abbr": "DAY",
-    "ml": -1960,
-    "fair": 0.9241196404891705
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Over 117.5 points",
-     "yes_ask": 0.95,
-     "kind": "total",
-     "ticker": "KXNCAAMBTOTAL-26DEC23SELADAY-118",
-     "game": "KXNCAAMBTOTAL-26DEC23SELADAY",
-     "kickoff": "2026-12-24T00:00Z",
-     "espn_teams": [
-      "2168",
-      "2545"
-     ]
-    },
-    {
-     "title": "Dayton wins by over 1.5 points",
-     "yes_ask": 0.93,
-     "kind": "spread",
-     "ticker": "KXNCAAMBSPREAD-26DEC23SELADAY-DAY2",
-     "game": "KXNCAAMBSPREAD-26DEC23SELADAY",
-     "kickoff": "2026-12-24T00:00Z",
-     "espn_teams": [
-      "2168",
-      "2545"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": -16.5,
-    "homeOdds": -112.0,
-    "awayOdds": -108.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 8.5
-  },
-  {
-   "gid": "401920577",
-   "game": "SJU @ HALL",
-   "date": "2026-12-24T01:00Z",
-   "spread": "SJU -7.5",
-   "total": 140.5,
-   "home": {
-    "abbr": "HALL",
-    "name": "Seton Hall",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2550.png",
-    "record": "12-1",
-    "ml": 278,
-    "fair": 0.25392767868251687,
-    "off": 32,
+    "abbr": "SYR",
+    "name": "Syracuse",
+    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/183.png",
+    "record": "11-2",
+    "ml": -106,
+    "fair": 0.4923674110258199,
+    "off": 80,
     "def": 98,
-    "ptsFor": 73.61539,
-    "ptsAgainst": 61.0,
+    "ptsFor": 83.15385,
+    "ptsAgainst": 62.0,
     "last5": "5-0"
    },
-   "away": {
-    "abbr": "SJU",
-    "name": "St John's",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2599.png",
-    "record": "11-2",
-    "ml": -349,
-    "fair": 0.746072321317483,
-    "off": 90,
-    "def": 74,
-    "ptsFor": 86.61539,
-    "ptsAgainst": 68.69231,
-    "last5": "4-1"
-   },
-   "winner": "SJU",
-   "winChance": 0.746072321317483,
+   "winner": "FSU",
+   "winChance": 0.50763258897418,
    "pick": {
-    "abbr": "SJU",
-    "ml": -349,
-    "fair": 0.746072321317483
+    "abbr": "FSU",
+    "ml": -113,
+    "fair": 0.50763258897418
    },
    "props": [],
-   "kalshi": [
-    {
-     "title": "Over 116.5 points",
-     "yes_ask": 0.95,
-     "kind": "total",
-     "ticker": "KXNCAAMBTOTAL-26DEC23SJUHALL-117",
-     "game": "KXNCAAMBTOTAL-26DEC23SJUHALL",
-     "kickoff": "2026-12-24T01:00Z",
-     "espn_teams": [
-      "2550",
-      "2599"
-     ]
-    }
-   ],
+   "kalshi": [],
    "spreadBet": {
-    "home": 7.5,
-    "homeOdds": -103.0,
-    "awayOdds": -117.0,
+    "home": -1.5,
+    "homeOdds": -102.0,
+    "awayOdds": -118.0,
     "book": "DraftKings"
    },
-   "ourMargin": -2.7
-  },
-  {
-   "gid": "401921738",
-   "game": "IDHO @ ASU",
-   "date": "2026-12-24T01:00Z",
-   "spread": "ASU -21.5",
-   "total": 145.5,
-   "home": {
-    "abbr": "ASU",
-    "name": "Arizona St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/9.png",
-    "record": "9-3",
-    "ml": -4500,
-    "fair": 0.9535822401614531,
-    "off": 62,
-    "def": 80,
-    "ptsFor": 79.416664,
-    "ptsAgainst": 67.333336,
-    "last5": "4-1"
-   },
-   "away": {
-    "abbr": "IDHO",
-    "name": "Idaho",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/70.png",
-    "record": "6-7",
-    "ml": 2000,
-    "fair": 0.04641775983854692,
-    "off": 80,
-    "def": 49,
-    "ptsFor": 83.23077,
-    "ptsAgainst": 72.46154,
-    "last5": "2-3"
-   },
-   "winner": "ASU",
-   "winChance": 0.9535822401614531,
-   "pick": {
-    "abbr": "ASU",
-    "ml": -4500,
-    "fair": 0.9535822401614531
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Arizona St. wins by over 3.5 points",
-     "yes_ask": 0.96,
-     "kind": "spread",
-     "ticker": "KXNCAAMBSPREAD-26DEC23IDHOASU-ASU4",
-     "game": "KXNCAAMBSPREAD-26DEC23IDHOASU",
-     "kickoff": "2026-12-24T01:00Z",
-     "espn_teams": [
-      "9",
-      "70"
-     ]
-    },
-    {
-     "title": "Over 120.5 points",
-     "yes_ask": 0.95,
-     "kind": "total",
-     "ticker": "KXNCAAMBTOTAL-26DEC23IDHOASU-121",
-     "game": "KXNCAAMBTOTAL-26DEC23IDHOASU",
-     "kickoff": "2026-12-24T01:00Z",
-     "espn_teams": [
-      "9",
-      "70"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": -21.5,
-    "homeOdds": -108.0,
-    "awayOdds": -112.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 0.7
+   "ourMargin": -4.2
   }
  ]
 }

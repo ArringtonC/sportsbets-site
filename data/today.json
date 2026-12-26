@@ -1,20 +1,7 @@
 {
- "asOf": "2026-12-23T17:21",
+ "asOf": "2026-12-26T13:41",
  "week": 16,
  "legs": [
-  {
-   "gid": "401873140",
-   "abbr": "HOU",
-   "name": "Texans",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-   "opp": "PHI",
-   "home": false,
-   "ml": -359,
-   "fair": 0.7516677216730778,
-   "spread": "HOU -7",
-   "total": 35.5,
-   "date": "2026-12-25T01:15Z"
-  },
   {
    "gid": "401873145",
    "abbr": "CIN",
@@ -22,9 +9,9 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
    "opp": "IND",
    "home": false,
-   "ml": -336,
-   "fair": 0.7408710536325599,
-   "spread": "CIN -7",
+   "ml": -474,
+   "fair": 0.7940866271102534,
+   "spread": "CIN -9.5",
    "total": 53.5,
    "date": "2026-12-26T21:30Z"
   },
@@ -35,10 +22,10 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
    "opp": "WSH",
    "home": true,
-   "ml": -315,
-   "fair": 0.7293331159302137,
+   "ml": -330,
+   "fair": 0.7374526804249603,
    "spread": "MIN -7",
-   "total": 42.5,
+   "total": 41.5,
    "date": "2026-12-27T01:00Z"
   },
   {
@@ -48,10 +35,10 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
    "opp": "ARI",
    "home": true,
-   "ml": -273,
-   "fair": 0.7033844392136904,
-   "spread": "NO -6",
-   "total": 44.5,
+   "ml": -274,
+   "fair": 0.7035886380928227,
+   "spread": "NO -6.5",
+   "total": 45.5,
    "date": "2026-12-27T18:00Z"
   },
   {
@@ -61,11 +48,24 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
    "opp": "NYG",
    "home": true,
-   "ml": -260,
-   "fair": 0.6939816388983339,
-   "spread": "DET -5.5",
+   "ml": -272,
+   "fair": 0.7025332650972365,
+   "spread": "DET -6",
    "total": 50.5,
    "date": "2026-12-29T01:15Z"
+  },
+  {
+   "gid": "401873154",
+   "abbr": "JAX",
+   "name": "Jaguars",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+   "opp": "DAL",
+   "home": false,
+   "ml": -211,
+   "fair": 0.6518760634010925,
+   "spread": "JAX -3.5",
+   "total": 55.5,
+   "date": "2026-12-28T01:20Z"
   },
   {
    "gid": "401873150",
@@ -77,85 +77,20 @@
    "ml": -208,
    "fair": 0.6491707672680882,
    "spread": "LAC -4.5",
-   "total": 41.5,
+   "total": 42.5,
    "date": "2026-12-27T18:00Z"
   },
   {
-   "gid": "401873154",
-   "abbr": "JAX",
-   "name": "Jaguars",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-   "opp": "DAL",
+   "gid": "401873146",
+   "abbr": "TB",
+   "name": "Buccaneers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+   "opp": "ATL",
    "home": false,
-   "ml": -205,
-   "fair": 0.6455755040381151,
-   "spread": "JAX -3.5",
-   "total": 54.5,
-   "date": "2026-12-28T01:20Z"
-  },
-  {
-   "gid": "401873143",
-   "abbr": "SEA",
-   "name": "Seahawks",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-   "opp": "LAR",
-   "home": true,
-   "ml": -195,
-   "fair": 0.6348331992325309,
-   "spread": "SEA -3.5",
-   "total": 40.5,
-   "date": "2026-12-26T01:15Z"
-  },
-  {
-   "gid": "401873153",
-   "abbr": "SF",
-   "name": "49ers",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-   "opp": "KC",
-   "home": false,
-   "ml": -182,
-   "fair": 0.6192482177576151,
-   "spread": "SF -3",
-   "total": 46.5,
-   "date": "2026-12-27T21:25Z"
-  },
-  {
-   "gid": "401873141",
-   "abbr": "CHI",
-   "name": "Bears",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-   "opp": "GB",
-   "home": true,
-   "ml": -176,
-   "fair": 0.6126207051426006,
-   "spread": "CHI -3.5",
-   "total": 48.5,
-   "date": "2026-12-25T18:00Z"
-  },
-  {
-   "gid": "401873142",
-   "abbr": "BUF",
-   "name": "Bills",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-   "opp": "DEN",
-   "home": false,
-   "ml": -174,
-   "fair": 0.609708848498661,
-   "spread": "BUF -3",
-   "total": 52.5,
-   "date": "2026-12-25T21:30Z"
-  },
-  {
-   "gid": "401873144",
-   "abbr": "CAR",
-   "name": "Panthers",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-   "opp": "PIT",
-   "home": false,
-   "ml": -157,
-   "fair": 0.5863112484708004,
-   "spread": "CAR -3",
-   "total": 42.5,
+   "ml": -172,
+   "fair": 0.6067545685866297,
+   "spread": "TB -3.5",
+   "total": 41.5,
    "date": "2026-12-27T18:00Z"
   },
   {
@@ -165,8 +100,8 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
    "opp": "CLE",
    "home": true,
-   "ml": -155,
-   "fair": 0.5840469782236358,
+   "ml": -157,
+   "fair": 0.5873540887268991,
    "spread": "BAL -3",
    "total": 41.5,
    "date": "2026-12-27T18:00Z"
@@ -178,22 +113,35 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
    "opp": "TEN",
    "home": true,
-   "ml": -153,
-   "fair": 0.5817490494296578,
+   "ml": -156,
+   "fair": 0.5857068876229934,
    "spread": "LV -3",
    "total": 51.5,
    "date": "2026-12-27T21:05Z"
   },
   {
-   "gid": "401873146",
-   "abbr": "TB",
-   "name": "Buccaneers",
-   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-   "opp": "ATL",
+   "gid": "401873153",
+   "abbr": "SF",
+   "name": "49ers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+   "opp": "KC",
    "home": false,
-   "ml": -151,
-   "fair": 0.5783496841822336,
-   "spread": "TB -3",
+   "ml": -154,
+   "fair": 0.5823742190069057,
+   "spread": "SF -2.5",
+   "total": 46.5,
+   "date": "2026-12-27T21:25Z"
+  },
+  {
+   "gid": "401873144",
+   "abbr": "CAR",
+   "name": "Panthers",
+   "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+   "opp": "PIT",
+   "home": false,
+   "ml": -153,
+   "fair": 0.5806884664467905,
+   "spread": "CAR -3",
    "total": 42.5,
    "date": "2026-12-27T18:00Z"
   },
@@ -204,8 +152,8 @@
    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
    "opp": "NE",
    "home": true,
-   "ml": -141,
-   "fair": 0.5616508121282673,
+   "ml": -138,
+   "fair": 0.5571763480072937,
    "spread": "NYJ -2.5",
    "total": 40.5,
    "date": "2026-12-27T18:00Z"
@@ -214,45 +162,45 @@
  "parlays": {
   "2": {
    "legs": [
-    "HOU",
-    "CIN"
-   ],
-   "decimal": 1.6590728213290888,
-   "american": -152,
-   "prob": 0.556888856937519
-  },
-  "3": {
-   "legs": [
-    "HOU",
     "CIN",
     "MIN"
    ],
-   "decimal": 2.185762605878006,
-   "american": 119,
-   "prob": 0.4061574852570557
+   "decimal": 1.5779312108426033,
+   "american": -173,
+   "prob": 0.5856013116520723
   },
-  "4": {
+  "3": {
    "legs": [
-    "HOU",
     "CIN",
     "MIN",
     "NO"
    ],
-   "decimal": 2.9864082490567627,
-   "american": 199,
-   "prob": 0.28568485499997687
+   "decimal": 2.153818514069831,
+   "american": 115,
+   "prob": 0.41202242933065214
   },
-  "5": {
+  "4": {
    "legs": [
-    "HOU",
     "CIN",
     "MIN",
     "NO",
     "DET"
    ],
-   "decimal": 4.1350268063862865,
-   "american": 314,
-   "prob": 0.19826004388131682
+   "decimal": 2.945663556007269,
+   "american": 195,
+   "prob": 0.2894594625709584
+  },
+  "5": {
+   "legs": [
+    "CIN",
+    "MIN",
+    "NO",
+    "DET",
+    "JAX"
+   ],
+   "decimal": 4.3417126346837,
+   "american": 334,
+   "prob": 0.18869169497495222
   }
  },
  "record": {
@@ -285,518 +233,6 @@
   {
    "kind": "anytime TD",
    "line": "yes",
-   "player": "DeVonta Smith",
-   "pos": "WR",
-   "games": 9,
-   "over": 5,
-   "avg": 0.67,
-   "chance": 0.467,
-   "team": "PHI",
-   "game": "HOU @ PHI",
-   "teammatesOut": [
-    "Darius Cooper (WR)"
-   ]
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Nico Collins",
-   "pos": "WR",
-   "games": 12,
-   "over": 5,
-   "avg": 0.5,
-   "chance": 0.384,
-   "team": "HOU",
-   "game": "HOU @ PHI",
-   "teammatesOut": [
-    "Marlin Klein (TE)"
-   ]
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Marvin Harrison Jr.",
-   "pos": "WR",
-   "games": 11,
-   "over": 4,
-   "avg": 0.36,
-   "chance": 0.301,
-   "team": "HOU",
-   "game": "HOU @ PHI",
-   "teammatesOut": [
-    "Marlin Klein (TE)"
-   ]
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Jawhar Jordan",
-   "pos": "RB",
-   "games": 3,
-   "over": 1,
-   "avg": 0.33,
-   "chance": 0.277,
-   "team": "HOU",
-   "game": "HOU @ PHI",
-   "teammatesOut": [
-    "Marlin Klein (TE)"
-   ]
-  },
-  {
-   "kind": "pass yds",
-   "line": 217.5,
-   "player": "C.J. Stroud",
-   "pos": "QB",
-   "team": "HOU",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 10,
-   "avg": 266.4,
-   "chance": 0.711,
-   "game": "HOU @ PHI",
-   "ask": null
-  },
-  {
-   "kind": "rush yds",
-   "line": 55.5,
-   "player": "Tank Bigsby",
-   "pos": "RB",
-   "team": "PHI",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 6,
-   "over": 0,
-   "avg": 18.2,
-   "chance": 0.042,
-   "game": "HOU @ PHI"
-  },
-  {
-   "kind": "rec yds",
-   "line": 55.5,
-   "player": "DeVonta Smith",
-   "pos": "WR",
-   "team": "PHI",
-   "teammatesOut": [
-    "Darius Cooper (WR)"
-   ],
-   "lift": 1.0,
-   "games": 9,
-   "over": 6,
-   "avg": 78.9,
-   "chance": 0.661,
-   "game": "HOU @ PHI",
-   "ask": null
-  },
-  {
-   "kind": "receptions",
-   "line": 4.5,
-   "player": "DeVonta Smith",
-   "pos": "WR",
-   "team": "PHI",
-   "teammatesOut": [
-    "Darius Cooper (WR)"
-   ],
-   "lift": 1.0,
-   "games": 9,
-   "over": 5,
-   "avg": 5.6,
-   "chance": 0.621,
-   "game": "HOU @ PHI"
-  },
-  {
-   "kind": "pass TDs",
-   "line": 1.5,
-   "player": "C.J. Stroud",
-   "pos": "QB",
-   "team": "HOU",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 8,
-   "avg": 1.9,
-   "chance": 0.632,
-   "game": "HOU @ PHI",
-   "ask": 0.42
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "D'Andre Swift",
-   "pos": "RB",
-   "games": 13,
-   "over": 8,
-   "avg": 1.0,
-   "chance": 0.613,
-   "team": "CHI",
-   "game": "GB @ CHI",
-   "teammatesOut": [],
-   "ask": 0.46
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Josh Jacobs",
-   "pos": "RB",
-   "games": 6,
-   "over": 4,
-   "avg": 0.83,
-   "chance": 0.531,
-   "team": "GB",
-   "game": "GB @ CHI",
-   "teammatesOut": []
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Christian Watson",
-   "pos": "WR",
-   "games": 14,
-   "over": 9,
-   "avg": 0.79,
-   "chance": 0.529,
-   "team": "GB",
-   "game": "GB @ CHI",
-   "teammatesOut": []
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Kyle Monangai",
-   "pos": "RB",
-   "games": 9,
-   "over": 5,
-   "avg": 0.78,
-   "chance": 0.518,
-   "team": "CHI",
-   "game": "GB @ CHI",
-   "teammatesOut": []
-  },
-  {
-   "kind": "pass yds",
-   "line": 268.5,
-   "player": "Jordan Love",
-   "pos": "QB",
-   "team": "GB",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 9,
-   "avg": 276.9,
-   "chance": 0.537,
-   "game": "GB @ CHI"
-  },
-  {
-   "kind": "rec yds",
-   "line": 75.5,
-   "player": "Matthew Golden",
-   "pos": "WR",
-   "team": "GB",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 8,
-   "avg": 82.9,
-   "chance": 0.57,
-   "game": "GB @ CHI",
-   "ask": null
-  },
-  {
-   "kind": "rush yds",
-   "line": 56.5,
-   "player": "Josh Jacobs",
-   "pos": "RB",
-   "team": "GB",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 6,
-   "over": 3,
-   "avg": 51.2,
-   "chance": 0.429,
-   "game": "GB @ CHI"
-  },
-  {
-   "kind": "receptions",
-   "line": 5.5,
-   "player": "Matthew Golden",
-   "pos": "WR",
-   "team": "GB",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 7,
-   "avg": 5.2,
-   "chance": 0.445,
-   "game": "GB @ CHI"
-  },
-  {
-   "kind": "pass TDs",
-   "line": 1.5,
-   "player": "Jordan Love",
-   "pos": "QB",
-   "team": "GB",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 11,
-   "avg": 2.1,
-   "chance": 0.716,
-   "game": "GB @ CHI",
-   "ask": 0.53
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "James Cook III",
-   "pos": "RB",
-   "games": 14,
-   "over": 12,
-   "avg": 1.0,
-   "chance": 0.615,
-   "team": "BUF",
-   "game": "BUF @ DEN",
-   "teammatesOut": [],
-   "ask": 0.62
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Jonah Coleman",
-   "pos": "RB",
-   "games": 9,
-   "over": 7,
-   "avg": 1.0,
-   "chance": 0.605,
-   "team": "DEN",
-   "game": "BUF @ DEN",
-   "teammatesOut": [],
-   "ask": 0.52
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Josh Allen",
-   "pos": "QB",
-   "games": 14,
-   "over": 8,
-   "avg": 0.86,
-   "chance": 0.56,
-   "team": "BUF",
-   "game": "BUF @ DEN",
-   "teammatesOut": []
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Pat Bryant",
-   "pos": "WR",
-   "games": 10,
-   "over": 5,
-   "avg": 0.6,
-   "chance": 0.436,
-   "team": "DEN",
-   "game": "BUF @ DEN",
-   "teammatesOut": []
-  },
-  {
-   "kind": "pass yds",
-   "line": 240.5,
-   "player": "Josh Allen",
-   "pos": "QB",
-   "team": "BUF",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 8,
-   "avg": 241.2,
-   "chance": 0.504,
-   "game": "BUF @ DEN"
-  },
-  {
-   "kind": "rush yds",
-   "line": 92.5,
-   "player": "James Cook III",
-   "pos": "RB",
-   "team": "BUF",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 9,
-   "avg": 102.9,
-   "chance": 0.621,
-   "game": "BUF @ DEN",
-   "ask": null
-  },
-  {
-   "kind": "rec yds",
-   "line": 61.5,
-   "player": "Pat Bryant",
-   "pos": "WR",
-   "team": "DEN",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 10,
-   "over": 3,
-   "avg": 54.1,
-   "chance": 0.408,
-   "game": "BUF @ DEN"
-  },
-  {
-   "kind": "receptions",
-   "line": 4.5,
-   "player": "DJ Moore",
-   "pos": "WR",
-   "team": "BUF",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 12,
-   "over": 5,
-   "avg": 4.2,
-   "chance": 0.445,
-   "game": "BUF @ DEN"
-  },
-  {
-   "kind": "pass TDs",
-   "line": 1.5,
-   "player": "Josh Allen",
-   "pos": "QB",
-   "team": "BUF",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 7,
-   "avg": 1.7,
-   "chance": 0.567,
-   "game": "BUF @ DEN"
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "games": 14,
-   "over": 10,
-   "avg": 1.07,
-   "chance": 0.639,
-   "team": "SEA",
-   "game": "LAR @ SEA",
-   "teammatesOut": [],
-   "ask": 0.5
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Kyren Williams",
-   "pos": "RB",
-   "games": 14,
-   "over": 8,
-   "avg": 0.64,
-   "chance": 0.462,
-   "team": "LAR",
-   "game": "LAR @ SEA",
-   "teammatesOut": []
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Blake Corum",
-   "pos": "RB",
-   "games": 14,
-   "over": 8,
-   "avg": 0.57,
-   "chance": 0.425,
-   "team": "LAR",
-   "game": "LAR @ SEA",
-   "teammatesOut": []
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Cooper Kupp",
-   "pos": "WR",
-   "games": 14,
-   "over": 6,
-   "avg": 0.43,
-   "chance": 0.343,
-   "team": "SEA",
-   "game": "LAR @ SEA",
-   "teammatesOut": []
-  },
-  {
-   "kind": "pass yds",
-   "line": 220.5,
-   "player": "Sam Darnold",
-   "pos": "QB",
-   "team": "SEA",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 11,
-   "over": 5,
-   "avg": 207.4,
-   "chance": 0.443,
-   "game": "LAR @ SEA"
-  },
-  {
-   "kind": "rec yds",
-   "line": 93.5,
-   "player": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "team": "SEA",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 10,
-   "avg": 115.2,
-   "chance": 0.688,
-   "game": "LAR @ SEA",
-   "ask": null
-  },
-  {
-   "kind": "rush yds",
-   "line": 75.5,
-   "player": "Blake Corum",
-   "pos": "RB",
-   "team": "LAR",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 7,
-   "avg": 77.1,
-   "chance": 0.513,
-   "game": "LAR @ SEA"
-  },
-  {
-   "kind": "receptions",
-   "line": 6.5,
-   "player": "Jaxon Smith-Njigba",
-   "pos": "WR",
-   "team": "SEA",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 9,
-   "avg": 7.1,
-   "chance": 0.601,
-   "game": "LAR @ SEA",
-   "ask": 0.53
-  },
-  {
-   "kind": "pass TDs",
-   "line": 1.5,
-   "player": "Matthew Stafford",
-   "pos": "QB",
-   "team": "LAR",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 7,
-   "avg": 1.6,
-   "chance": 0.521,
-   "game": "LAR @ SEA"
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
    "player": "Jonathan Taylor",
    "pos": "RB",
    "games": 14,
@@ -819,7 +255,8 @@
    "chance": 0.472,
    "team": "CIN",
    "game": "CIN @ IND",
-   "teammatesOut": []
+   "teammatesOut": [],
+   "ask": 0.52
   },
   {
    "kind": "anytime TD",
@@ -849,7 +286,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 296.5,
+   "line": 298.5,
    "player": "Joe Burrow",
    "pos": "QB",
    "team": "CIN",
@@ -858,27 +295,26 @@
    "games": 14,
    "over": 5,
    "avg": 286.9,
-   "chance": 0.459,
+   "chance": 0.451,
    "game": "CIN @ IND"
   },
   {
    "kind": "rec yds",
-   "line": 94.5,
+   "line": 99.5,
    "player": "Ja'Marr Chase",
    "pos": "WR",
    "team": "CIN",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 14,
-   "over": 6,
+   "over": 5,
    "avg": 92.6,
-   "chance": 0.489,
-   "game": "CIN @ IND",
-   "ask": null
+   "chance": 0.458,
+   "game": "CIN @ IND"
   },
   {
    "kind": "rush yds",
-   "line": 58.5,
+   "line": 56.5,
    "player": "Jonathan Taylor",
    "pos": "RB",
    "team": "IND",
@@ -887,7 +323,7 @@
    "games": 14,
    "over": 9,
    "avg": 72.6,
-   "chance": 0.65,
+   "chance": 0.671,
    "game": "CIN @ IND",
    "ask": null
   },
@@ -977,31 +413,31 @@
   },
   {
    "kind": "pass yds",
-   "line": 240.5,
+   "line": 243.5,
    "player": "Kirk Cousins",
    "pos": "QB",
    "team": "MIN",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 15,
-   "over": 10,
+   "over": 9,
    "avg": 258.5,
-   "chance": 0.584,
+   "chance": 0.57,
    "game": "WSH @ MIN",
    "ask": null
   },
   {
    "kind": "rec yds",
-   "line": 78.5,
+   "line": 80.5,
    "player": "Justin Jefferson",
    "pos": "WR",
    "team": "MIN",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 13,
-   "over": 5,
+   "over": 4,
    "avg": 75.6,
-   "chance": 0.476,
+   "chance": 0.459,
    "game": "WSH @ MIN"
   },
   {
@@ -1021,16 +457,16 @@
   },
   {
    "kind": "receptions",
-   "line": 6.5,
+   "line": 7.5,
    "player": "Justin Jefferson",
    "pos": "WR",
    "team": "MIN",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 13,
-   "over": 7,
+   "over": 5,
    "avg": 6.4,
-   "chance": 0.485,
+   "chance": 0.356,
    "game": "WSH @ MIN"
   },
   {
@@ -1051,20 +487,6 @@
   {
    "kind": "anytime TD",
    "line": "yes",
-   "player": "Bijan Robinson",
-   "pos": "RB",
-   "games": 14,
-   "over": 7,
-   "avg": 0.64,
-   "chance": 0.462,
-   "team": "ATL",
-   "game": "TB @ ATL",
-   "teammatesOut": [],
-   "ask": null
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
    "player": "Brian Robinson Jr.",
    "pos": "RB",
    "games": 7,
@@ -1073,7 +495,10 @@
    "chance": 0.416,
    "team": "ATL",
    "game": "TB @ ATL",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Bijan Robinson (RB)",
+    "Drake London (WR)"
+   ],
    "ask": null
   },
   {
@@ -1087,7 +512,10 @@
    "chance": 0.298,
    "team": "ATL",
    "game": "TB @ ATL",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Bijan Robinson (RB)",
+    "Drake London (WR)"
+   ]
   },
   {
    "kind": "anytime TD",
@@ -1105,23 +533,38 @@
    ]
   },
   {
+   "kind": "anytime TD",
+   "line": "yes",
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "games": 12,
+   "over": 3,
+   "avg": 0.33,
+   "chance": 0.282,
+   "team": "TB",
+   "game": "TB @ ATL",
+   "teammatesOut": [
+    "Bucky Irving (RB)"
+   ]
+  },
+  {
    "kind": "pass yds",
-   "line": 217.5,
+   "line": 212.5,
    "player": "Baker Mayfield",
    "pos": "QB",
    "team": "TB",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 11,
-   "over": 4,
+   "over": 6,
    "avg": 194.5,
-   "chance": 0.404,
+   "chance": 0.424,
    "game": "TB @ ATL",
    "ask": null
   },
   {
    "kind": "rush yds",
-   "line": 75.5,
+   "line": 74.5,
    "player": "Sean Tucker",
    "pos": "RB",
    "team": "TB",
@@ -1132,7 +575,7 @@
    "games": 12,
    "over": 1,
    "avg": 16.4,
-   "chance": 0.15,
+   "chance": 0.155,
    "game": "TB @ ATL"
   },
   {
@@ -1141,7 +584,9 @@
    "player": "Kyle Pitts Sr.",
    "pos": "TE",
    "team": "ATL",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Drake London (WR)"
+   ],
    "lift": 1.0,
    "games": 14,
    "over": 4,
@@ -1155,13 +600,16 @@
    "player": "Kyle Pitts Sr.",
    "pos": "TE",
    "team": "ATL",
-   "teammatesOut": [],
-   "lift": 1.0,
+   "teammatesOut": [
+    "Drake London (WR)"
+   ],
+   "lift": 1.181,
    "games": 14,
    "over": 4,
    "avg": 3.2,
-   "chance": 0.233,
-   "game": "TB @ ATL"
+   "chance": 0.368,
+   "game": "TB @ ATL",
+   "ask": null
   },
   {
    "kind": "pass TDs",
@@ -1188,7 +636,10 @@
    "chance": 0.343,
    "team": "LAC",
    "game": "LAC @ MIA",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Tre' Harris (WR)"
+   ],
+   "ask": 0.49
   },
   {
    "kind": "anytime TD",
@@ -1201,7 +652,9 @@
    "chance": 0.301,
    "team": "LAC",
    "game": "LAC @ MIA",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Tre' Harris (WR)"
+   ]
   },
   {
    "kind": "anytime TD",
@@ -1214,7 +667,9 @@
    "chance": 0.282,
    "team": "MIA",
    "game": "LAC @ MIA",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Jalen Reagor (WR)"
+   ]
   },
   {
    "kind": "anytime TD",
@@ -1227,11 +682,13 @@
    "chance": 0.281,
    "team": "MIA",
    "game": "LAC @ MIA",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Jalen Reagor (WR)"
+   ]
   },
   {
    "kind": "pass yds",
-   "line": 219.5,
+   "line": 222.5,
    "player": "Justin Herbert",
    "pos": "QB",
    "team": "LAC",
@@ -1240,13 +697,13 @@
    "games": 13,
    "over": 4,
    "avg": 200.2,
-   "chance": 0.385,
+   "chance": 0.368,
    "game": "LAC @ MIA",
    "ask": null
   },
   {
    "kind": "rush yds",
-   "line": 68.5,
+   "line": 69.5,
    "player": "Omarion Hampton",
    "pos": "RB",
    "team": "LAC",
@@ -1255,37 +712,40 @@
    "games": 14,
    "over": 4,
    "avg": 57.7,
-   "chance": 0.353,
-   "game": "LAC @ MIA",
-   "ask": null
+   "chance": 0.34,
+   "game": "LAC @ MIA"
   },
   {
    "kind": "rec yds",
-   "line": 62.5,
+   "line": 63.5,
    "player": "Ladd McConkey",
    "pos": "WR",
    "team": "LAC",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Tre' Harris (WR)"
+   ],
    "lift": 1.0,
    "games": 11,
    "over": 4,
    "avg": 51.5,
-   "chance": 0.369,
+   "chance": 0.358,
    "game": "LAC @ MIA",
    "ask": null
   },
   {
    "kind": "receptions",
-   "line": 5.5,
+   "line": 4.5,
    "player": "Ladd McConkey",
    "pos": "WR",
    "team": "LAC",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Tre' Harris (WR)"
+   ],
    "lift": 1.0,
    "games": 11,
-   "over": 2,
+   "over": 4,
    "avg": 3.5,
-   "chance": 0.16,
+   "chance": 0.314,
    "game": "LAC @ MIA"
   },
   {
@@ -1360,21 +820,21 @@
   },
   {
    "kind": "pass yds",
-   "line": 243.5,
+   "line": 239.5,
    "player": "Spencer Rattler",
    "pos": "QB",
    "team": "NO",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 6,
-   "over": 1,
+   "over": 2,
    "avg": 113.7,
-   "chance": 0.18,
+   "chance": 0.187,
    "game": "ARI @ NO"
   },
   {
    "kind": "rec yds",
-   "line": 68.5,
+   "line": 69.5,
    "player": "Chris Olave",
    "pos": "WR",
    "team": "NO",
@@ -1385,13 +845,13 @@
    "games": 14,
    "over": 9,
    "avg": 89.6,
-   "chance": 0.67,
+   "chance": 0.662,
    "game": "ARI @ NO",
-   "ask": null
+   "ask": 0.52
   },
   {
    "kind": "rush yds",
-   "line": 49.5,
+   "line": 50.5,
    "player": "Travis Etienne Jr.",
    "pos": "RB",
    "team": "NO",
@@ -1400,9 +860,9 @@
    "games": 9,
    "over": 3,
    "avg": 50.1,
-   "chance": 0.508,
+   "chance": 0.495,
    "game": "ARI @ NO",
-   "ask": 0.54
+   "ask": null
   },
   {
    "kind": "receptions",
@@ -1487,7 +947,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 213.5,
+   "line": 210.5,
    "player": "Geno Smith",
    "pos": "QB",
    "team": "NYJ",
@@ -1496,27 +956,27 @@
    "games": 14,
    "over": 8,
    "avg": 219.8,
-   "chance": 0.535,
-   "game": "NE @ NYJ"
-  },
-  {
-   "kind": "rush yds",
-   "line": 61.5,
-   "player": "Braelon Allen",
-   "pos": "RB",
-   "team": "NYJ",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 14,
-   "over": 7,
-   "avg": 65.4,
-   "chance": 0.539,
+   "chance": 0.551,
    "game": "NE @ NYJ",
    "ask": null
   },
   {
+   "kind": "rush yds",
+   "line": 67.5,
+   "player": "Rhamondre Stevenson",
+   "pos": "RB",
+   "team": "NE",
+   "teammatesOut": [],
+   "lift": 1.0,
+   "games": 14,
+   "over": 4,
+   "avg": 51.4,
+   "chance": 0.297,
+   "game": "NE @ NYJ"
+  },
+  {
    "kind": "rec yds",
-   "line": 56.5,
+   "line": 53.5,
    "player": "Garrett Wilson",
    "pos": "WR",
    "team": "NYJ",
@@ -1525,7 +985,7 @@
    "games": 13,
    "over": 8,
    "avg": 68.4,
-   "chance": 0.654,
+   "chance": 0.69,
    "game": "NE @ NYJ",
    "ask": null
   },
@@ -1569,7 +1029,9 @@
    "chance": 0.724,
    "team": "CAR",
    "game": "CAR @ PIT",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Darren Waller (TE)"
+   ],
    "ask": 0.61
   },
   {
@@ -1583,20 +1045,9 @@
    "chance": 0.425,
    "team": "CAR",
    "game": "CAR @ PIT",
-   "teammatesOut": []
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Pat Freiermuth",
-   "pos": "TE",
-   "games": 14,
-   "over": 6,
-   "avg": 0.5,
-   "chance": 0.385,
-   "team": "PIT",
-   "game": "CAR @ PIT",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Darren Waller (TE)"
+   ]
   },
   {
    "kind": "anytime TD",
@@ -1609,7 +1060,24 @@
    "chance": 0.343,
    "team": "CAR",
    "game": "CAR @ PIT",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Darren Waller (TE)"
+   ]
+  },
+  {
+   "kind": "anytime TD",
+   "line": "yes",
+   "player": "Jalen Coker",
+   "pos": "WR",
+   "games": 13,
+   "over": 3,
+   "avg": 0.31,
+   "chance": 0.264,
+   "team": "CAR",
+   "game": "CAR @ PIT",
+   "teammatesOut": [
+    "Darren Waller (TE)"
+   ]
   },
   {
    "kind": "pass yds",
@@ -1628,32 +1096,34 @@
   },
   {
    "kind": "rush yds",
-   "line": 87.5,
+   "line": 81.5,
    "player": "Chuba Hubbard",
    "pos": "RB",
    "team": "CAR",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 14,
-   "over": 7,
+   "over": 8,
    "avg": 96.7,
-   "chance": 0.577,
-   "game": "CAR @ PIT"
+   "chance": 0.626,
+   "game": "CAR @ PIT",
+   "ask": null
   },
   {
    "kind": "rec yds",
-   "line": 67.5,
+   "line": 69.5,
    "player": "Tetairoa McMillan",
    "pos": "WR",
    "team": "CAR",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Darren Waller (TE)"
+   ],
    "lift": 1.0,
    "games": 14,
    "over": 9,
    "avg": 81.7,
-   "chance": 0.616,
-   "game": "CAR @ PIT",
-   "ask": null
+   "chance": 0.6,
+   "game": "CAR @ PIT"
   },
   {
    "kind": "receptions",
@@ -1661,7 +1131,9 @@
    "player": "Tetairoa McMillan",
    "pos": "WR",
    "team": "CAR",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Darren Waller (TE)"
+   ],
    "lift": 1.0,
    "games": 14,
    "over": 5,
@@ -1738,7 +1210,7 @@
   },
   {
    "kind": "pass yds",
-   "line": 230.5,
+   "line": 224.5,
    "player": "Jacoby Brissett",
    "pos": "QB",
    "team": "BAL",
@@ -1747,12 +1219,12 @@
    "games": 13,
    "over": 8,
    "avg": 236.2,
-   "chance": 0.529,
+   "chance": 0.559,
    "game": "CLE @ BAL"
   },
   {
    "kind": "rec yds",
-   "line": 70.5,
+   "line": 68.5,
    "player": "Zay Flowers",
    "pos": "WR",
    "team": "BAL",
@@ -1761,13 +1233,13 @@
    "games": 13,
    "over": 8,
    "avg": 80.2,
-   "chance": 0.584,
+   "chance": 0.6,
    "game": "CLE @ BAL",
    "ask": null
   },
   {
    "kind": "rush yds",
-   "line": 60.5,
+   "line": 58.5,
    "player": "Derrick Henry",
    "pos": "RB",
    "team": "BAL",
@@ -1776,7 +1248,7 @@
    "games": 14,
    "over": 7,
    "avg": 67.3,
-   "chance": 0.579,
+   "chance": 0.601,
    "game": "CLE @ BAL",
    "ask": null
   },
@@ -1819,7 +1291,9 @@
    "chance": 0.462,
    "team": "TEN",
    "game": "TEN @ LV",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Carnell Tate (WR)"
+   ],
    "ask": 0.66
   },
   {
@@ -1833,7 +1307,10 @@
    "chance": 0.436,
    "team": "LV",
    "game": "TEN @ LV",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Michael Mayer (TE)"
+   ],
+   "ask": 0.47
   },
   {
    "kind": "anytime TD",
@@ -1846,7 +1323,9 @@
    "chance": 0.343,
    "team": "LV",
    "game": "TEN @ LV",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Michael Mayer (TE)"
+   ]
   },
   {
    "kind": "anytime TD",
@@ -1859,25 +1338,27 @@
    "chance": 0.343,
    "team": "LV",
    "game": "TEN @ LV",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Michael Mayer (TE)"
+   ]
   },
   {
    "kind": "pass yds",
-   "line": 230.5,
+   "line": 237.5,
    "player": "Cam Ward",
    "pos": "QB",
    "team": "TEN",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 14,
-   "over": 7,
+   "over": 6,
    "avg": 214.6,
-   "chance": 0.411,
+   "chance": 0.373,
    "game": "TEN @ LV"
   },
   {
    "kind": "rush yds",
-   "line": 87.5,
+   "line": 88.5,
    "player": "Tony Pollard",
    "pos": "RB",
    "team": "TEN",
@@ -1886,38 +1367,41 @@
    "games": 14,
    "over": 5,
    "avg": 80.2,
-   "chance": 0.418,
+   "chance": 0.407,
    "game": "TEN @ LV"
   },
   {
    "kind": "rec yds",
-   "line": 79.5,
+   "line": 78.5,
    "player": "Brock Bowers",
    "pos": "TE",
    "team": "LV",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Michael Mayer (TE)"
+   ],
    "lift": 1.0,
    "games": 10,
    "over": 6,
    "avg": 84.1,
-   "chance": 0.559,
+   "chance": 0.572,
    "game": "TEN @ LV",
-   "ask": 0.5
+   "ask": null
   },
   {
    "kind": "receptions",
    "line": 5.5,
-   "player": "Brock Bowers",
-   "pos": "TE",
-   "team": "LV",
-   "teammatesOut": [],
-   "lift": 1.0,
-   "games": 10,
-   "over": 7,
-   "avg": 6.2,
-   "chance": 0.607,
-   "game": "TEN @ LV",
-   "ask": null
+   "player": "Xavier Restrepo",
+   "pos": "WR",
+   "team": "TEN",
+   "teammatesOut": [
+    "Carnell Tate (WR)"
+   ],
+   "lift": 1.181,
+   "games": 7,
+   "over": 2,
+   "avg": 3.4,
+   "chance": 0.346,
+   "game": "TEN @ LV"
   },
   {
    "kind": "pass TDs",
@@ -1958,7 +1442,10 @@
    "chance": 0.684,
    "team": "SF",
    "game": "SF @ KC",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Deebo Samuel Sr. (WR)",
+    "Mike Evans (WR)"
+   ],
    "ask": 0.63
   },
   {
@@ -1972,24 +1459,27 @@
    "chance": 0.529,
    "team": "SF",
    "game": "SF @ KC",
-   "teammatesOut": []
+   "teammatesOut": [
+    "Deebo Samuel Sr. (WR)",
+    "Mike Evans (WR)"
+   ]
   },
   {
    "kind": "anytime TD",
    "line": "yes",
-   "player": "Deebo Samuel Sr.",
-   "pos": "WR",
-   "games": 10,
-   "over": 4,
-   "avg": 0.5,
-   "chance": 0.382,
-   "team": "SF",
+   "player": "Travis Kelce",
+   "pos": "TE",
+   "games": 14,
+   "over": 5,
+   "avg": 0.43,
+   "chance": 0.343,
+   "team": "KC",
    "game": "SF @ KC",
    "teammatesOut": []
   },
   {
    "kind": "pass yds",
-   "line": 260.5,
+   "line": 255.5,
    "player": "Brock Purdy",
    "pos": "QB",
    "team": "SF",
@@ -1998,12 +1488,12 @@
    "games": 13,
    "over": 7,
    "avg": 267.4,
-   "chance": 0.531,
+   "chance": 0.554,
    "game": "SF @ KC"
   },
   {
    "kind": "rush yds",
-   "line": 81.5,
+   "line": 78.5,
    "player": "Kenneth Walker III",
    "pos": "RB",
    "team": "KC",
@@ -2012,36 +1502,39 @@
    "games": 11,
    "over": 6,
    "avg": 100.4,
-   "chance": 0.657,
+   "chance": 0.68,
    "game": "SF @ KC",
    "ask": null
   },
   {
    "kind": "rec yds",
-   "line": 62.5,
-   "player": "Mike Evans",
-   "pos": "WR",
+   "line": 64.5,
+   "player": "George Kittle",
+   "pos": "TE",
    "team": "SF",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "Deebo Samuel Sr. (WR)",
+    "Mike Evans (WR)"
+   ],
    "lift": 1.0,
-   "games": 11,
-   "over": 5,
-   "avg": 67.8,
-   "chance": 0.563,
+   "games": 14,
+   "over": 6,
+   "avg": 54.4,
+   "chance": 0.342,
    "game": "SF @ KC"
   },
   {
    "kind": "receptions",
    "line": 5.5,
-   "player": "George Kittle",
+   "player": "Travis Kelce",
    "pos": "TE",
-   "team": "SF",
+   "team": "KC",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 14,
    "over": 3,
-   "avg": 4.2,
-   "chance": 0.221,
+   "avg": 4.3,
+   "chance": 0.274,
    "game": "SF @ KC"
   },
   {
@@ -2083,7 +1576,9 @@
    "chance": 0.547,
    "team": "JAX",
    "game": "JAX @ DAL",
-   "teammatesOut": []
+   "teammatesOut": [
+    "LeQuint Allen Jr. (RB)"
+   ]
   },
   {
    "kind": "anytime TD",
@@ -2109,7 +1604,9 @@
    "chance": 0.408,
    "team": "JAX",
    "game": "JAX @ DAL",
-   "teammatesOut": []
+   "teammatesOut": [
+    "LeQuint Allen Jr. (RB)"
+   ]
   },
   {
    "kind": "pass yds",
@@ -2127,7 +1624,7 @@
   },
   {
    "kind": "rec yds",
-   "line": 87.5,
+   "line": 89.5,
    "player": "CeeDee Lamb",
    "pos": "WR",
    "team": "DAL",
@@ -2136,37 +1633,39 @@
    "games": 14,
    "over": 7,
    "avg": 97.3,
-   "chance": 0.567,
-   "game": "JAX @ DAL"
+   "chance": 0.553,
+   "game": "JAX @ DAL",
+   "ask": 0.48
   },
   {
    "kind": "rush yds",
-   "line": 66.5,
+   "line": 67.5,
    "player": "Bhayshul Tuten",
    "pos": "RB",
    "team": "JAX",
-   "teammatesOut": [],
+   "teammatesOut": [
+    "LeQuint Allen Jr. (RB)"
+   ],
    "lift": 1.0,
    "games": 12,
    "over": 7,
    "avg": 65.9,
-   "chance": 0.49,
+   "chance": 0.472,
    "game": "JAX @ DAL"
   },
   {
    "kind": "receptions",
-   "line": 6.5,
+   "line": 7.5,
    "player": "CeeDee Lamb",
    "pos": "WR",
    "team": "DAL",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 14,
-   "over": 9,
+   "over": 5,
    "avg": 7.3,
-   "chance": 0.581,
-   "game": "JAX @ DAL",
-   "ask": null
+   "chance": 0.478,
+   "game": "JAX @ DAL"
   },
   {
    "kind": "pass TDs",
@@ -2182,6 +1681,20 @@
    "chance": 0.633,
    "game": "JAX @ DAL",
    "ask": 0.56
+  },
+  {
+   "kind": "anytime TD",
+   "line": "yes",
+   "player": "Jahmyr Gibbs",
+   "pos": "RB",
+   "games": 13,
+   "over": 12,
+   "avg": 1.62,
+   "chance": 0.782,
+   "team": "DET",
+   "game": "NYG @ DET",
+   "teammatesOut": [],
+   "ask": null
   },
   {
    "kind": "anytime TD",
@@ -2207,9 +1720,7 @@
    "chance": 0.462,
    "team": "DET",
    "game": "NYG @ DET",
-   "teammatesOut": [
-    "Jahmyr Gibbs (RB)"
-   ]
+   "teammatesOut": []
   },
   {
    "kind": "anytime TD",
@@ -2222,26 +1733,11 @@
    "chance": 0.425,
    "team": "DET",
    "game": "NYG @ DET",
-   "teammatesOut": [
-    "Jahmyr Gibbs (RB)"
-   ]
-  },
-  {
-   "kind": "anytime TD",
-   "line": "yes",
-   "player": "Tyrone Tracy Jr.",
-   "pos": "RB",
-   "games": 9,
-   "over": 3,
-   "avg": 0.44,
-   "chance": 0.349,
-   "team": "NYG",
-   "game": "NYG @ DET",
    "teammatesOut": []
   },
   {
    "kind": "pass yds",
-   "line": 256.5,
+   "line": 255.5,
    "player": "Jared Goff",
    "pos": "QB",
    "team": "DET",
@@ -2250,274 +1746,75 @@
    "games": 14,
    "over": 10,
    "avg": 267.1,
-   "chance": 0.548,
+   "chance": 0.553,
+   "game": "NYG @ DET"
+  },
+  {
+   "kind": "rush yds",
+   "line": 106.5,
+   "player": "Jahmyr Gibbs",
+   "pos": "RB",
+   "team": "DET",
+   "teammatesOut": [],
+   "lift": 1.0,
+   "games": 13,
+   "over": 7,
+   "avg": 113.1,
+   "chance": 0.551,
    "game": "NYG @ DET"
   },
   {
    "kind": "rec yds",
-   "line": 63.5,
-   "player": "Malik Nabers",
+   "line": 73.5,
+   "player": "Amon-Ra St. Brown",
    "pos": "WR",
-   "team": "NYG",
+   "team": "DET",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 14,
-   "over": 8,
-   "avg": 72.2,
-   "chance": 0.578,
+   "over": 7,
+   "avg": 80.4,
+   "chance": 0.564,
    "game": "NYG @ DET",
    "ask": null
   },
   {
    "kind": "receptions",
-   "line": 5.5,
-   "player": "Malik Nabers",
+   "line": 6.5,
+   "player": "Amon-Ra St. Brown",
    "pos": "WR",
-   "team": "NYG",
+   "team": "DET",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 14,
    "over": 8,
-   "avg": 6.0,
-   "chance": 0.568,
+   "avg": 6.9,
+   "chance": 0.562,
    "game": "NYG @ DET",
    "ask": null
   },
   {
    "kind": "pass TDs",
-   "line": 1.5,
+   "line": 2.5,
    "player": "Jared Goff",
    "pos": "QB",
    "team": "DET",
    "teammatesOut": [],
    "lift": 1.0,
    "games": 14,
-   "over": 8,
+   "over": 3,
    "avg": 1.7,
-   "chance": 0.575,
-   "game": "NYG @ DET",
-   "ask": null
+   "chance": 0.245,
+   "game": "NYG @ DET"
   }
  ],
  "injuries": {
-  "HOU @ PHI": [
-   {
-    "name": "Jalen Carter",
-    "team": "PHI",
-    "pos": "DT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Darius Cooper",
-    "team": "PHI",
-    "pos": "WR",
-    "status": "Out"
-   },
-   {
-    "name": "Riq Woolen",
-    "team": "PHI",
-    "pos": "CB",
-    "status": "Out"
-   },
-   {
-    "name": "Tank Dell",
-    "team": "HOU",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Marlin Klein",
-    "team": "HOU",
-    "pos": "TE",
-    "status": "Out"
-   },
-   {
-    "name": "Ed Ingram",
-    "team": "HOU",
-    "pos": "G",
-    "status": "Doubtful"
-   },
-   {
-    "name": "Logan Hall",
-    "team": "HOU",
-    "pos": "DE",
-    "status": "Questionable"
-   }
-  ],
-  "GB @ CHI": [
-   {
-    "name": "Dillon Thieneman",
-    "team": "CHI",
-    "pos": "S",
-    "status": "Questionable"
-   },
-   {
-    "name": "Buddy Johnson",
-    "team": "CHI",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Clark Phillips III",
-    "team": "CHI",
-    "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Kyler Gordon",
-    "team": "CHI",
-    "pos": "CB",
-    "status": "Doubtful"
-   },
-   {
-    "name": "Josh Jacobs",
-    "team": "GB",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Christian Watson",
-    "team": "GB",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Lukas Van Ness",
-    "team": "GB",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Kamal Hadden",
-    "team": "GB",
-    "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Brandon Cisse",
-    "team": "GB",
-    "pos": "CB",
-    "status": "Doubtful"
-   }
-  ],
-  "BUF @ DEN": [
-   {
-    "name": "Mike McGlinchey",
-    "team": "DEN",
-    "pos": "OT",
-    "status": "Questionable"
-   },
-   {
-    "name": "JL Skinner",
-    "team": "DEN",
-    "pos": "S",
-    "status": "Questionable"
-   },
-   {
-    "name": "Eyioma Uwazurike",
-    "team": "DEN",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Jonathon Cooper",
-    "team": "DEN",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Alex Singleton",
-    "team": "DEN",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Greg Rousseau",
-    "team": "BUF",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Keleki Latu",
-    "team": "BUF",
-    "pos": "TE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Greg Gaines",
-    "team": "BUF",
-    "pos": "DT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Landon Jackson",
-    "team": "BUF",
-    "pos": "DE",
-    "status": "Questionable"
-   }
-  ],
-  "LAR @ SEA": [
-   {
-    "name": "Zach Charbonnet",
-    "team": "SEA",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Quenton Nelson",
-    "team": "SEA",
-    "pos": "G",
-    "status": "Questionable"
-   },
-   {
-    "name": "Josh Jobe",
-    "team": "SEA",
-    "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Byron Young",
-    "team": "LAR",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Myles Garrett",
-    "team": "LAR",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Josh Wallace",
-    "team": "LAR",
-    "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Omar Speights",
-    "team": "LAR",
-    "pos": "LB",
-    "status": "Doubtful"
-   }
-  ],
   "CIN @ IND": [
    {
-    "name": "Anthony Gould",
+    "name": "Justin Walley",
     "team": "IND",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Boye Mafe",
-    "team": "CIN",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Kyle Dugger",
-    "team": "CIN",
-    "pos": "S",
-    "status": "Questionable"
+    "pos": "CB",
+    "status": "Out"
    },
    {
     "name": "Chase Brown",
@@ -2526,102 +1823,90 @@
     "status": "Questionable"
    },
    {
-    "name": "Joe Burrow",
+    "name": "Oren Burks",
     "team": "CIN",
-    "pos": "QB",
+    "pos": "LB",
     "status": "Questionable"
    },
    {
-    "name": "Cedric Johnson",
+    "name": "Colbie Young",
     "team": "CIN",
-    "pos": "DE",
-    "status": "Out"
+    "pos": "WR",
+    "status": "Questionable"
+   },
+   {
+    "name": "Jonathan Allen",
+    "team": "CIN",
+    "pos": "DT",
+    "status": "Questionable"
    }
   ],
   "WSH @ MIN": [
    {
-    "name": "Aaron Jones Sr.",
-    "team": "MIN",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Carson Wentz",
-    "team": "MIN",
-    "pos": "QB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Chaz Chambliss",
-    "team": "MIN",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
     "name": "Kyle Van Noy",
     "team": "MIN",
     "pos": "LB",
-    "status": "Doubtful"
+    "status": "Out"
    },
    {
-    "name": "Stefon Diggs",
-    "team": "WSH",
-    "pos": "WR",
+    "name": "James Pierre",
+    "team": "MIN",
+    "pos": "CB",
     "status": "Questionable"
+   },
+   {
+    "name": "Frankie Luvu",
+    "team": "WSH",
+    "pos": "LB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Quan Martin",
+    "team": "WSH",
+    "pos": "S",
+    "status": "Out"
+   },
+   {
+    "name": "Charles Omenihu",
+    "team": "WSH",
+    "pos": "DE",
+    "status": "Out"
    },
    {
     "name": "Treylon Burks",
     "team": "WSH",
     "pos": "WR",
-    "status": "Doubtful"
-   },
-   {
-    "name": "Deatrich Wise Jr.",
-    "team": "WSH",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Jordan Magee",
-    "team": "WSH",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "K'Lavon Chaisson",
-    "team": "WSH",
-    "pos": "LB",
-    "status": "Questionable"
+    "status": "Out"
    }
   ],
   "TB @ ATL": [
    {
-    "name": "Chris Lindstrom",
+    "name": "Billy Bowman Jr.",
     "team": "ATL",
-    "pos": "G",
-    "status": "Questionable"
+    "pos": "CB",
+    "status": "Out"
    },
    {
-    "name": "DeMarcco Hellams",
+    "name": "Bijan Robinson",
     "team": "ATL",
-    "pos": "S",
-    "status": "Questionable"
+    "pos": "RB",
+    "status": "Out"
    },
    {
-    "name": "Gervon Dexter Sr.",
-    "team": "ATL",
-    "pos": "DT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Olamide Zaccheaus",
+    "name": "Drake London",
     "team": "ATL",
     "pos": "WR",
+    "status": "Out"
+   },
+   {
+    "name": "C.J. Henderson",
+    "team": "ATL",
+    "pos": "CB",
     "status": "Questionable"
    },
    {
-    "name": "Kendal Daniels",
-    "team": "ATL",
+    "name": "Alex Anzalone",
+    "team": "TB",
     "pos": "LB",
     "status": "Questionable"
    },
@@ -2629,62 +1914,38 @@
     "name": "Antoine Winfield Jr.",
     "team": "TB",
     "pos": "S",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "Bucky Irving",
     "team": "TB",
     "pos": "RB",
-    "status": "Doubtful"
+    "status": "Out"
    }
   ],
   "LAC @ MIA": [
    {
+    "name": "Jonah Savaiinaea",
+    "team": "MIA",
+    "pos": "G",
+    "status": "Out"
+   },
+   {
     "name": "Zayne Anderson",
     "team": "MIA",
     "pos": "S",
-    "status": "Questionable"
+    "status": "Out"
+   },
+   {
+    "name": "Jalen Reagor",
+    "team": "MIA",
+    "pos": "WR",
+    "status": "Out"
    },
    {
     "name": "JuJu Brents",
     "team": "MIA",
     "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Jonah Savaiinaea",
-    "team": "MIA",
-    "pos": "G",
-    "status": "Questionable"
-   },
-   {
-    "name": "Jaylen Wright",
-    "team": "MIA",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Ollie Gordon II",
-    "team": "MIA",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Kimani Vidal",
-    "team": "LAC",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Tre' Harris",
-    "team": "LAC",
-    "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "David Njoku",
-    "team": "LAC",
-    "pos": "TE",
     "status": "Questionable"
    },
    {
@@ -2697,15 +1958,39 @@
     "name": "Daiyan Henley",
     "team": "LAC",
     "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Kimani Vidal",
+    "team": "LAC",
+    "pos": "RB",
     "status": "Questionable"
+   },
+   {
+    "name": "David Njoku",
+    "team": "LAC",
+    "pos": "TE",
+    "status": "Questionable"
+   },
+   {
+    "name": "Tre' Harris",
+    "team": "LAC",
+    "pos": "WR",
+    "status": "Out"
    }
   ],
   "ARI @ NO": [
    {
-    "name": "Jordyn Tyson",
+    "name": "Anfernee Jennings",
     "team": "NO",
-    "pos": "WR",
-    "status": "Questionable"
+    "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Martin Emerson Jr.",
+    "team": "NO",
+    "pos": "CB",
+    "status": "Out"
    },
    {
     "name": "Barion Brown",
@@ -2714,30 +1999,30 @@
     "status": "Out"
    },
    {
-    "name": "Pete Werner",
-    "team": "NO",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Martin Emerson Jr.",
-    "team": "NO",
-    "pos": "CB",
-    "status": "Questionable"
-   },
-   {
     "name": "Tyler Shough",
     "team": "NO",
+    "pos": "QB",
+    "status": "Out"
+   },
+   {
+    "name": "Karson Sharar",
+    "team": "ARI",
+    "pos": "LB",
+    "status": "Out"
+   },
+   {
+    "name": "Kedon Slovis",
+    "team": "ARI",
     "pos": "QB",
     "status": "Out"
    }
   ],
   "NE @ NYJ": [
    {
-    "name": "Harrison Phillips",
+    "name": "Tyler Baron",
     "team": "NYJ",
-    "pos": "DT",
-    "status": "Questionable"
+    "pos": "DE",
+    "status": "Out"
    },
    {
     "name": "David Bailey",
@@ -2758,22 +2043,16 @@
     "status": "Questionable"
    },
    {
-    "name": "Tyler Baron",
-    "team": "NYJ",
-    "pos": "DE",
+    "name": "Christian Gonzalez",
+    "team": "NE",
+    "pos": "CB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Reggie Gilliam",
+    "team": "NE",
+    "pos": "FB",
     "status": "Out"
-   },
-   {
-    "name": "Tommy DeVito",
-    "team": "NE",
-    "pos": "QB",
-    "status": "Questionable"
-   },
-   {
-    "name": "DeMario Douglas",
-    "team": "NE",
-    "pos": "WR",
-    "status": "Questionable"
    },
    {
     "name": "Rhamondre Stevenson",
@@ -2782,30 +2061,30 @@
     "status": "Questionable"
    },
    {
-    "name": "Morgan Moses",
+    "name": "Drake Maye",
     "team": "NE",
-    "pos": "OT",
-    "status": "Questionable"
-   },
-   {
-    "name": "Reggie Gilliam",
-    "team": "NE",
-    "pos": "FB",
-    "status": "Doubtful"
+    "pos": "QB",
+    "status": "Out"
    }
   ],
   "CAR @ PIT": [
    {
-    "name": "Chris Boswell",
-    "team": "PIT",
-    "pos": "PK",
-    "status": "Questionable"
-   },
-   {
     "name": "Pat Freiermuth",
     "team": "PIT",
     "pos": "TE",
-    "status": "Questionable"
+    "status": "Out"
+   },
+   {
+    "name": "Sean Murphy-Bunting",
+    "team": "PIT",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Donte Kent",
+    "team": "PIT",
+    "pos": "CB",
+    "status": "Out"
    },
    {
     "name": "Nick Herbig",
@@ -2814,53 +2093,41 @@
     "status": "Questionable"
    },
    {
-    "name": "Mason Rudolph",
-    "team": "PIT",
-    "pos": "QB",
-    "status": "Out"
+    "name": "Ikem Ekwonu",
+    "team": "CAR",
+    "pos": "OT",
+    "status": "Questionable"
    },
    {
     "name": "Darren Waller",
     "team": "CAR",
     "pos": "TE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Damien Lewis",
-    "team": "CAR",
-    "pos": "G",
-    "status": "Questionable"
-   },
-   {
-    "name": "Devin Lloyd",
-    "team": "CAR",
-    "pos": "LB",
     "status": "Doubtful"
    },
    {
     "name": "Patrick Jones II",
     "team": "CAR",
     "pos": "LB",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
-    "name": "Ikem Ekwonu",
+    "name": "Jalen Coker",
     "team": "CAR",
-    "pos": "OT",
-    "status": "Out"
+    "pos": "WR",
+    "status": "Questionable"
    }
   ],
   "CLE @ BAL": [
    {
-    "name": "Keondre Jackson",
+    "name": "Jaylinn Hawkins",
     "team": "BAL",
     "pos": "S",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
-    "name": "Mike Green",
+    "name": "Marlon Humphrey",
     "team": "BAL",
-    "pos": "LB",
+    "pos": "CB",
     "status": "Questionable"
    },
    {
@@ -2870,72 +2137,42 @@
     "status": "Questionable"
    },
    {
-    "name": "Ethan Burke",
+    "name": "Nate Wiggins",
+    "team": "BAL",
+    "pos": "CB",
+    "status": "Out"
+   },
+   {
+    "name": "Mike Green",
     "team": "BAL",
     "pos": "LB",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
-    "name": "Calais Campbell",
-    "team": "BAL",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Jared Verse",
-    "team": "CLE",
-    "pos": "DE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Sam Williams",
-    "team": "CLE",
-    "pos": "LB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Mason Graham",
+    "name": "Mike Hall Jr.",
     "team": "CLE",
     "pos": "DT",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
-    "name": "Myles Harden",
+    "name": "Tyson Campbell",
     "team": "CLE",
     "pos": "CB",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
-    "name": "Malachi Corley",
+    "name": "Tytus Howard",
     "team": "CLE",
-    "pos": "WR",
+    "pos": "OT",
     "status": "Questionable"
    }
   ],
   "TEN @ LV": [
    {
-    "name": "Michael Mayer",
+    "name": "Jeremy Chinn",
     "team": "LV",
-    "pos": "TE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Brock Bowers",
-    "team": "LV",
-    "pos": "TE",
-    "status": "Questionable"
-   },
-   {
-    "name": "Darrell Luter Jr.",
-    "team": "LV",
-    "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "JJ Pegues",
-    "team": "LV",
-    "pos": "DT",
-    "status": "Questionable"
+    "pos": "S",
+    "status": "Out"
    },
    {
     "name": "Maxx Crosby",
@@ -2944,25 +2181,43 @@
     "status": "Questionable"
    },
    {
-    "name": "Carnell Tate",
-    "team": "TEN",
-    "pos": "WR",
-    "status": "Questionable"
+    "name": "Michael Mayer",
+    "team": "LV",
+    "pos": "TE",
+    "status": "Out"
    },
    {
     "name": "Truman Jones",
     "team": "TEN",
     "pos": "DE",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "John Franklin-Myers",
     "team": "TEN",
     "pos": "DE",
-    "status": "Questionable"
+    "status": "Out"
+   },
+   {
+    "name": "Carnell Tate",
+    "team": "TEN",
+    "pos": "WR",
+    "status": "Out"
    }
   ],
   "SF @ KC": [
+   {
+    "name": "Omarr Norman-Lott",
+    "team": "KC",
+    "pos": "DT",
+    "status": "Out"
+   },
+   {
+    "name": "Felix Anudike-Uzomah",
+    "team": "KC",
+    "pos": "DE",
+    "status": "Out"
+   },
    {
     "name": "Creed Humphrey",
     "team": "KC",
@@ -2970,99 +2225,69 @@
     "status": "Questionable"
    },
    {
-    "name": "Jaylon Moore",
-    "team": "KC",
-    "pos": "OT",
-    "status": "Questionable"
+    "name": "Dominick Puni",
+    "team": "SF",
+    "pos": "G",
+    "status": "Out"
    },
    {
-    "name": "Bryson Eason",
-    "team": "KC",
-    "pos": "DT",
-    "status": "Questionable"
+    "name": "Deommodore Lenoir",
+    "team": "SF",
+    "pos": "CB",
+    "status": "Out"
    },
    {
-    "name": "Felix Anudike-Uzomah",
-    "team": "KC",
-    "pos": "DE",
-    "status": "Doubtful"
-   },
-   {
-    "name": "Omarr Norman-Lott",
-    "team": "KC",
-    "pos": "DT",
+    "name": "Dre Greenlaw",
+    "team": "SF",
+    "pos": "LB",
     "status": "Questionable"
    },
    {
     "name": "Deebo Samuel Sr.",
     "team": "SF",
     "pos": "WR",
-    "status": "Questionable"
+    "status": "Out"
    },
    {
     "name": "Mike Evans",
     "team": "SF",
     "pos": "WR",
-    "status": "Questionable"
-   },
-   {
-    "name": "Deommodore Lenoir",
-    "team": "SF",
-    "pos": "CB",
-    "status": "Questionable"
+    "status": "Out"
    }
   ],
   "JAX @ DAL": [
    {
-    "name": "Shavon Revel Jr.",
+    "name": "Tyler Goodson",
     "team": "DAL",
-    "pos": "CB",
+    "pos": "RB",
     "status": "Questionable"
    },
    {
-    "name": "Cobie Durant",
+    "name": "Otito Ogbonnia",
     "team": "DAL",
-    "pos": "CB",
+    "pos": "DT",
     "status": "Questionable"
    },
    {
     "name": "LeQuint Allen Jr.",
     "team": "JAX",
     "pos": "RB",
+    "status": "Out"
+   },
+   {
+    "name": "Travis Hunter",
+    "team": "JAX",
+    "pos": "WR",
     "status": "Questionable"
    },
    {
-    "name": "Chris Rodriguez Jr.",
+    "name": "Daniel Faalele",
     "team": "JAX",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Bhayshul Tuten",
-    "team": "JAX",
-    "pos": "RB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Quinn Ewers",
-    "team": "JAX",
-    "pos": "QB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Trevor Lawrence",
-    "team": "JAX",
-    "pos": "QB",
+    "pos": "G",
     "status": "Questionable"
    }
   ],
   "NYG @ DET": [
-   {
-    "name": "Isiah Pacheco",
-    "team": "DET",
-    "pos": "RB",
-    "status": "Questionable"
-   },
    {
     "name": "Amon-Ra St. Brown",
     "team": "DET",
@@ -3070,9 +2295,15 @@
     "status": "Questionable"
    },
    {
-    "name": "Ennis Rakestraw Jr.",
+    "name": "Isiah Pacheco",
     "team": "DET",
-    "pos": "CB",
+    "pos": "RB",
+    "status": "Questionable"
+   },
+   {
+    "name": "Devin Cochran",
+    "team": "DET",
+    "pos": "OT",
     "status": "Questionable"
    },
    {
@@ -3082,40 +2313,28 @@
     "status": "Questionable"
    },
    {
-    "name": "Blake Miller",
-    "team": "DET",
-    "pos": "OT",
-    "status": "Out"
-   },
-   {
-    "name": "Paulson Adebo",
-    "team": "NYG",
-    "pos": "CB",
-    "status": "Questionable"
-   },
-   {
-    "name": "Francis Mauigoa",
-    "team": "NYG",
-    "pos": "OT",
-    "status": "Questionable"
-   },
-   {
     "name": "Darnell Mooney",
     "team": "NYG",
     "pos": "WR",
     "status": "Questionable"
    },
    {
-    "name": "Jon Runyan",
+    "name": "Kayvon Thibodeaux",
     "team": "NYG",
-    "pos": "G",
+    "pos": "LB",
     "status": "Questionable"
    },
    {
-    "name": "Jahmyr Gibbs",
-    "team": "DET",
-    "pos": "RB",
-    "status": "Out"
+    "name": "Chris Manhertz",
+    "team": "NYG",
+    "pos": "TE",
+    "status": "Questionable"
+   },
+   {
+    "name": "Paulson Adebo",
+    "team": "NYG",
+    "pos": "CB",
+    "status": "Questionable"
    }
   ]
  },
@@ -3656,23 +2875,13 @@
   ],
   "thisWeek": [
    {
-    "gid": "401873141",
-    "abbr": "GB",
-    "name": "Packers",
-    "opp": "CHI",
-    "ml": 148,
-    "fair": 0.3873792948573994,
-    "homeMl": -176,
-    "date": "2026-12-25T18:00Z"
-   },
-   {
     "gid": "401873151",
     "abbr": "NE",
     "name": "Patriots",
     "opp": "NYJ",
-    "ml": 119,
-    "fair": 0.4383491878717327,
-    "homeMl": -141,
+    "ml": 117,
+    "fair": 0.44282365199270635,
+    "homeMl": -138,
     "date": "2026-12-27T18:00Z"
    },
    {
@@ -3680,9 +2889,9 @@
     "abbr": "CLE",
     "name": "Browns",
     "opp": "BAL",
-    "ml": 131,
-    "fair": 0.4159530217763642,
-    "homeMl": -155,
+    "ml": 133,
+    "fair": 0.4126459112731009,
+    "homeMl": -157,
     "date": "2026-12-27T18:00Z"
    },
    {
@@ -3690,9 +2899,9 @@
     "abbr": "TEN",
     "name": "Titans",
     "opp": "LV",
-    "ml": 130,
-    "fair": 0.41825095057034223,
-    "homeMl": -153,
+    "ml": 132,
+    "fair": 0.4142931123770066,
+    "homeMl": -156,
     "date": "2026-12-27T21:05Z"
    }
   ]
@@ -3724,42 +2933,6 @@
     "espn_teams": [
      "4",
      "11"
-    ]
-   },
-   {
-    "player": "Pat Bryant",
-    "title": "Pat Bryant: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.96,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Khalil Shakir",
-    "title": "Khalil Shakir: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.96,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 1+ rushing attempts",
-    "kind": "rush att",
-    "yes_ask": 0.96,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
     ]
    },
    {
@@ -3823,54 +2996,6 @@
     ]
    },
    {
-    "player": "Kyle Monangai",
-    "title": "Kyle Monangai: 15+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.94,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Khalil Shakir",
-    "title": "Khalil Shakir: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.94,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "RJ Harvey",
-    "title": "RJ Harvey: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.94,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "DJ Moore",
-    "title": "DJ Moore: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.94,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
     "player": "Cam Ward",
     "title": "Cam Ward: 150+ passing yards",
     "kind": "pass yds",
@@ -3931,18 +3056,6 @@
     ]
    },
    {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.92,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
     "player": "Tyler Warren",
     "title": "Tyler Warren: 15+ receiving yards",
     "kind": "rec yds",
@@ -3988,18 +3101,6 @@
     "espn_teams": [
      "29",
      "23"
-    ]
-   },
-   {
-    "player": "Rome Odunze",
-    "title": "Rome Odunze: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.92,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
     ]
    },
    {
@@ -4051,18 +3152,6 @@
     ]
    },
    {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.91,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
     "player": "Ted Hurst III",
     "title": "Ted Hurst III: 10+ receiving yards",
     "kind": "rec yds",
@@ -4111,30 +3200,6 @@
     ]
    },
    {
-    "player": "Dalton Kincaid",
-    "title": "Dalton Kincaid: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.91,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Matthew Golden",
-    "title": "Matthew Golden: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.91,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
     "player": "Tee Higgins",
     "title": "Tee Higgins: 3+ receptions",
     "kind": "receptions",
@@ -4147,18 +3212,6 @@
     ]
    },
    {
-    "player": "Jaxon Smith-Njigba",
-    "title": "Jaxon Smith-Njigba: 4+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.91,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
     "player": "Justin Herbert",
     "title": "Justin Herbert: 150+ passing yards",
     "kind": "pass yds",
@@ -4168,30 +3221,6 @@
     "espn_teams": [
      "24",
      "15"
-    ]
-   },
-   {
-    "player": "Matthew Stafford",
-    "title": "Matthew Stafford: 125+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.9,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
-    "player": "Bo Nix",
-    "title": "Bo Nix: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.9,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
     ]
    },
    {
@@ -4228,18 +3257,6 @@
     "espn_teams": [
      "4",
      "11"
-    ]
-   },
-   {
-    "player": "Jawhar Jordan",
-    "title": "Jawhar Jordan: 10+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.9,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -4339,78 +3356,6 @@
     ]
    },
    {
-    "player": "Pat Bryant",
-    "title": "Pat Bryant: 20+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.9,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Khalil Shakir",
-    "title": "Khalil Shakir: 20+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.9,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "DJ Moore",
-    "title": "DJ Moore: 20+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.9,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Christian Watson",
-    "title": "Christian Watson: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.9,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Jaylen Waddle",
-    "title": "Jaylen Waddle: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.9,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Matthew Golden",
-    "title": "Matthew Golden: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.9,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
     "player": "Anthony Richardson Sr.",
     "title": "Anthony Richardson Sr.: 25+ passing attempts",
     "kind": "pass att",
@@ -4420,18 +3365,6 @@
     "espn_teams": [
      "4",
      "11"
-    ]
-   },
-   {
-    "player": "Jordan Love",
-    "title": "Jordan Love: 175+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.89,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
     ]
    },
    {
@@ -4468,30 +3401,6 @@
     "espn_teams": [
      "10",
      "13"
-    ]
-   },
-   {
-    "player": "James Cook III",
-    "title": "James Cook III: 50+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.89,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Woody Marks",
-    "title": "Woody Marks: 15+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.89,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -4663,18 +3572,6 @@
     ]
    },
    {
-    "player": "C.J. Stroud",
-    "title": "C.J. Stroud: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.88,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
     "player": "Jacory Croskey-Merritt",
     "title": "Jacory Croskey-Merritt: 25+ rushing yards",
     "kind": "rush yds",
@@ -4696,18 +3593,6 @@
     "espn_teams": [
      "17",
      "20"
-    ]
-   },
-   {
-    "player": "Blake Corum",
-    "title": "Blake Corum: 40+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.88,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
     ]
    },
    {
@@ -4783,30 +3668,6 @@
     ]
    },
    {
-    "player": "Jaxon Smith-Njigba",
-    "title": "Jaxon Smith-Njigba: 50+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.88,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
-    "player": "Pat Bryant",
-    "title": "Pat Bryant: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.88,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
     "player": "Jonathan Taylor",
     "title": "Jonathan Taylor: 2+ receptions",
     "kind": "receptions",
@@ -4828,54 +3689,6 @@
     "espn_teams": [
      "4",
      "11"
-    ]
-   },
-   {
-    "player": "Makai Lemon",
-    "title": "Makai Lemon: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.88,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "DeVonta Smith",
-    "title": "DeVonta Smith: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.88,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "Pat Bryant",
-    "title": "Pat Bryant: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.88,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Christian Watson",
-    "title": "Christian Watson: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.88,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
     ]
    },
    {
@@ -4927,18 +3740,6 @@
     ]
    },
    {
-    "player": "Sam Darnold",
-    "title": "Sam Darnold: 14+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.88,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
     "player": "Geno Smith",
     "title": "Geno Smith: 150+ passing yards",
     "kind": "pass yds",
@@ -4975,18 +3776,6 @@
     ]
    },
    {
-    "player": "Sam Darnold",
-    "title": "Sam Darnold: 150+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.87,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
     "player": "Tony Pollard",
     "title": "Tony Pollard: 50+ rushing yards",
     "kind": "rush yds",
@@ -4996,18 +3785,6 @@
     "espn_teams": [
      "10",
      "13"
-    ]
-   },
-   {
-    "player": "Kyle Monangai",
-    "title": "Kyle Monangai: 20+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.87,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
     ]
    },
    {
@@ -5095,54 +3872,6 @@
     ]
    },
    {
-    "player": "RJ Harvey",
-    "title": "RJ Harvey: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.87,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Savion Williams",
-    "title": "Savion Williams: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.87,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Khalil Shakir",
-    "title": "Khalil Shakir: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.87,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Dalton Kincaid",
-    "title": "Dalton Kincaid: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.87,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
     "player": "Cam Ward",
     "title": "Cam Ward: 1+ passing touchdowns",
     "kind": "pass TDs",
@@ -5152,42 +3881,6 @@
     "espn_teams": [
      "10",
      "13"
-    ]
-   },
-   {
-    "player": "Bo Nix",
-    "title": "Bo Nix: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.87,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.87,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Jordan Love",
-    "title": "Jordan Love: 17+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.87,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
     ]
    },
    {
@@ -5212,18 +3905,6 @@
     "espn_teams": [
      "5",
      "33"
-    ]
-   },
-   {
-    "player": "Tank Bigsby",
-    "title": "Tank Bigsby: 30+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.86,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -5347,66 +4028,6 @@
     ]
    },
    {
-    "player": "Rome Odunze",
-    "title": "Rome Odunze: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.86,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Jordan Love",
-    "title": "Jordan Love: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.86,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.86,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 5+ rushing attempts",
-    "kind": "rush att",
-    "yes_ask": 0.86,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 175+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.85,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
     "player": "Shedeur Sanders",
     "title": "Shedeur Sanders: 10+ rushing yards",
     "kind": "rush yds",
@@ -5512,18 +4133,6 @@
     "espn_teams": [
      "4",
      "11"
-    ]
-   },
-   {
-    "player": "DeVonta Smith",
-    "title": "DeVonta Smith: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.85,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -5695,30 +4304,6 @@
     ]
    },
    {
-    "player": "Khalil Shakir",
-    "title": "Khalil Shakir: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.85,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Dallas Goedert",
-    "title": "Dallas Goedert: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.85,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
     "player": "Joe Burrow",
     "title": "Joe Burrow: 2+ passing touchdowns",
     "kind": "pass TDs",
@@ -5728,30 +4313,6 @@
     "espn_teams": [
      "4",
      "11"
-    ]
-   },
-   {
-    "player": "Matthew Stafford",
-    "title": "Matthew Stafford: 15+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.85,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 17+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.85,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
     ]
    },
    {
@@ -5788,54 +4349,6 @@
     "espn_teams": [
      "24",
      "15"
-    ]
-   },
-   {
-    "player": "D'Andre Swift",
-    "title": "D'Andre Swift: 25+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.84,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Jawhar Jordan",
-    "title": "Jawhar Jordan: 15+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.84,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "Colston Loveland",
-    "title": "Colston Loveland: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Makai Lemon",
-    "title": "Makai Lemon: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -5923,114 +4436,6 @@
     ]
    },
    {
-    "player": "Pat Bryant",
-    "title": "Pat Bryant: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Jaylen Waddle",
-    "title": "Jaylen Waddle: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "DJ Moore",
-    "title": "DJ Moore: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Luther Burden III",
-    "title": "Luther Burden III: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Xavier Hutchinson",
-    "title": "Xavier Hutchinson: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "Nico Collins",
-    "title": "Nico Collins: 25+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.84,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "Colston Loveland",
-    "title": "Colston Loveland: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.84,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Savion Williams",
-    "title": "Savion Williams: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.84,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Nico Collins",
-    "title": "Nico Collins: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.84,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
     "player": "Justin Herbert",
     "title": "Justin Herbert: 1+ passing touchdowns",
     "kind": "pass TDs",
@@ -6052,18 +4457,6 @@
     "espn_teams": [
      "29",
      "23"
-    ]
-   },
-   {
-    "player": "C.J. Stroud",
-    "title": "C.J. Stroud: 17+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.84,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -6103,30 +4496,6 @@
     ]
    },
    {
-    "player": "Jordan Love",
-    "title": "Jordan Love: 200+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.83,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Caleb Williams",
-    "title": "Caleb Williams: 175+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.83,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
     "player": "Travis Etienne Jr.",
     "title": "Travis Etienne Jr.: 30+ rushing yards",
     "kind": "rush yds",
@@ -6148,18 +4517,6 @@
     "espn_teams": [
      "17",
      "20"
-    ]
-   },
-   {
-    "player": "Dallas Goedert",
-    "title": "Dallas Goedert: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.83,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -6211,54 +4568,6 @@
     ]
    },
    {
-    "player": "Dalton Kincaid",
-    "title": "Dalton Kincaid: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.83,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Matthew Golden",
-    "title": "Matthew Golden: 40+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.83,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Christian Watson",
-    "title": "Christian Watson: 40+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.83,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Luther Burden III",
-    "title": "Luther Burden III: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.83,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
     "player": "Brock Purdy",
     "title": "Brock Purdy: 200+ passing yards",
     "kind": "pass yds",
@@ -6268,54 +4577,6 @@
     "espn_teams": [
      "25",
      "12"
-    ]
-   },
-   {
-    "player": "Bo Nix",
-    "title": "Bo Nix: 175+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.82,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Tanner McKee",
-    "title": "Tanner McKee: 125+ passing yards",
-    "kind": "pass yds",
-    "yes_ask": 0.82,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 20+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.82,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Woody Marks",
-    "title": "Woody Marks: 20+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.82,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -6355,42 +4616,6 @@
     ]
    },
    {
-    "player": "Tank Dell",
-    "title": "Tank Dell: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.82,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "Marvin Harrison Jr.",
-    "title": "Marvin Harrison Jr.: 10+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.82,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "DJ Moore",
-    "title": "DJ Moore: 3+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.82,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
     "player": "Patrick Mahomes",
     "title": "Patrick Mahomes: 1+ passing touchdowns",
     "kind": "pass TDs",
@@ -6400,30 +4625,6 @@
     "espn_teams": [
      "25",
      "12"
-    ]
-   },
-   {
-    "player": "Bo Nix",
-    "title": "Bo Nix: 18+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.82,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Tanner McKee",
-    "title": "Tanner McKee: 14+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.82,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
     ]
    },
    {
@@ -6559,42 +4760,6 @@
     ]
    },
    {
-    "player": "Jaxon Smith-Njigba",
-    "title": "Jaxon Smith-Njigba: 60+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.81,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
-    "player": "Khalil Shakir",
-    "title": "Khalil Shakir: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.81,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Savion Williams",
-    "title": "Savion Williams: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.81,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
     "player": "Laquon Treadwell",
     "title": "Laquon Treadwell: 2+ receptions",
     "kind": "receptions",
@@ -6604,54 +4769,6 @@
     "espn_teams": [
      "4",
      "11"
-    ]
-   },
-   {
-    "player": "Xavier Hutchinson",
-    "title": "Xavier Hutchinson: 2+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.81,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "Sam Darnold",
-    "title": "Sam Darnold: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.81,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
-    "player": "C.J. Stroud",
-    "title": "C.J. Stroud: 1+ passing touchdowns",
-    "kind": "pass TDs",
-    "yes_ask": 0.81,
-    "game": "HOUPHI",
-    "kickoff": "2026-12-25T01:15Z",
-    "espn_teams": [
-     "34",
-     "21"
-    ]
-   },
-   {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 16+ passing completions",
-    "kind": "pass comp",
-    "yes_ask": 0.81,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
     ]
    },
    {
@@ -6676,18 +4793,6 @@
     "espn_teams": [
      "30",
      "6"
-    ]
-   },
-   {
-    "player": "Kyle Monangai",
-    "title": "Kyle Monangai: 25+ rushing yards",
-    "kind": "rush yds",
-    "yes_ask": 0.8,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
     ]
    },
    {
@@ -6763,54 +4868,6 @@
     ]
    },
    {
-    "player": "RJ Harvey",
-    "title": "RJ Harvey: 15+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.8,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "DJ Moore",
-    "title": "DJ Moore: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.8,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
-    ]
-   },
-   {
-    "player": "Rome Odunze",
-    "title": "Rome Odunze: 30+ receiving yards",
-    "kind": "rec yds",
-    "yes_ask": 0.8,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Jaxon Smith-Njigba",
-    "title": "Jaxon Smith-Njigba: 5+ receptions",
-    "kind": "receptions",
-    "yes_ask": 0.8,
-    "game": "LARSEA",
-    "kickoff": "2026-12-26T01:15Z",
-    "espn_teams": [
-     "14",
-     "26"
-    ]
-   },
-   {
     "player": "Baker Mayfield",
     "title": "Baker Mayfield: 1+ passing touchdowns",
     "kind": "pass TDs",
@@ -6832,30 +4889,6 @@
     "espn_teams": [
      "5",
      "33"
-    ]
-   },
-   {
-    "player": "Kyle Monangai",
-    "title": "Kyle Monangai: 8+ rushing attempts",
-    "kind": "rush att",
-    "yes_ask": 0.8,
-    "game": "GBCHI",
-    "kickoff": "2026-12-25T18:00Z",
-    "espn_teams": [
-     "9",
-     "3"
-    ]
-   },
-   {
-    "player": "Josh Allen",
-    "title": "Josh Allen: 24+ passing attempts",
-    "kind": "pass att",
-    "yes_ask": 0.8,
-    "game": "BUFDEN",
-    "kickoff": "2026-12-25T21:30Z",
-    "espn_teams": [
-     "2",
-     "7"
     ]
    }
   ],
@@ -6928,737 +4961,19 @@
  },
  "matchups": [
   {
-   "gid": "401873140",
-   "game": "HOU @ PHI",
-   "date": "2026-12-25T01:15Z",
-   "spread": "HOU -7",
-   "total": 35.5,
-   "home": {
-    "abbr": "PHI",
-    "name": "Eagles",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-    "record": "4-10",
-    "ml": 287,
-    "fair": 0.24833227832692212,
-    "off": 10,
-    "def": 25,
-    "ptsFor": 18.643,
-    "ptsAgainst": 26.143
-   },
-   "away": {
-    "abbr": "HOU",
-    "name": "Texans",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-    "record": "5-9",
-    "ml": -359,
-    "fair": 0.7516677216730778,
-    "off": 43,
-    "def": 61,
-    "ptsFor": 23.143,
-    "ptsAgainst": 21.143
-   },
-   "winner": "HOU",
-   "winChance": 0.7516677216730778,
-   "pick": {
-    "abbr": "HOU",
-    "ml": -359,
-    "fair": 0.7516677216730778
-   },
-   "props": [
-    {
-     "kind": "pass yds",
-     "line": 217.5,
-     "player": "C.J. Stroud",
-     "pos": "QB",
-     "team": "HOU",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
-     "over": 10,
-     "avg": 266.4,
-     "chance": 0.711,
-     "game": "HOU @ PHI",
-     "ask": null
-    },
-    {
-     "kind": "rec yds",
-     "line": 55.5,
-     "player": "DeVonta Smith",
-     "pos": "WR",
-     "team": "PHI",
-     "teammatesOut": [
-      "Darius Cooper (WR)"
-     ],
-     "lift": 1.0,
-     "games": 9,
-     "over": 6,
-     "avg": 78.9,
-     "chance": 0.661,
-     "game": "HOU @ PHI",
-     "ask": null
-    },
-    {
-     "kind": "pass TDs",
-     "line": 1.5,
-     "player": "C.J. Stroud",
-     "pos": "QB",
-     "team": "HOU",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
-     "over": 8,
-     "avg": 1.9,
-     "chance": 0.632,
-     "game": "HOU @ PHI",
-     "ask": 0.42
-    }
-   ],
-   "kalshi": [
-    {
-     "player": "Jawhar Jordan",
-     "title": "Jawhar Jordan: 10+ rushing yards",
-     "kind": "rush yds",
-     "yes_ask": 0.9,
-     "game": "HOUPHI",
-     "kickoff": "2026-12-25T01:15Z",
-     "espn_teams": [
-      "34",
-      "21"
-     ]
-    },
-    {
-     "player": "Woody Marks",
-     "title": "Woody Marks: 15+ rushing yards",
-     "kind": "rush yds",
-     "yes_ask": 0.89,
-     "game": "HOUPHI",
-     "kickoff": "2026-12-25T01:15Z",
-     "espn_teams": [
-      "34",
-      "21"
-     ]
-    },
-    {
-     "player": "C.J. Stroud",
-     "title": "C.J. Stroud: 150+ passing yards",
-     "kind": "pass yds",
-     "yes_ask": 0.88,
-     "game": "HOUPHI",
-     "kickoff": "2026-12-25T01:15Z",
-     "espn_teams": [
-      "34",
-      "21"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": 7.0,
-    "homeOdds": -106.0,
-    "awayOdds": -113.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": -4.8,
-   "injuries": [
-    {
-     "name": "Jalen Carter",
-     "team": "PHI",
-     "pos": "DT",
-     "status": "Questionable"
-    },
-    {
-     "name": "Darius Cooper",
-     "team": "PHI",
-     "pos": "WR",
-     "status": "Out"
-    },
-    {
-     "name": "Riq Woolen",
-     "team": "PHI",
-     "pos": "CB",
-     "status": "Out"
-    },
-    {
-     "name": "Tank Dell",
-     "team": "HOU",
-     "pos": "WR",
-     "status": "Questionable"
-    },
-    {
-     "name": "Marlin Klein",
-     "team": "HOU",
-     "pos": "TE",
-     "status": "Out"
-    },
-    {
-     "name": "Ed Ingram",
-     "team": "HOU",
-     "pos": "G",
-     "status": "Doubtful"
-    },
-    {
-     "name": "Logan Hall",
-     "team": "HOU",
-     "pos": "DE",
-     "status": "Questionable"
-    }
-   ]
-  },
-  {
-   "gid": "401873141",
-   "game": "GB @ CHI",
-   "date": "2026-12-25T18:00Z",
-   "spread": "CHI -3.5",
-   "total": 48.5,
-   "home": {
-    "abbr": "CHI",
-    "name": "Bears",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-    "record": "11-3",
-    "ml": -176,
-    "fair": 0.6126207051426006,
-    "off": 80,
-    "def": 50,
-    "ptsFor": 27.5,
-    "ptsAgainst": 21.286
-   },
-   "away": {
-    "abbr": "GB",
-    "name": "Packers",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-    "record": "8-6",
-    "ml": 148,
-    "fair": 0.3873792948573995,
-    "off": 51,
-    "def": 65,
-    "ptsFor": 24.071,
-    "ptsAgainst": 22.429
-   },
-   "winner": "CHI",
-   "winChance": 0.6126207051426006,
-   "pick": {
-    "abbr": "CHI",
-    "ml": -176,
-    "fair": 0.6126207051426006
-   },
-   "props": [
-    {
-     "kind": "pass TDs",
-     "line": 1.5,
-     "player": "Jordan Love",
-     "pos": "QB",
-     "team": "GB",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
-     "over": 11,
-     "avg": 2.1,
-     "chance": 0.716,
-     "game": "GB @ CHI",
-     "ask": 0.53
-    },
-    {
-     "kind": "anytime TD",
-     "line": "yes",
-     "player": "D'Andre Swift",
-     "pos": "RB",
-     "games": 13,
-     "over": 8,
-     "avg": 1.0,
-     "chance": 0.613,
-     "team": "CHI",
-     "game": "GB @ CHI",
-     "teammatesOut": [],
-     "ask": 0.46
-    },
-    {
-     "kind": "rec yds",
-     "line": 75.5,
-     "player": "Matthew Golden",
-     "pos": "WR",
-     "team": "GB",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
-     "over": 8,
-     "avg": 82.9,
-     "chance": 0.57,
-     "game": "GB @ CHI",
-     "ask": null
-    }
-   ],
-   "kalshi": [
-    {
-     "player": "Caleb Williams",
-     "title": "Caleb Williams: 1+ rushing attempts",
-     "kind": "rush att",
-     "yes_ask": 0.96,
-     "game": "GBCHI",
-     "kickoff": "2026-12-25T18:00Z",
-     "espn_teams": [
-      "9",
-      "3"
-     ]
-    },
-    {
-     "player": "Kyle Monangai",
-     "title": "Kyle Monangai: 15+ rushing yards",
-     "kind": "rush yds",
-     "yes_ask": 0.94,
-     "game": "GBCHI",
-     "kickoff": "2026-12-25T18:00Z",
-     "espn_teams": [
-      "9",
-      "3"
-     ]
-    },
-    {
-     "player": "Rome Odunze",
-     "title": "Rome Odunze: 2+ receptions",
-     "kind": "receptions",
-     "yes_ask": 0.92,
-     "game": "GBCHI",
-     "kickoff": "2026-12-25T18:00Z",
-     "espn_teams": [
-      "9",
-      "3"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": -3.5,
-    "homeOdds": -101.0,
-    "awayOdds": -119.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 2.3,
-   "injuries": [
-    {
-     "name": "Dillon Thieneman",
-     "team": "CHI",
-     "pos": "S",
-     "status": "Questionable"
-    },
-    {
-     "name": "Buddy Johnson",
-     "team": "CHI",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Clark Phillips III",
-     "team": "CHI",
-     "pos": "CB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Kyler Gordon",
-     "team": "CHI",
-     "pos": "CB",
-     "status": "Doubtful"
-    },
-    {
-     "name": "Josh Jacobs",
-     "team": "GB",
-     "pos": "RB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Christian Watson",
-     "team": "GB",
-     "pos": "WR",
-     "status": "Questionable"
-    },
-    {
-     "name": "Lukas Van Ness",
-     "team": "GB",
-     "pos": "DE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Kamal Hadden",
-     "team": "GB",
-     "pos": "CB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Brandon Cisse",
-     "team": "GB",
-     "pos": "CB",
-     "status": "Doubtful"
-    }
-   ]
-  },
-  {
-   "gid": "401873142",
-   "game": "BUF @ DEN",
-   "date": "2026-12-25T21:30Z",
-   "spread": "BUF -3",
-   "total": 52.5,
-   "home": {
-    "abbr": "DEN",
-    "name": "Broncos",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-    "record": "11-3",
-    "ml": 146,
-    "fair": 0.390291151501339,
-    "off": 27,
-    "def": 57,
-    "ptsFor": 24.071,
-    "ptsAgainst": 21.357
-   },
-   "away": {
-    "abbr": "BUF",
-    "name": "Bills",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-    "record": "12-2",
-    "ml": -174,
-    "fair": 0.609708848498661,
-    "off": 90,
-    "def": 48,
-    "ptsFor": 30.286,
-    "ptsAgainst": 22.071
-   },
-   "winner": "BUF",
-   "winChance": 0.609708848498661,
-   "pick": {
-    "abbr": "BUF",
-    "ml": -174,
-    "fair": 0.609708848498661
-   },
-   "props": [
-    {
-     "kind": "rush yds",
-     "line": 92.5,
-     "player": "James Cook III",
-     "pos": "RB",
-     "team": "BUF",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
-     "over": 9,
-     "avg": 102.9,
-     "chance": 0.621,
-     "game": "BUF @ DEN",
-     "ask": null
-    },
-    {
-     "kind": "anytime TD",
-     "line": "yes",
-     "player": "James Cook III",
-     "pos": "RB",
-     "games": 14,
-     "over": 12,
-     "avg": 1.0,
-     "chance": 0.615,
-     "team": "BUF",
-     "game": "BUF @ DEN",
-     "teammatesOut": [],
-     "ask": 0.62
-    },
-    {
-     "kind": "anytime TD",
-     "line": "yes",
-     "player": "Jonah Coleman",
-     "pos": "RB",
-     "games": 9,
-     "over": 7,
-     "avg": 1.0,
-     "chance": 0.605,
-     "team": "DEN",
-     "game": "BUF @ DEN",
-     "teammatesOut": [],
-     "ask": 0.52
-    }
-   ],
-   "kalshi": [
-    {
-     "player": "Pat Bryant",
-     "title": "Pat Bryant: 2+ receptions",
-     "kind": "receptions",
-     "yes_ask": 0.96,
-     "game": "BUFDEN",
-     "kickoff": "2026-12-25T21:30Z",
-     "espn_teams": [
-      "2",
-      "7"
-     ]
-    },
-    {
-     "player": "Khalil Shakir",
-     "title": "Khalil Shakir: 2+ receptions",
-     "kind": "receptions",
-     "yes_ask": 0.96,
-     "game": "BUFDEN",
-     "kickoff": "2026-12-25T21:30Z",
-     "espn_teams": [
-      "2",
-      "7"
-     ]
-    },
-    {
-     "player": "Khalil Shakir",
-     "title": "Khalil Shakir: 15+ receiving yards",
-     "kind": "rec yds",
-     "yes_ask": 0.94,
-     "game": "BUFDEN",
-     "kickoff": "2026-12-25T21:30Z",
-     "espn_teams": [
-      "2",
-      "7"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": 3.0,
-    "homeOdds": -107.0,
-    "awayOdds": -112.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": -2.8,
-   "injuries": [
-    {
-     "name": "Mike McGlinchey",
-     "team": "DEN",
-     "pos": "OT",
-     "status": "Questionable"
-    },
-    {
-     "name": "JL Skinner",
-     "team": "DEN",
-     "pos": "S",
-     "status": "Questionable"
-    },
-    {
-     "name": "Eyioma Uwazurike",
-     "team": "DEN",
-     "pos": "DE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Jonathon Cooper",
-     "team": "DEN",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Alex Singleton",
-     "team": "DEN",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Greg Rousseau",
-     "team": "BUF",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Keleki Latu",
-     "team": "BUF",
-     "pos": "TE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Greg Gaines",
-     "team": "BUF",
-     "pos": "DT",
-     "status": "Questionable"
-    },
-    {
-     "name": "Landon Jackson",
-     "team": "BUF",
-     "pos": "DE",
-     "status": "Questionable"
-    }
-   ]
-  },
-  {
-   "gid": "401873143",
-   "game": "LAR @ SEA",
-   "date": "2026-12-26T01:15Z",
-   "spread": "SEA -3.5",
-   "total": 40.5,
-   "home": {
-    "abbr": "SEA",
-    "name": "Seahawks",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-    "record": "9-5",
-    "ml": -195,
-    "fair": 0.6348331992325309,
-    "off": 62,
-    "def": 94,
-    "ptsFor": 24.214,
-    "ptsAgainst": 16.571
-   },
-   "away": {
-    "abbr": "LAR",
-    "name": "Rams",
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-    "record": "8-6",
-    "ml": 163,
-    "fair": 0.3651668007674692,
-    "off": 73,
-    "def": 72,
-    "ptsFor": 23.286,
-    "ptsAgainst": 19.071
-   },
-   "winner": "SEA",
-   "winChance": 0.6348331992325309,
-   "pick": {
-    "abbr": "SEA",
-    "ml": -195,
-    "fair": 0.6348331992325309
-   },
-   "props": [
-    {
-     "kind": "rec yds",
-     "line": 93.5,
-     "player": "Jaxon Smith-Njigba",
-     "pos": "WR",
-     "team": "SEA",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
-     "over": 10,
-     "avg": 115.2,
-     "chance": 0.688,
-     "game": "LAR @ SEA",
-     "ask": null
-    },
-    {
-     "kind": "anytime TD",
-     "line": "yes",
-     "player": "Jaxon Smith-Njigba",
-     "pos": "WR",
-     "games": 14,
-     "over": 10,
-     "avg": 1.07,
-     "chance": 0.639,
-     "team": "SEA",
-     "game": "LAR @ SEA",
-     "teammatesOut": [],
-     "ask": 0.5
-    },
-    {
-     "kind": "receptions",
-     "line": 6.5,
-     "player": "Jaxon Smith-Njigba",
-     "pos": "WR",
-     "team": "SEA",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
-     "over": 9,
-     "avg": 7.1,
-     "chance": 0.601,
-     "game": "LAR @ SEA",
-     "ask": 0.53
-    }
-   ],
-   "kalshi": [
-    {
-     "player": "Jaxon Smith-Njigba",
-     "title": "Jaxon Smith-Njigba: 4+ receptions",
-     "kind": "receptions",
-     "yes_ask": 0.91,
-     "game": "LARSEA",
-     "kickoff": "2026-12-26T01:15Z",
-     "espn_teams": [
-      "14",
-      "26"
-     ]
-    },
-    {
-     "player": "Matthew Stafford",
-     "title": "Matthew Stafford: 125+ passing yards",
-     "kind": "pass yds",
-     "yes_ask": 0.9,
-     "game": "LARSEA",
-     "kickoff": "2026-12-26T01:15Z",
-     "espn_teams": [
-      "14",
-      "26"
-     ]
-    },
-    {
-     "player": "Blake Corum",
-     "title": "Blake Corum: 40+ rushing yards",
-     "kind": "rush yds",
-     "yes_ask": 0.88,
-     "game": "LARSEA",
-     "kickoff": "2026-12-26T01:15Z",
-     "espn_teams": [
-      "14",
-      "26"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": -3.5,
-    "homeOdds": -106.0,
-    "awayOdds": -113.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 1.7,
-   "injuries": [
-    {
-     "name": "Zach Charbonnet",
-     "team": "SEA",
-     "pos": "RB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Quenton Nelson",
-     "team": "SEA",
-     "pos": "G",
-     "status": "Questionable"
-    },
-    {
-     "name": "Josh Jobe",
-     "team": "SEA",
-     "pos": "CB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Byron Young",
-     "team": "LAR",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Myles Garrett",
-     "team": "LAR",
-     "pos": "DE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Josh Wallace",
-     "team": "LAR",
-     "pos": "CB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Omar Speights",
-     "team": "LAR",
-     "pos": "LB",
-     "status": "Doubtful"
-    }
-   ]
-  },
-  {
    "gid": "401873145",
    "game": "CIN @ IND",
    "date": "2026-12-26T21:30Z",
-   "spread": "CIN -7",
+   "spread": "CIN -9.5",
    "total": 53.5,
    "home": {
     "abbr": "IND",
     "name": "Colts",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
     "record": "4-10",
-    "ml": 271,
-    "fair": 0.25912894636744005,
-    "off": 30,
+    "ml": 367,
+    "fair": 0.20591337288974668,
+    "off": 31,
     "def": 29,
     "ptsFor": 20.143,
     "ptsAgainst": 25.071
@@ -7668,24 +4983,24 @@
     "name": "Bengals",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
     "record": "9-5",
-    "ml": -336,
-    "fair": 0.7408710536325599,
-    "off": 60,
-    "def": 31,
+    "ml": -474,
+    "fair": 0.7940866271102534,
+    "off": 61,
+    "def": 29,
     "ptsFor": 26.929,
     "ptsAgainst": 22.571
    },
    "winner": "CIN",
-   "winChance": 0.7408710536325599,
+   "winChance": 0.7940866271102534,
    "pick": {
     "abbr": "CIN",
-    "ml": -336,
-    "fair": 0.7408710536325599
+    "ml": -474,
+    "fair": 0.7940866271102534
    },
    "props": [
     {
      "kind": "rush yds",
-     "line": 58.5,
+     "line": 56.5,
      "player": "Jonathan Taylor",
      "pos": "RB",
      "team": "IND",
@@ -7694,7 +5009,7 @@
      "games": 14,
      "over": 9,
      "avg": 72.6,
-     "chance": 0.65,
+     "chance": 0.671,
      "game": "CIN @ IND",
      "ask": null
     },
@@ -7713,19 +5028,18 @@
      "ask": 0.57
     },
     {
-     "kind": "rec yds",
-     "line": 94.5,
-     "player": "Ja'Marr Chase",
+     "kind": "anytime TD",
+     "line": "yes",
+     "player": "Tee Higgins",
      "pos": "WR",
-     "team": "CIN",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
+     "games": 12,
      "over": 6,
-     "avg": 92.6,
-     "chance": 0.489,
+     "avg": 0.67,
+     "chance": 0.472,
+     "team": "CIN",
      "game": "CIN @ IND",
-     "ask": null
+     "teammatesOut": [],
+     "ask": 0.52
     }
    ],
    "kalshi": [
@@ -7767,30 +5081,18 @@
     }
    ],
    "spreadBet": {
-    "home": 7.0,
-    "homeOdds": -107.0,
-    "awayOdds": -112.0,
+    "home": 9.5,
+    "homeOdds": -108.0,
+    "awayOdds": -111.0,
     "book": "DraftKings"
    },
    "ourMargin": -4.6,
    "injuries": [
     {
-     "name": "Anthony Gould",
+     "name": "Justin Walley",
      "team": "IND",
-     "pos": "WR",
-     "status": "Questionable"
-    },
-    {
-     "name": "Boye Mafe",
-     "team": "CIN",
-     "pos": "DE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Kyle Dugger",
-     "team": "CIN",
-     "pos": "S",
-     "status": "Questionable"
+     "pos": "CB",
+     "status": "Out"
     },
     {
      "name": "Chase Brown",
@@ -7799,16 +5101,22 @@
      "status": "Questionable"
     },
     {
-     "name": "Joe Burrow",
+     "name": "Oren Burks",
      "team": "CIN",
-     "pos": "QB",
+     "pos": "LB",
      "status": "Questionable"
     },
     {
-     "name": "Cedric Johnson",
+     "name": "Colbie Young",
      "team": "CIN",
-     "pos": "DE",
-     "status": "Out"
+     "pos": "WR",
+     "status": "Questionable"
+    },
+    {
+     "name": "Jonathan Allen",
+     "team": "CIN",
+     "pos": "DT",
+     "status": "Questionable"
     }
    ]
   },
@@ -7817,16 +5125,16 @@
    "game": "WSH @ MIN",
    "date": "2026-12-27T01:00Z",
    "spread": "MIN -7",
-   "total": 42.5,
+   "total": 41.5,
    "home": {
     "abbr": "MIN",
     "name": "Vikings",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
     "record": "10-4",
-    "ml": -315,
-    "fair": 0.7293331159302137,
+    "ml": -330,
+    "fair": 0.7374526804249603,
     "off": 22,
-    "def": 84,
+    "def": 83,
     "ptsFor": 19.857,
     "ptsAgainst": 16.286
    },
@@ -7835,19 +5143,19 @@
     "name": "Commanders",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
     "record": "6-7-1",
-    "ml": 255,
-    "fair": 0.27066688406978645,
-    "off": 45,
+    "ml": 266,
+    "fair": 0.2625473195750397,
+    "off": 46,
     "def": 44,
     "ptsFor": 22.0,
     "ptsAgainst": 23.429
    },
    "winner": "MIN",
-   "winChance": 0.7293331159302137,
+   "winChance": 0.7374526804249603,
    "pick": {
     "abbr": "MIN",
-    "ml": -315,
-    "fair": 0.7293331159302137
+    "ml": -330,
+    "fair": 0.7374526804249603
    },
    "props": [
     {
@@ -7867,16 +5175,16 @@
     },
     {
      "kind": "pass yds",
-     "line": 240.5,
+     "line": 243.5,
      "player": "Kirk Cousins",
      "pos": "QB",
      "team": "MIN",
      "teammatesOut": [],
      "lift": 1.0,
      "games": 15,
-     "over": 10,
+     "over": 9,
      "avg": 258.5,
-     "chance": 0.584,
+     "chance": 0.57,
      "game": "WSH @ MIN",
      "ask": null
     },
@@ -7936,65 +5244,47 @@
    ],
    "spreadBet": {
     "home": -7.0,
-    "homeOdds": -109.0,
-    "awayOdds": -110.0,
+    "homeOdds": -115.0,
+    "awayOdds": -105.0,
     "book": "DraftKings"
    },
    "ourMargin": 2.5,
    "injuries": [
     {
-     "name": "Aaron Jones Sr.",
-     "team": "MIN",
-     "pos": "RB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Carson Wentz",
-     "team": "MIN",
-     "pos": "QB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Chaz Chambliss",
-     "team": "MIN",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
      "name": "Kyle Van Noy",
      "team": "MIN",
      "pos": "LB",
-     "status": "Doubtful"
+     "status": "Out"
     },
     {
-     "name": "Stefon Diggs",
-     "team": "WSH",
-     "pos": "WR",
+     "name": "James Pierre",
+     "team": "MIN",
+     "pos": "CB",
      "status": "Questionable"
+    },
+    {
+     "name": "Frankie Luvu",
+     "team": "WSH",
+     "pos": "LB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Quan Martin",
+     "team": "WSH",
+     "pos": "S",
+     "status": "Out"
+    },
+    {
+     "name": "Charles Omenihu",
+     "team": "WSH",
+     "pos": "DE",
+     "status": "Out"
     },
     {
      "name": "Treylon Burks",
      "team": "WSH",
      "pos": "WR",
-     "status": "Doubtful"
-    },
-    {
-     "name": "Deatrich Wise Jr.",
-     "team": "WSH",
-     "pos": "DE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Jordan Magee",
-     "team": "WSH",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
-     "name": "K'Lavon Chaisson",
-     "team": "WSH",
-     "pos": "LB",
-     "status": "Questionable"
+     "status": "Out"
     }
    ]
   },
@@ -8002,17 +5292,17 @@
    "gid": "401873146",
    "game": "TB @ ATL",
    "date": "2026-12-27T18:00Z",
-   "spread": "TB -3",
-   "total": 42.5,
+   "spread": "TB -3.5",
+   "total": 41.5,
    "home": {
     "abbr": "ATL",
     "name": "Falcons",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
     "record": "4-10",
-    "ml": 128,
-    "fair": 0.4216503158177664,
+    "ml": 144,
+    "fair": 0.39324543141337037,
     "off": 45,
-    "def": 34,
+    "def": 33,
     "ptsFor": 18.714,
     "ptsAgainst": 25.286
    },
@@ -8021,33 +5311,34 @@
     "name": "Buccaneers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
     "record": "5-9",
-    "ml": -151,
-    "fair": 0.5783496841822336,
-    "off": 47,
-    "def": 59,
+    "ml": -172,
+    "fair": 0.6067545685866297,
+    "off": 48,
+    "def": 57,
     "ptsFor": 22.571,
     "ptsAgainst": 23.071
    },
    "winner": "TB",
-   "winChance": 0.5783496841822336,
+   "winChance": 0.6067545685866297,
    "pick": {
     "abbr": "TB",
-    "ml": -151,
-    "fair": 0.5783496841822336
+    "ml": -172,
+    "fair": 0.6067545685866297
    },
    "props": [
     {
-     "kind": "anytime TD",
-     "line": "yes",
-     "player": "Bijan Robinson",
-     "pos": "RB",
-     "games": 14,
-     "over": 7,
-     "avg": 0.64,
-     "chance": 0.462,
-     "team": "ATL",
-     "game": "TB @ ATL",
+     "kind": "pass yds",
+     "line": 212.5,
+     "player": "Baker Mayfield",
+     "pos": "QB",
+     "team": "TB",
      "teammatesOut": [],
+     "lift": 1.0,
+     "games": 11,
+     "over": 6,
+     "avg": 194.5,
+     "chance": 0.424,
+     "game": "TB @ ATL",
      "ask": null
     },
     {
@@ -8061,21 +5352,26 @@
      "chance": 0.416,
      "team": "ATL",
      "game": "TB @ ATL",
-     "teammatesOut": [],
+     "teammatesOut": [
+      "Bijan Robinson (RB)",
+      "Drake London (WR)"
+     ],
      "ask": null
     },
     {
-     "kind": "pass yds",
-     "line": 217.5,
-     "player": "Baker Mayfield",
-     "pos": "QB",
-     "team": "TB",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 11,
+     "kind": "receptions",
+     "line": 4.5,
+     "player": "Kyle Pitts Sr.",
+     "pos": "TE",
+     "team": "ATL",
+     "teammatesOut": [
+      "Drake London (WR)"
+     ],
+     "lift": 1.181,
+     "games": 14,
      "over": 4,
-     "avg": 194.5,
-     "chance": 0.404,
+     "avg": 3.2,
+     "chance": 0.368,
      "game": "TB @ ATL",
      "ask": null
     }
@@ -8119,7 +5415,7 @@
     }
    ],
    "spreadBet": {
-    "home": 3.0,
+    "home": 3.5,
     "homeOdds": -118.0,
     "awayOdds": -102.0,
     "book": "DraftKings"
@@ -8127,32 +5423,32 @@
    "ourMargin": -3.0,
    "injuries": [
     {
-     "name": "Chris Lindstrom",
+     "name": "Billy Bowman Jr.",
      "team": "ATL",
-     "pos": "G",
-     "status": "Questionable"
+     "pos": "CB",
+     "status": "Out"
     },
     {
-     "name": "DeMarcco Hellams",
+     "name": "Bijan Robinson",
      "team": "ATL",
-     "pos": "S",
-     "status": "Questionable"
+     "pos": "RB",
+     "status": "Out"
     },
     {
-     "name": "Gervon Dexter Sr.",
-     "team": "ATL",
-     "pos": "DT",
-     "status": "Questionable"
-    },
-    {
-     "name": "Olamide Zaccheaus",
+     "name": "Drake London",
      "team": "ATL",
      "pos": "WR",
+     "status": "Out"
+    },
+    {
+     "name": "C.J. Henderson",
+     "team": "ATL",
+     "pos": "CB",
      "status": "Questionable"
     },
     {
-     "name": "Kendal Daniels",
-     "team": "ATL",
+     "name": "Alex Anzalone",
+     "team": "TB",
      "pos": "LB",
      "status": "Questionable"
     },
@@ -8160,13 +5456,13 @@
      "name": "Antoine Winfield Jr.",
      "team": "TB",
      "pos": "S",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
      "name": "Bucky Irving",
      "team": "TB",
      "pos": "RB",
-     "status": "Doubtful"
+     "status": "Out"
     }
    ]
   },
@@ -8175,7 +5471,7 @@
    "game": "LAC @ MIA",
    "date": "2026-12-27T18:00Z",
    "spread": "LAC -4.5",
-   "total": 41.5,
+   "total": 42.5,
    "home": {
     "abbr": "MIA",
     "name": "Dolphins",
@@ -8183,7 +5479,7 @@
     "record": "1-13",
     "ml": 174,
     "fair": 0.3508292327319118,
-    "off": 15,
+    "off": 16,
     "def": 41,
     "ptsFor": 14.929,
     "ptsAgainst": 26.5
@@ -8196,7 +5492,7 @@
     "ml": -208,
     "fair": 0.6491707672680882,
     "off": 30,
-    "def": 35,
+    "def": 36,
     "ptsFor": 18.0,
     "ptsAgainst": 26.429
    },
@@ -8210,7 +5506,7 @@
    "props": [
     {
      "kind": "pass yds",
-     "line": 219.5,
+     "line": 222.5,
      "player": "Justin Herbert",
      "pos": "QB",
      "team": "LAC",
@@ -8219,39 +5515,42 @@
      "games": 13,
      "over": 4,
      "avg": 200.2,
-     "chance": 0.385,
+     "chance": 0.368,
      "game": "LAC @ MIA",
      "ask": null
     },
     {
      "kind": "rec yds",
-     "line": 62.5,
+     "line": 63.5,
      "player": "Ladd McConkey",
      "pos": "WR",
      "team": "LAC",
-     "teammatesOut": [],
+     "teammatesOut": [
+      "Tre' Harris (WR)"
+     ],
      "lift": 1.0,
      "games": 11,
      "over": 4,
      "avg": 51.5,
-     "chance": 0.369,
+     "chance": 0.358,
      "game": "LAC @ MIA",
      "ask": null
     },
     {
-     "kind": "rush yds",
-     "line": 68.5,
+     "kind": "anytime TD",
+     "line": "yes",
      "player": "Omarion Hampton",
      "pos": "RB",
-     "team": "LAC",
-     "teammatesOut": [],
-     "lift": 1.0,
      "games": 14,
-     "over": 4,
-     "avg": 57.7,
-     "chance": 0.353,
+     "over": 6,
+     "avg": 0.43,
+     "chance": 0.343,
+     "team": "LAC",
      "game": "LAC @ MIA",
-     "ask": null
+     "teammatesOut": [
+      "Tre' Harris (WR)"
+     ],
+     "ask": 0.49
     }
    ],
    "kalshi": [
@@ -8301,51 +5600,27 @@
    "ourMargin": -1.6,
    "injuries": [
     {
+     "name": "Jonah Savaiinaea",
+     "team": "MIA",
+     "pos": "G",
+     "status": "Out"
+    },
+    {
      "name": "Zayne Anderson",
      "team": "MIA",
      "pos": "S",
-     "status": "Questionable"
+     "status": "Out"
+    },
+    {
+     "name": "Jalen Reagor",
+     "team": "MIA",
+     "pos": "WR",
+     "status": "Out"
     },
     {
      "name": "JuJu Brents",
      "team": "MIA",
      "pos": "CB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Jonah Savaiinaea",
-     "team": "MIA",
-     "pos": "G",
-     "status": "Questionable"
-    },
-    {
-     "name": "Jaylen Wright",
-     "team": "MIA",
-     "pos": "RB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Ollie Gordon II",
-     "team": "MIA",
-     "pos": "RB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Kimani Vidal",
-     "team": "LAC",
-     "pos": "RB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Tre' Harris",
-     "team": "LAC",
-     "pos": "WR",
-     "status": "Questionable"
-    },
-    {
-     "name": "David Njoku",
-     "team": "LAC",
-     "pos": "TE",
      "status": "Questionable"
     },
     {
@@ -8358,7 +5633,25 @@
      "name": "Daiyan Henley",
      "team": "LAC",
      "pos": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Kimani Vidal",
+     "team": "LAC",
+     "pos": "RB",
      "status": "Questionable"
+    },
+    {
+     "name": "David Njoku",
+     "team": "LAC",
+     "pos": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Tre' Harris",
+     "team": "LAC",
+     "pos": "WR",
+     "status": "Out"
     }
    ]
   },
@@ -8366,17 +5659,17 @@
    "gid": "401873148",
    "game": "ARI @ NO",
    "date": "2026-12-27T18:00Z",
-   "spread": "NO -6",
-   "total": 44.5,
+   "spread": "NO -6.5",
+   "total": 45.5,
    "home": {
     "abbr": "NO",
     "name": "Saints",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
     "record": "4-10",
-    "ml": -273,
-    "fair": 0.7033844392136904,
+    "ml": -274,
+    "fair": 0.7035886380928227,
     "off": 35,
-    "def": 26,
+    "def": 25,
     "ptsFor": 22.214,
     "ptsAgainst": 27.214
    },
@@ -8386,23 +5679,23 @@
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
     "record": "4-10",
     "ml": 224,
-    "fair": 0.2966155607863095,
+    "fair": 0.29641136190717726,
     "off": 25,
     "def": 28,
     "ptsFor": 18.643,
     "ptsAgainst": 30.214
    },
    "winner": "NO",
-   "winChance": 0.7033844392136904,
+   "winChance": 0.7035886380928227,
    "pick": {
     "abbr": "NO",
-    "ml": -273,
-    "fair": 0.7033844392136904
+    "ml": -274,
+    "fair": 0.7035886380928227
    },
    "props": [
     {
      "kind": "rec yds",
-     "line": 68.5,
+     "line": 69.5,
      "player": "Chris Olave",
      "pos": "WR",
      "team": "NO",
@@ -8413,9 +5706,9 @@
      "games": 14,
      "over": 9,
      "avg": 89.6,
-     "chance": 0.67,
+     "chance": 0.662,
      "game": "ARI @ NO",
-     "ask": null
+     "ask": 0.52
     },
     {
      "kind": "receptions",
@@ -8434,7 +5727,7 @@
     },
     {
      "kind": "rush yds",
-     "line": 49.5,
+     "line": 50.5,
      "player": "Travis Etienne Jr.",
      "pos": "RB",
      "team": "NO",
@@ -8443,9 +5736,9 @@
      "games": 9,
      "over": 3,
      "avg": 50.1,
-     "chance": 0.508,
+     "chance": 0.495,
      "game": "ARI @ NO",
-     "ask": 0.54
+     "ask": null
     }
    ],
    "kalshi": [
@@ -8487,18 +5780,24 @@
     }
    ],
    "spreadBet": {
-    "home": -6.0,
-    "homeOdds": -112.0,
-    "awayOdds": -107.0,
+    "home": -6.5,
+    "homeOdds": -107.0,
+    "awayOdds": -112.0,
     "book": "DraftKings"
    },
    "ourMargin": 3.3,
    "injuries": [
     {
-     "name": "Jordyn Tyson",
+     "name": "Anfernee Jennings",
      "team": "NO",
-     "pos": "WR",
-     "status": "Questionable"
+     "pos": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Martin Emerson Jr.",
+     "team": "NO",
+     "pos": "CB",
+     "status": "Out"
     },
     {
      "name": "Barion Brown",
@@ -8507,20 +5806,20 @@
      "status": "Out"
     },
     {
-     "name": "Pete Werner",
-     "team": "NO",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Martin Emerson Jr.",
-     "team": "NO",
-     "pos": "CB",
-     "status": "Questionable"
-    },
-    {
      "name": "Tyler Shough",
      "team": "NO",
+     "pos": "QB",
+     "status": "Out"
+    },
+    {
+     "name": "Karson Sharar",
+     "team": "ARI",
+     "pos": "LB",
+     "status": "Out"
+    },
+    {
+     "name": "Kedon Slovis",
+     "team": "ARI",
      "pos": "QB",
      "status": "Out"
     }
@@ -8537,10 +5836,10 @@
     "name": "Jets",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
     "record": "5-9",
-    "ml": -141,
-    "fair": 0.5616508121282673,
+    "ml": -138,
+    "fair": 0.5571763480072937,
     "off": 45,
-    "def": 51,
+    "def": 50,
     "ptsFor": 21.5,
     "ptsAgainst": 23.429
    },
@@ -8549,24 +5848,24 @@
     "name": "Patriots",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
     "record": "8-6",
-    "ml": 119,
-    "fair": 0.4383491878717329,
+    "ml": 117,
+    "fair": 0.44282365199270646,
     "off": 59,
-    "def": 51,
+    "def": 50,
     "ptsFor": 22.429,
     "ptsAgainst": 21.857
    },
    "winner": "NYJ",
-   "winChance": 0.5616508121282673,
+   "winChance": 0.5571763480072937,
    "pick": {
     "abbr": "NYJ",
-    "ml": -141,
-    "fair": 0.5616508121282673
+    "ml": -138,
+    "fair": 0.5571763480072937
    },
    "props": [
     {
      "kind": "rec yds",
-     "line": 56.5,
+     "line": 53.5,
      "player": "Garrett Wilson",
      "pos": "WR",
      "team": "NYJ",
@@ -8575,7 +5874,7 @@
      "games": 13,
      "over": 8,
      "avg": 68.4,
-     "chance": 0.654,
+     "chance": 0.69,
      "game": "NE @ NYJ",
      "ask": null
     },
@@ -8595,17 +5894,17 @@
      "ask": null
     },
     {
-     "kind": "rush yds",
-     "line": 61.5,
-     "player": "Braelon Allen",
-     "pos": "RB",
+     "kind": "pass yds",
+     "line": 210.5,
+     "player": "Geno Smith",
+     "pos": "QB",
      "team": "NYJ",
      "teammatesOut": [],
      "lift": 1.0,
      "games": 14,
-     "over": 7,
-     "avg": 65.4,
-     "chance": 0.539,
+     "over": 8,
+     "avg": 219.8,
+     "chance": 0.551,
      "game": "NE @ NYJ",
      "ask": null
     }
@@ -8650,17 +5949,17 @@
    ],
    "spreadBet": {
     "home": -2.5,
-    "homeOdds": -112.0,
-    "awayOdds": -107.0,
+    "homeOdds": -113.0,
+    "awayOdds": -106.0,
     "book": "DraftKings"
    },
    "ourMargin": -1.3,
    "injuries": [
     {
-     "name": "Harrison Phillips",
+     "name": "Tyler Baron",
      "team": "NYJ",
-     "pos": "DT",
-     "status": "Questionable"
+     "pos": "DE",
+     "status": "Out"
     },
     {
      "name": "David Bailey",
@@ -8681,22 +5980,16 @@
      "status": "Questionable"
     },
     {
-     "name": "Tyler Baron",
-     "team": "NYJ",
-     "pos": "DE",
+     "name": "Christian Gonzalez",
+     "team": "NE",
+     "pos": "CB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Reggie Gilliam",
+     "team": "NE",
+     "pos": "FB",
      "status": "Out"
-    },
-    {
-     "name": "Tommy DeVito",
-     "team": "NE",
-     "pos": "QB",
-     "status": "Questionable"
-    },
-    {
-     "name": "DeMario Douglas",
-     "team": "NE",
-     "pos": "WR",
-     "status": "Questionable"
     },
     {
      "name": "Rhamondre Stevenson",
@@ -8705,16 +5998,10 @@
      "status": "Questionable"
     },
     {
-     "name": "Morgan Moses",
+     "name": "Drake Maye",
      "team": "NE",
-     "pos": "OT",
-     "status": "Questionable"
-    },
-    {
-     "name": "Reggie Gilliam",
-     "team": "NE",
-     "pos": "FB",
-     "status": "Doubtful"
+     "pos": "QB",
+     "status": "Out"
     }
    ]
   },
@@ -8729,10 +6016,10 @@
     "name": "Steelers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
     "record": "8-5-1",
-    "ml": 132,
-    "fair": 0.41368875152919965,
+    "ml": 129,
+    "fair": 0.4193115335532095,
     "off": 25,
-    "def": 81,
+    "def": 82,
     "ptsFor": 19.714,
     "ptsAgainst": 18.286
    },
@@ -8741,19 +6028,19 @@
     "name": "Panthers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
     "record": "8-6",
-    "ml": -157,
-    "fair": 0.5863112484708004,
+    "ml": -153,
+    "fair": 0.5806884664467905,
     "off": 83,
-    "def": 33,
+    "def": 32,
     "ptsFor": 29.0,
     "ptsAgainst": 26.714
    },
    "winner": "CAR",
-   "winChance": 0.5863112484708004,
+   "winChance": 0.5806884664467905,
    "pick": {
     "abbr": "CAR",
-    "ml": -157,
-    "fair": 0.5863112484708004
+    "ml": -153,
+    "fair": 0.5806884664467905
    },
    "props": [
     {
@@ -8767,7 +6054,9 @@
      "chance": 0.724,
      "team": "CAR",
      "game": "CAR @ PIT",
-     "teammatesOut": [],
+     "teammatesOut": [
+      "Darren Waller (TE)"
+     ],
      "ask": 0.61
     },
     {
@@ -8786,17 +6075,17 @@
      "ask": null
     },
     {
-     "kind": "rec yds",
-     "line": 67.5,
-     "player": "Tetairoa McMillan",
-     "pos": "WR",
+     "kind": "rush yds",
+     "line": 81.5,
+     "player": "Chuba Hubbard",
+     "pos": "RB",
      "team": "CAR",
      "teammatesOut": [],
      "lift": 1.0,
      "games": 14,
-     "over": 9,
-     "avg": 81.7,
-     "chance": 0.616,
+     "over": 8,
+     "avg": 96.7,
+     "chance": 0.626,
      "game": "CAR @ PIT",
      "ask": null
     }
@@ -8841,23 +6130,29 @@
    ],
    "spreadBet": {
     "home": 3.0,
-    "homeOdds": -114.0,
-    "awayOdds": -105.0,
+    "homeOdds": -117.0,
+    "awayOdds": -102.0,
     "book": "DraftKings"
    },
    "ourMargin": -0.4,
    "injuries": [
     {
-     "name": "Chris Boswell",
-     "team": "PIT",
-     "pos": "PK",
-     "status": "Questionable"
-    },
-    {
      "name": "Pat Freiermuth",
      "team": "PIT",
      "pos": "TE",
-     "status": "Questionable"
+     "status": "Out"
+    },
+    {
+     "name": "Sean Murphy-Bunting",
+     "team": "PIT",
+     "pos": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Donte Kent",
+     "team": "PIT",
+     "pos": "CB",
+     "status": "Out"
     },
     {
      "name": "Nick Herbig",
@@ -8866,40 +6161,28 @@
      "status": "Questionable"
     },
     {
-     "name": "Mason Rudolph",
-     "team": "PIT",
-     "pos": "QB",
-     "status": "Out"
+     "name": "Ikem Ekwonu",
+     "team": "CAR",
+     "pos": "OT",
+     "status": "Questionable"
     },
     {
      "name": "Darren Waller",
      "team": "CAR",
      "pos": "TE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Damien Lewis",
-     "team": "CAR",
-     "pos": "G",
-     "status": "Questionable"
-    },
-    {
-     "name": "Devin Lloyd",
-     "team": "CAR",
-     "pos": "LB",
      "status": "Doubtful"
     },
     {
      "name": "Patrick Jones II",
      "team": "CAR",
      "pos": "LB",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
-     "name": "Ikem Ekwonu",
+     "name": "Jalen Coker",
      "team": "CAR",
-     "pos": "OT",
-     "status": "Out"
+     "pos": "WR",
+     "status": "Questionable"
     }
    ]
   },
@@ -8914,8 +6197,8 @@
     "name": "Ravens",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
     "record": "4-9-1",
-    "ml": -155,
-    "fair": 0.5840469782236358,
+    "ml": -157,
+    "fair": 0.5873540887268991,
     "off": 59,
     "def": 49,
     "ptsFor": 22.143,
@@ -8926,19 +6209,19 @@
     "name": "Browns",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
     "record": "8-6",
-    "ml": 131,
-    "fair": 0.41595302177636406,
+    "ml": 133,
+    "fair": 0.4126459112731009,
     "off": 44,
-    "def": 62,
+    "def": 61,
     "ptsFor": 19.143,
     "ptsAgainst": 20.0
    },
    "winner": "BAL",
-   "winChance": 0.5840469782236358,
+   "winChance": 0.5873540887268991,
    "pick": {
     "abbr": "BAL",
-    "ml": -155,
-    "fair": 0.5840469782236358
+    "ml": -157,
+    "fair": 0.5873540887268991
    },
    "props": [
     {
@@ -8956,23 +6239,8 @@
      "ask": 0.5
     },
     {
-     "kind": "rec yds",
-     "line": 70.5,
-     "player": "Zay Flowers",
-     "pos": "WR",
-     "team": "BAL",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 13,
-     "over": 8,
-     "avg": 80.2,
-     "chance": 0.584,
-     "game": "CLE @ BAL",
-     "ask": null
-    },
-    {
      "kind": "rush yds",
-     "line": 60.5,
+     "line": 58.5,
      "player": "Derrick Henry",
      "pos": "RB",
      "team": "BAL",
@@ -8981,7 +6249,22 @@
      "games": 14,
      "over": 7,
      "avg": 67.3,
-     "chance": 0.579,
+     "chance": 0.601,
+     "game": "CLE @ BAL",
+     "ask": null
+    },
+    {
+     "kind": "rec yds",
+     "line": 68.5,
+     "player": "Zay Flowers",
+     "pos": "WR",
+     "team": "BAL",
+     "teammatesOut": [],
+     "lift": 1.0,
+     "games": 13,
+     "over": 8,
+     "avg": 80.2,
+     "chance": 0.6,
      "game": "CLE @ BAL",
      "ask": null
     }
@@ -9026,22 +6309,22 @@
    ],
    "spreadBet": {
     "home": -3.0,
-    "homeOdds": -110.0,
-    "awayOdds": -109.0,
+    "homeOdds": -113.0,
+    "awayOdds": -107.0,
     "book": "DraftKings"
    },
    "ourMargin": -1.6,
    "injuries": [
     {
-     "name": "Keondre Jackson",
+     "name": "Jaylinn Hawkins",
      "team": "BAL",
      "pos": "S",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
-     "name": "Mike Green",
+     "name": "Marlon Humphrey",
      "team": "BAL",
-     "pos": "LB",
+     "pos": "CB",
      "status": "Questionable"
     },
     {
@@ -9051,45 +6334,33 @@
      "status": "Questionable"
     },
     {
-     "name": "Ethan Burke",
+     "name": "Nate Wiggins",
+     "team": "BAL",
+     "pos": "CB",
+     "status": "Out"
+    },
+    {
+     "name": "Mike Green",
      "team": "BAL",
      "pos": "LB",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
-     "name": "Calais Campbell",
-     "team": "BAL",
-     "pos": "DE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Jared Verse",
-     "team": "CLE",
-     "pos": "DE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Sam Williams",
-     "team": "CLE",
-     "pos": "LB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Mason Graham",
+     "name": "Mike Hall Jr.",
      "team": "CLE",
      "pos": "DT",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
-     "name": "Myles Harden",
+     "name": "Tyson Campbell",
      "team": "CLE",
      "pos": "CB",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
-     "name": "Malachi Corley",
+     "name": "Tytus Howard",
      "team": "CLE",
-     "pos": "WR",
+     "pos": "OT",
      "status": "Questionable"
     }
    ]
@@ -9105,9 +6376,9 @@
     "name": "Raiders",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
     "record": "5-9",
-    "ml": -153,
-    "fair": 0.5817490494296578,
-    "off": 42,
+    "ml": -156,
+    "fair": 0.5857068876229934,
+    "off": 41,
     "def": 17,
     "ptsFor": 24.214,
     "ptsAgainst": 29.429
@@ -9117,50 +6388,37 @@
     "name": "Titans",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
     "record": "3-11",
-    "ml": 130,
-    "fair": 0.4182509505703422,
-    "off": 31,
+    "ml": 132,
+    "fair": 0.4142931123770068,
+    "off": 32,
     "def": 21,
     "ptsFor": 20.571,
     "ptsAgainst": 28.0
    },
    "winner": "LV",
-   "winChance": 0.5817490494296578,
+   "winChance": 0.5857068876229934,
    "pick": {
     "abbr": "LV",
-    "ml": -153,
-    "fair": 0.5817490494296578
+    "ml": -156,
+    "fair": 0.5857068876229934
    },
    "props": [
     {
-     "kind": "receptions",
-     "line": 5.5,
-     "player": "Brock Bowers",
-     "pos": "TE",
-     "team": "LV",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 10,
-     "over": 7,
-     "avg": 6.2,
-     "chance": 0.607,
-     "game": "TEN @ LV",
-     "ask": null
-    },
-    {
      "kind": "rec yds",
-     "line": 79.5,
+     "line": 78.5,
      "player": "Brock Bowers",
      "pos": "TE",
      "team": "LV",
-     "teammatesOut": [],
+     "teammatesOut": [
+      "Michael Mayer (TE)"
+     ],
      "lift": 1.0,
      "games": 10,
      "over": 6,
      "avg": 84.1,
-     "chance": 0.559,
+     "chance": 0.572,
      "game": "TEN @ LV",
-     "ask": 0.5
+     "ask": null
     },
     {
      "kind": "anytime TD",
@@ -9173,8 +6431,26 @@
      "chance": 0.462,
      "team": "TEN",
      "game": "TEN @ LV",
-     "teammatesOut": [],
+     "teammatesOut": [
+      "Carnell Tate (WR)"
+     ],
      "ask": 0.66
+    },
+    {
+     "kind": "anytime TD",
+     "line": "yes",
+     "player": "Brock Bowers",
+     "pos": "TE",
+     "games": 10,
+     "over": 5,
+     "avg": 0.6,
+     "chance": 0.436,
+     "team": "LV",
+     "game": "TEN @ LV",
+     "teammatesOut": [
+      "Michael Mayer (TE)"
+     ],
+     "ask": 0.47
     }
    ],
    "kalshi": [
@@ -9217,35 +6493,17 @@
    ],
    "spreadBet": {
     "home": -3.0,
-    "homeOdds": -103.0,
-    "awayOdds": -116.0,
+    "homeOdds": -105.0,
+    "awayOdds": -114.0,
     "book": "DraftKings"
    },
    "ourMargin": 1.1,
    "injuries": [
     {
-     "name": "Michael Mayer",
+     "name": "Jeremy Chinn",
      "team": "LV",
-     "pos": "TE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Brock Bowers",
-     "team": "LV",
-     "pos": "TE",
-     "status": "Questionable"
-    },
-    {
-     "name": "Darrell Luter Jr.",
-     "team": "LV",
-     "pos": "CB",
-     "status": "Questionable"
-    },
-    {
-     "name": "JJ Pegues",
-     "team": "LV",
-     "pos": "DT",
-     "status": "Questionable"
+     "pos": "S",
+     "status": "Out"
     },
     {
      "name": "Maxx Crosby",
@@ -9254,22 +6512,28 @@
      "status": "Questionable"
     },
     {
-     "name": "Carnell Tate",
-     "team": "TEN",
-     "pos": "WR",
-     "status": "Questionable"
+     "name": "Michael Mayer",
+     "team": "LV",
+     "pos": "TE",
+     "status": "Out"
     },
     {
      "name": "Truman Jones",
      "team": "TEN",
      "pos": "DE",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
      "name": "John Franklin-Myers",
      "team": "TEN",
      "pos": "DE",
-     "status": "Questionable"
+     "status": "Out"
+    },
+    {
+     "name": "Carnell Tate",
+     "team": "TEN",
+     "pos": "WR",
+     "status": "Out"
     }
    ]
   },
@@ -9277,17 +6541,17 @@
    "gid": "401873153",
    "game": "SF @ KC",
    "date": "2026-12-27T21:25Z",
-   "spread": "SF -3",
+   "spread": "SF -2.5",
    "total": 46.5,
    "home": {
     "abbr": "KC",
     "name": "Chiefs",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
     "record": "9-5",
-    "ml": 152,
-    "fair": 0.38075178224238493,
-    "off": 74,
-    "def": 75,
+    "ml": 130,
+    "fair": 0.4176257809930944,
+    "off": 76,
+    "def": 73,
     "ptsFor": 24.143,
     "ptsAgainst": 17.071
    },
@@ -9296,19 +6560,19 @@
     "name": "49ers",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
     "record": "13-1",
-    "ml": -182,
-    "fair": 0.6192482177576151,
+    "ml": -154,
+    "fair": 0.5823742190069057,
     "off": 93,
-    "def": 78,
+    "def": 77,
     "ptsFor": 30.5,
     "ptsAgainst": 19.929
    },
    "winner": "SF",
-   "winChance": 0.6192482177576151,
+   "winChance": 0.5823742190069057,
    "pick": {
     "abbr": "SF",
-    "ml": -182,
-    "fair": 0.6192482177576151
+    "ml": -154,
+    "fair": 0.5823742190069057
    },
    "props": [
     {
@@ -9336,12 +6600,15 @@
      "chance": 0.684,
      "team": "SF",
      "game": "SF @ KC",
-     "teammatesOut": [],
+     "teammatesOut": [
+      "Deebo Samuel Sr. (WR)",
+      "Mike Evans (WR)"
+     ],
      "ask": 0.63
     },
     {
      "kind": "rush yds",
-     "line": 81.5,
+     "line": 78.5,
      "player": "Kenneth Walker III",
      "pos": "RB",
      "team": "KC",
@@ -9350,7 +6617,7 @@
      "games": 11,
      "over": 6,
      "avg": 100.4,
-     "chance": 0.657,
+     "chance": 0.68,
      "game": "SF @ KC",
      "ask": null
     }
@@ -9394,13 +6661,25 @@
     }
    ],
    "spreadBet": {
-    "home": 3.0,
-    "homeOdds": -102.0,
-    "awayOdds": -118.0,
+    "home": 2.5,
+    "homeOdds": -103.0,
+    "awayOdds": -116.0,
     "book": "DraftKings"
    },
    "ourMargin": -1.7,
    "injuries": [
+    {
+     "name": "Omarr Norman-Lott",
+     "team": "KC",
+     "pos": "DT",
+     "status": "Out"
+    },
+    {
+     "name": "Felix Anudike-Uzomah",
+     "team": "KC",
+     "pos": "DE",
+     "status": "Out"
+    },
     {
      "name": "Creed Humphrey",
      "team": "KC",
@@ -9408,46 +6687,34 @@
      "status": "Questionable"
     },
     {
-     "name": "Jaylon Moore",
-     "team": "KC",
-     "pos": "OT",
-     "status": "Questionable"
+     "name": "Dominick Puni",
+     "team": "SF",
+     "pos": "G",
+     "status": "Out"
     },
     {
-     "name": "Bryson Eason",
-     "team": "KC",
-     "pos": "DT",
-     "status": "Questionable"
+     "name": "Deommodore Lenoir",
+     "team": "SF",
+     "pos": "CB",
+     "status": "Out"
     },
     {
-     "name": "Felix Anudike-Uzomah",
-     "team": "KC",
-     "pos": "DE",
-     "status": "Doubtful"
-    },
-    {
-     "name": "Omarr Norman-Lott",
-     "team": "KC",
-     "pos": "DT",
+     "name": "Dre Greenlaw",
+     "team": "SF",
+     "pos": "LB",
      "status": "Questionable"
     },
     {
      "name": "Deebo Samuel Sr.",
      "team": "SF",
      "pos": "WR",
-     "status": "Questionable"
+     "status": "Out"
     },
     {
      "name": "Mike Evans",
      "team": "SF",
      "pos": "WR",
-     "status": "Questionable"
-    },
-    {
-     "name": "Deommodore Lenoir",
-     "team": "SF",
-     "pos": "CB",
-     "status": "Questionable"
+     "status": "Out"
     }
    ]
   },
@@ -9456,16 +6723,16 @@
    "game": "JAX @ DAL",
    "date": "2026-12-28T01:20Z",
    "spread": "JAX -3.5",
-   "total": 54.5,
+   "total": 55.5,
    "home": {
     "abbr": "DAL",
     "name": "Cowboys",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
     "record": "5-9",
-    "ml": 171,
-    "fair": 0.35442449596188486,
-    "off": 68,
-    "def": 12,
+    "ml": 176,
+    "fair": 0.3481239365989075,
+    "off": 69,
+    "def": 13,
     "ptsFor": 29.143,
     "ptsAgainst": 29.786
    },
@@ -9474,19 +6741,19 @@
     "name": "Jaguars",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
     "record": "10-4",
-    "ml": -205,
-    "fair": 0.6455755040381151,
+    "ml": -211,
+    "fair": 0.6518760634010925,
     "off": 59,
     "def": 75,
     "ptsFor": 26.857,
     "ptsAgainst": 16.643
    },
    "winner": "JAX",
-   "winChance": 0.6455755040381151,
+   "winChance": 0.6518760634010925,
    "pick": {
     "abbr": "JAX",
-    "ml": -205,
-    "fair": 0.6455755040381151
+    "ml": -211,
+    "fair": 0.6518760634010925
    },
    "props": [
     {
@@ -9519,19 +6786,19 @@
      "ask": 0.56
     },
     {
-     "kind": "receptions",
-     "line": 6.5,
+     "kind": "rec yds",
+     "line": 89.5,
      "player": "CeeDee Lamb",
      "pos": "WR",
      "team": "DAL",
      "teammatesOut": [],
      "lift": 1.0,
      "games": 14,
-     "over": 9,
-     "avg": 7.3,
-     "chance": 0.581,
+     "over": 7,
+     "avg": 97.3,
+     "chance": 0.553,
      "game": "JAX @ DAL",
-     "ask": null
+     "ask": 0.48
     }
    ],
    "kalshi": [
@@ -9581,45 +6848,33 @@
    "ourMargin": -5.4,
    "injuries": [
     {
-     "name": "Shavon Revel Jr.",
+     "name": "Tyler Goodson",
      "team": "DAL",
-     "pos": "CB",
+     "pos": "RB",
      "status": "Questionable"
     },
     {
-     "name": "Cobie Durant",
+     "name": "Otito Ogbonnia",
      "team": "DAL",
-     "pos": "CB",
+     "pos": "DT",
      "status": "Questionable"
     },
     {
      "name": "LeQuint Allen Jr.",
      "team": "JAX",
      "pos": "RB",
+     "status": "Out"
+    },
+    {
+     "name": "Travis Hunter",
+     "team": "JAX",
+     "pos": "WR",
      "status": "Questionable"
     },
     {
-     "name": "Chris Rodriguez Jr.",
+     "name": "Daniel Faalele",
      "team": "JAX",
-     "pos": "RB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Bhayshul Tuten",
-     "team": "JAX",
-     "pos": "RB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Quinn Ewers",
-     "team": "JAX",
-     "pos": "QB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Trevor Lawrence",
-     "team": "JAX",
-     "pos": "QB",
+     "pos": "G",
      "status": "Questionable"
     }
    ]
@@ -9628,16 +6883,16 @@
    "gid": "401873155",
    "game": "NYG @ DET",
    "date": "2026-12-29T01:15Z",
-   "spread": "DET -5.5",
+   "spread": "DET -6",
    "total": 50.5,
    "home": {
     "abbr": "DET",
     "name": "Lions",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
     "record": "11-3",
-    "ml": -260,
-    "fair": 0.6939816388983339,
-    "off": 90,
+    "ml": -272,
+    "fair": 0.7025332650972365,
+    "off": 91,
     "def": 60,
     "ptsFor": 28.643,
     "ptsAgainst": 22.786
@@ -9647,82 +6902,75 @@
     "name": "Giants",
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
     "record": "8-5-1",
-    "ml": 214,
-    "fair": 0.3060183611016661,
+    "ml": 223,
+    "fair": 0.2974667349027636,
     "off": 37,
-    "def": 50,
+    "def": 48,
     "ptsFor": 22.429,
     "ptsAgainst": 23.429
    },
    "winner": "DET",
-   "winChance": 0.6939816388983339,
+   "winChance": 0.7025332650972365,
    "pick": {
     "abbr": "DET",
-    "ml": -260,
-    "fair": 0.6939816388983339
+    "ml": -272,
+    "fair": 0.7025332650972365
    },
    "props": [
     {
-     "kind": "rec yds",
-     "line": 63.5,
-     "player": "Malik Nabers",
-     "pos": "WR",
-     "team": "NYG",
-     "teammatesOut": [],
-     "lift": 1.0,
-     "games": 14,
-     "over": 8,
-     "avg": 72.2,
-     "chance": 0.578,
+     "kind": "anytime TD",
+     "line": "yes",
+     "player": "Jahmyr Gibbs",
+     "pos": "RB",
+     "games": 13,
+     "over": 12,
+     "avg": 1.62,
+     "chance": 0.782,
+     "team": "DET",
      "game": "NYG @ DET",
+     "teammatesOut": [],
      "ask": null
     },
     {
-     "kind": "pass TDs",
-     "line": 1.5,
-     "player": "Jared Goff",
-     "pos": "QB",
+     "kind": "rec yds",
+     "line": 73.5,
+     "player": "Amon-Ra St. Brown",
+     "pos": "WR",
      "team": "DET",
      "teammatesOut": [],
      "lift": 1.0,
      "games": 14,
-     "over": 8,
-     "avg": 1.7,
-     "chance": 0.575,
+     "over": 7,
+     "avg": 80.4,
+     "chance": 0.564,
      "game": "NYG @ DET",
      "ask": null
     },
     {
      "kind": "receptions",
-     "line": 5.5,
-     "player": "Malik Nabers",
+     "line": 6.5,
+     "player": "Amon-Ra St. Brown",
      "pos": "WR",
-     "team": "NYG",
+     "team": "DET",
      "teammatesOut": [],
      "lift": 1.0,
      "games": 14,
      "over": 8,
-     "avg": 6.0,
-     "chance": 0.568,
+     "avg": 6.9,
+     "chance": 0.562,
      "game": "NYG @ DET",
      "ask": null
     }
    ],
    "kalshi": [],
    "spreadBet": {
-    "home": -5.5,
-    "homeOdds": -113.0,
-    "awayOdds": -106.0,
+    "home": -6.0,
+    "homeOdds": -110.0,
+    "awayOdds": -109.0,
     "book": "DraftKings"
    },
    "ourMargin": 3.4,
    "injuries": [
-    {
-     "name": "Isiah Pacheco",
-     "team": "DET",
-     "pos": "RB",
-     "status": "Questionable"
-    },
     {
      "name": "Amon-Ra St. Brown",
      "team": "DET",
@@ -9730,9 +6978,15 @@
      "status": "Questionable"
     },
     {
-     "name": "Ennis Rakestraw Jr.",
+     "name": "Isiah Pacheco",
      "team": "DET",
-     "pos": "CB",
+     "pos": "RB",
+     "status": "Questionable"
+    },
+    {
+     "name": "Devin Cochran",
+     "team": "DET",
+     "pos": "OT",
      "status": "Questionable"
     },
     {
@@ -9742,40 +6996,28 @@
      "status": "Questionable"
     },
     {
-     "name": "Blake Miller",
-     "team": "DET",
-     "pos": "OT",
-     "status": "Out"
-    },
-    {
-     "name": "Paulson Adebo",
-     "team": "NYG",
-     "pos": "CB",
-     "status": "Questionable"
-    },
-    {
-     "name": "Francis Mauigoa",
-     "team": "NYG",
-     "pos": "OT",
-     "status": "Questionable"
-    },
-    {
      "name": "Darnell Mooney",
      "team": "NYG",
      "pos": "WR",
      "status": "Questionable"
     },
     {
-     "name": "Jon Runyan",
+     "name": "Kayvon Thibodeaux",
      "team": "NYG",
-     "pos": "G",
+     "pos": "LB",
      "status": "Questionable"
     },
     {
-     "name": "Jahmyr Gibbs",
-     "team": "DET",
-     "pos": "RB",
-     "status": "Out"
+     "name": "Chris Manhertz",
+     "team": "NYG",
+     "pos": "TE",
+     "status": "Questionable"
+    },
+    {
+     "name": "Paulson Adebo",
+     "team": "NYG",
+     "pos": "CB",
+     "status": "Questionable"
     }
    ]
   }

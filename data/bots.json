@@ -1,82 +1,29 @@
 {
- "asOf": "2026-12-23T17:21-06:00",
+ "asOf": "2026-12-26T13:41-06:00",
  "bankroll": 500,
  "stake": 10,
  "perCategory": 5,
  "standings": [
   {
-   "bot": "Michaela",
-   "idea": "Bets where the numbers disagree with the price: the better-rated team under 75%, player history above the price, or a total the averages say goes over.",
-   "cash": 127.99,
-   "open": 40,
-   "atRisk": 400,
-   "won": 66,
-   "lost": 29,
-   "profit": 27.99,
-   "roi": 0.02946315789473685,
-   "byCategory": {
-    "nfl_winner": {
-     "won": 11,
-     "lost": 4,
-     "profit": 14.91
-    },
-    "nfl_props": {
-     "won": 4,
-     "lost": 10,
-     "profit": -17.89
-    },
-    "cfb_winner": {
-     "won": 7,
-     "lost": 5,
-     "profit": -12.03
-    },
-    "cfb_extras": {
-     "won": 14,
-     "lost": 0,
-     "profit": 12.82
-    },
-    "nba_winner": {
-     "won": 6,
-     "lost": 4,
-     "profit": 5.09
-    },
-    "nba_props": {
-     "won": 10,
-     "lost": 0,
-     "profit": 4.5
-    },
-    "cbb_winner": {
-     "won": 6,
-     "lost": 4,
-     "profit": 36.45
-    },
-    "cbb_extras": {
-     "won": 8,
-     "lost": 2,
-     "profit": -15.86
-    }
-   }
-  },
-  {
    "bot": "Arrington",
    "idea": "Takes whatever is most likely to win. Safe, small payouts.",
-   "cash": 112.09,
-   "open": 40,
-   "atRisk": 400,
-   "won": 89,
-   "lost": 9,
-   "profit": 12.09,
-   "roi": 0.012336734693877556,
+   "cash": 356.8,
+   "open": 16,
+   "atRisk": 160,
+   "won": 111,
+   "lost": 11,
+   "profit": 16.8,
+   "roi": 0.013770491803278695,
    "byCategory": {
     "nfl_winner": {
-     "won": 12,
+     "won": 13,
      "lost": 3,
-     "profit": -8.94
+     "profit": -6.15
     },
     "nfl_props": {
-     "won": 14,
+     "won": 17,
      "lost": 1,
-     "profit": -4.12
+     "profit": -2.22
     },
     "cfb_winner": {
      "won": 13,
@@ -84,105 +31,105 @@
      "profit": 7.92
     },
     "cfb_extras": {
-     "won": 14,
+     "won": 15,
      "lost": 0,
-     "profit": 12.09
+     "profit": 12.68
     },
     "nba_winner": {
-     "won": 7,
-     "lost": 3,
-     "profit": 1.92
+     "won": 11,
+     "lost": 4,
+     "profit": 1.02
     },
     "nba_props": {
-     "won": 10,
+     "won": 15,
      "lost": 0,
-     "profit": 4.3
+     "profit": 6.25
     },
     "cbb_winner": {
-     "won": 10,
-     "lost": 0,
-     "profit": 5.01
+     "won": 14,
+     "lost": 1,
+     "profit": 1.43
     },
     "cbb_extras": {
-     "won": 9,
+     "won": 13,
      "lost": 1,
-     "profit": -6.09
+     "profit": -4.13
     }
    }
   },
   {
-   "bot": "Coach",
-   "idea": "NFL only: the team whose coach has the better career record, when that makes the price worth it. A lead from the stat hunt, not proven.",
-   "cash": 430.48,
-   "open": 5,
-   "atRisk": 50,
-   "won": 4,
-   "lost": 6,
-   "profit": -19.52,
-   "roi": -0.19519999999999998,
+   "bot": "Michaela",
+   "idea": "Bets where the numbers disagree with the price: the better-rated team under 75%, player history above the price, or a total the averages say goes over.",
+   "cash": 332.97,
+   "open": 18,
+   "atRisk": 180,
+   "won": 82,
+   "lost": 36,
+   "profit": 12.97,
+   "roi": 0.010991525423728825,
    "byCategory": {
     "nfl_winner": {
-     "won": 4,
-     "lost": 6,
-     "profit": -19.52
+     "won": 12,
+     "lost": 4,
+     "profit": 20.66
     },
     "nfl_props": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
+     "won": 5,
+     "lost": 11,
+     "profit": -3.89
     },
     "cfb_winner": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
+     "won": 7,
+     "lost": 7,
+     "profit": -32.03
     },
     "cfb_extras": {
-     "won": 0,
+     "won": 15,
      "lost": 0,
-     "profit": 0
+     "profit": 13.41
     },
     "nba_winner": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
+     "won": 9,
+     "lost": 6,
+     "profit": 0.52
     },
     "nba_props": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
+     "won": 14,
+     "lost": 1,
+     "profit": -3.94
     },
     "cbb_winner": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
+     "won": 8,
+     "lost": 5,
+     "profit": 32.14
     },
     "cbb_extras": {
-     "won": 0,
-     "lost": 0,
-     "profit": 0
+     "won": 12,
+     "lost": 2,
+     "profit": -13.9
     }
    }
   },
   {
    "bot": "Marcus",
    "idea": "Favorites at 60-70% (about -150 to -240); props priced 80-90 cents.",
-   "cash": 192.42,
-   "open": 28,
-   "atRisk": 280,
-   "won": 51,
-   "lost": 19,
-   "profit": -27.58,
-   "roi": -0.03939999999999998,
+   "cash": 288.77,
+   "open": 19,
+   "atRisk": 190,
+   "won": 58,
+   "lost": 21,
+   "profit": -21.23,
+   "roi": -0.02687341772151897,
    "byCategory": {
     "nfl_winner": {
-     "won": 6,
+     "won": 8,
      "lost": 7,
-     "profit": -42.22
+     "profit": -31.44
     },
     "nfl_props": {
-     "won": 11,
+     "won": 12,
      "lost": 4,
-     "profit": -21.96
+     "profit": -20.32
     },
     "cfb_winner": {
      "won": 6,
@@ -190,14 +137,14 @@
      "profit": 8.12
     },
     "cfb_extras": {
-     "won": 8,
+     "won": 9,
      "lost": 1,
-     "profit": 3.42
+     "profit": 4.45
     },
     "nba_winner": {
-     "won": 4,
-     "lost": 1,
-     "profit": 9.63
+     "won": 7,
+     "lost": 3,
+     "profit": 2.53
     },
     "nba_props": {
      "won": 0,
@@ -217,68 +164,68 @@
    }
   },
   {
-   "bot": "Kamari",
-   "idea": "Picks at random. The control: a bot has to beat this before its idea means anything.",
-   "cash": 5.36,
-   "open": 43,
-   "atRisk": 430,
-   "won": 57,
-   "lost": 36,
-   "profit": -64.64,
-   "roi": -0.06950537634408602,
+   "bot": "Coach",
+   "idea": "NFL only: the team whose coach has the better career record, when that makes the price worth it. A lead from the stat hunt, not proven.",
+   "cash": 430.48,
+   "open": 4,
+   "atRisk": 40,
+   "won": 4,
+   "lost": 7,
+   "profit": -29.52,
+   "roi": -0.26836363636363636,
    "byCategory": {
     "nfl_winner": {
      "won": 4,
-     "lost": 10,
-     "profit": -74.69
+     "lost": 7,
+     "profit": -29.52
     },
     "nfl_props": {
-     "won": 7,
-     "lost": 7,
-     "profit": 37.3
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     },
     "cfb_winner": {
-     "won": 5,
-     "lost": 6,
-     "profit": -38.6
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     },
     "cfb_extras": {
-     "won": 14,
+     "won": 0,
      "lost": 0,
-     "profit": 13.64
+     "profit": 0
     },
     "nba_winner": {
-     "won": 4,
-     "lost": 6,
-     "profit": -20.03
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     },
     "nba_props": {
-     "won": 10,
+     "won": 0,
      "lost": 0,
-     "profit": 4.9
+     "profit": 0
     },
     "cbb_winner": {
-     "won": 6,
-     "lost": 4,
-     "profit": 37.03
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     },
     "cbb_extras": {
-     "won": 7,
-     "lost": 3,
-     "profit": -24.19
+     "won": 0,
+     "lost": 0,
+     "profit": 0
     }
    }
   },
   {
    "bot": "Kelton",
    "idea": "Underdogs with a real chance, best if they rate better on paper; props near 60 cents.",
-   "cash": 162.48,
-   "open": 26,
-   "atRisk": 260,
-   "won": 26,
-   "lost": 36,
-   "profit": -77.52,
-   "roi": -0.12503225806451612,
+   "cash": 302.31,
+   "open": 15,
+   "atRisk": 150,
+   "won": 33,
+   "lost": 40,
+   "profit": -47.69,
+   "roi": -0.06532876712328765,
    "byCategory": {
     "nfl_winner": {
      "won": 6,
@@ -286,9 +233,9 @@
      "profit": -4.1
     },
     "nfl_props": {
-     "won": 8,
+     "won": 11,
      "lost": 7,
-     "profit": -20.32
+     "profit": -1.69
     },
     "cfb_winner": {
      "won": 3,
@@ -301,9 +248,9 @@
      "profit": 0
     },
     "nba_winner": {
-     "won": 4,
-     "lost": 6,
-     "profit": -9.9
+     "won": 7,
+     "lost": 8,
+     "profit": 8.5
     },
     "nba_props": {
      "won": 0,
@@ -311,14 +258,67 @@
      "profit": 0
     },
     "cbb_winner": {
-     "won": 5,
-     "lost": 5,
-     "profit": 8.8
+     "won": 6,
+     "lost": 7,
+     "profit": 1.6
     },
     "cbb_extras": {
      "won": 0,
      "lost": 0,
      "profit": 0
+    }
+   }
+  },
+  {
+   "bot": "Kamari",
+   "idea": "Picks at random. The control: a bot has to beat this before its idea means anything.",
+   "cash": 202.55,
+   "open": 17,
+   "atRisk": 170,
+   "won": 72,
+   "lost": 47,
+   "profit": -127.45,
+   "roi": -0.10710084033613446,
+   "byCategory": {
+    "nfl_winner": {
+     "won": 5,
+     "lost": 11,
+     "profit": -78.94
+    },
+    "nfl_props": {
+     "won": 8,
+     "lost": 9,
+     "profit": 35.41
+    },
+    "cfb_winner": {
+     "won": 5,
+     "lost": 7,
+     "profit": -48.6
+    },
+    "cfb_extras": {
+     "won": 15,
+     "lost": 0,
+     "profit": 14.23
+    },
+    "nba_winner": {
+     "won": 6,
+     "lost": 9,
+     "profit": -34.1
+    },
+    "nba_props": {
+     "won": 14,
+     "lost": 1,
+     "profit": -3.34
+    },
+    "cbb_winner": {
+     "won": 8,
+     "lost": 7,
+     "profit": 10.12
+    },
+    "cbb_extras": {
+     "won": 11,
+     "lost": 3,
+     "profit": -22.23
     }
    }
   }
@@ -426,8 +426,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 15.75,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.75
   },
   {
    "cat": "nfl_props",
@@ -506,8 +506,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 47.35,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -526,8 +526,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 34.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 34.0
   },
   {
    "cat": "nba_winner",
@@ -547,8 +547,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 15.75,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -568,8 +568,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 13.7,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 13.7
   },
   {
    "cat": "nba_winner",
@@ -589,8 +589,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 17.14,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 17.14
   },
   {
    "cat": "nba_winner",
@@ -610,8 +610,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 14.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.59
   },
   {
    "cat": "nba_winner",
@@ -631,8 +631,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 14.13,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_props",
@@ -650,8 +650,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_props",
@@ -669,8 +669,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -688,8 +688,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -707,8 +707,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -726,8 +726,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "cfb_winner",
@@ -831,8 +831,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 18.47,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cfb_extras",
@@ -926,6 +926,27 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.59,
+   "status": "won",
+   "payout": 10.59
+  },
+  {
+   "cat": "cbb_winner",
+   "key": "cbb_winner:401918093",
+   "game": "SYR @ FSU",
+   "date": "2026-12-29T23:00Z",
+   "label": "SYR to win (SYR @ FSU)",
+   "kind": "ml",
+   "sport": "cbb",
+   "gid": "401918093",
+   "team": "SYR",
+   "price": -106,
+   "chance": 0.4923674110258199,
+   "ratingEdge": 49,
+   "bot": "Michaela",
+   "round": "2026-12-21",
+   "placed": "2026-12-26T19:41:35.091241+00:00",
+   "stake": 10,
+   "toWin": 19.43,
    "status": "open",
    "payout": null
   },
@@ -947,8 +968,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.87,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.87
   },
   {
    "cat": "cbb_winner",
@@ -968,8 +989,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.82,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.82
   },
   {
    "cat": "cbb_winner",
@@ -989,8 +1010,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 16.45,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_extras",
@@ -1008,8 +1029,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cbb_extras",
@@ -1027,8 +1048,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "cbb_extras",
@@ -1046,8 +1067,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cbb_extras",
@@ -1065,8 +1086,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nfl_winner",
@@ -1149,8 +1170,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 15.1,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.1
   },
   {
    "cat": "nfl_winner",
@@ -1170,8 +1191,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 15.68,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.68
   },
   {
    "cat": "nfl_props",
@@ -1270,8 +1291,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 11.64,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.64
   },
   {
    "cat": "nba_winner",
@@ -1291,8 +1312,8 @@
    "placed": "2026-12-23T23:20:30.617649+00:00",
    "stake": 10,
    "toWin": 14.33,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.33
   },
   {
    "cat": "nba_winner",
@@ -1312,8 +1333,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 15.75,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -1333,8 +1354,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 13.98,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 13.98
   },
   {
    "cat": "nba_winner",
@@ -1354,8 +1375,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 14.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 14.59
   },
   {
    "cat": "nba_winner",
@@ -1375,8 +1396,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 14.13,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cfb_winner",
@@ -1575,8 +1596,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 11.03,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.03
   },
   {
    "cat": "nfl_winner",
@@ -1740,8 +1761,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 16.21,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.21
   },
   {
    "cat": "nfl_props",
@@ -1760,8 +1781,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 16.21,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.21
   },
   {
    "cat": "nfl_props",
@@ -1780,8 +1801,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 16.21,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 16.21
   },
   {
    "cat": "nba_winner",
@@ -1801,8 +1822,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 23.9,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 23.9
   },
   {
    "cat": "nba_winner",
@@ -1822,8 +1843,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 20.5,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 20.5
   },
   {
    "cat": "nba_winner",
@@ -1843,8 +1864,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 21.8,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -1864,8 +1885,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 21.2,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -1885,8 +1906,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 24.0,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 24.0
   },
   {
    "cat": "cfb_winner",
@@ -2011,8 +2032,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 37.8,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -2032,8 +2053,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 22.8,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 22.8
   },
   {
    "cat": "cbb_winner",
@@ -2053,8 +2074,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 38.3,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -2137,8 +2158,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 15.75,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 15.75
   },
   {
    "cat": "nfl_winner",
@@ -2158,8 +2179,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 24.8,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -2218,8 +2239,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 28.11,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 28.11
   },
   {
    "cat": "nfl_props",
@@ -2238,8 +2259,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 23.99,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_props",
@@ -2258,8 +2279,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 17.03,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -2279,8 +2300,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 23.9,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 23.9
   },
   {
    "cat": "nba_winner",
@@ -2300,8 +2321,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 49.3,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -2321,8 +2342,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.03,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.03
   },
   {
    "cat": "nba_winner",
@@ -2342,8 +2363,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.9,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -2363,8 +2384,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 16.02,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_props",
@@ -2382,8 +2403,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -2401,8 +2422,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_props",
@@ -2420,8 +2441,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "nba_props",
@@ -2439,8 +2460,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -2458,8 +2479,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cfb_winner",
@@ -2563,8 +2584,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 22.4,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cfb_extras",
@@ -2658,8 +2679,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "cbb_winner",
@@ -2679,8 +2700,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.22,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.22
   },
   {
    "cat": "cbb_winner",
@@ -2700,8 +2721,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.87,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.87
   },
   {
    "cat": "cbb_winner",
@@ -2721,8 +2742,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 128.0,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -2742,8 +2763,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 38.3,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_winner",
@@ -2763,8 +2784,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 16.45,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_extras",
@@ -2782,8 +2803,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cbb_extras",
@@ -2801,8 +2822,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "cbb_extras",
@@ -2820,8 +2841,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cbb_extras",
@@ -2839,8 +2860,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nfl_winner",
@@ -2944,8 +2965,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 24.6,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nfl_winner",
@@ -3049,8 +3070,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.79,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.79
   },
   {
    "cat": "nfl_props",
@@ -3109,8 +3130,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.92,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.92
   },
   {
    "cat": "nfl_props",
@@ -3129,8 +3150,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nfl_props",
@@ -3149,8 +3170,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nba_winner",
@@ -3170,8 +3191,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 11.93,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 11.93
   },
   {
    "cat": "nba_winner",
@@ -3191,8 +3212,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.03,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.03
   },
   {
    "cat": "nba_winner",
@@ -3212,8 +3233,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.16,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.16
   },
   {
    "cat": "nba_winner",
@@ -3233,8 +3254,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.9,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "nba_winner",
@@ -3254,8 +3275,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.98,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.98
   },
   {
    "cat": "nba_props",
@@ -3273,8 +3294,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -3292,8 +3313,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -3311,8 +3332,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -3330,8 +3351,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "nba_props",
@@ -3349,8 +3370,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "cfb_winner",
@@ -3549,8 +3570,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "cbb_winner",
@@ -3570,8 +3591,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.22,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.22
   },
   {
    "cat": "cbb_winner",
@@ -3591,8 +3612,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.87,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.87
   },
   {
    "cat": "cbb_winner",
@@ -3612,8 +3633,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.51,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.51
   },
   {
    "cat": "cbb_winner",
@@ -3633,8 +3654,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 12.82,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 12.82
   },
   {
    "cat": "cbb_winner",
@@ -3654,8 +3675,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 16.45,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cbb_extras",
@@ -3673,8 +3694,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.39,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.39
   },
   {
    "cat": "cbb_extras",
@@ -3692,8 +3713,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cbb_extras",
@@ -3711,8 +3732,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.49,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.49
   },
   {
    "cat": "cbb_extras",
@@ -3730,8 +3751,8 @@
    "placed": "2026-12-23T22:49:12.863466+00:00",
    "stake": 10,
    "toWin": 10.59,
-   "status": "open",
-   "payout": null
+   "status": "won",
+   "payout": 10.59
   },
   {
    "cat": "nfl_winner",
@@ -4198,8 +4219,8 @@
    "placed": "2026-12-13T00:02:05.939625+00:00",
    "stake": 10,
    "toWin": 17.69,
-   "status": "open",
-   "payout": null
+   "status": "lost",
+   "payout": 0.0
   },
   {
    "cat": "cfb_winner",
