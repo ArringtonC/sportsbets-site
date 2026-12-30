@@ -4,362 +4,6 @@
  "label": "Bowls & playoff",
  "games": [
   {
-   "id": "401874417",
-   "date": "2026-12-26T17:00Z",
-   "name": "Virginia Cavaliers at Northwestern Wildcats",
-   "venue": "Yankee Stadium",
-   "city": "Bronx, NY",
-   "broadcast": [
-    "ABC"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "77",
-    "abbr": "NU",
-    "name": "Northwestern",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/77.png",
-    "record": "7-5",
-    "rank": 99
-   },
-   "away": {
-    "id": "258",
-    "abbr": "UVA",
-    "name": "Virginia",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/258.png",
-    "record": "7-5",
-    "rank": 99
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401874418",
-   "date": "2026-12-26T19:00Z",
-   "name": "James Madison Dukes at Pittsburgh Panthers",
-   "venue": "Fenway Park",
-   "city": "Boston, MA",
-   "broadcast": [
-    "ESPN"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "221",
-    "abbr": "PITT",
-    "name": "Pitt",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/221.png",
-    "record": "6-6",
-    "rank": 99
-   },
-   "away": {
-    "id": "256",
-    "abbr": "JMU",
-    "name": "James Madison",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/256.png",
-    "record": "9-3",
-    "rank": 99
-   },
-   "spread": null,
-   "spreadDetails": null,
-   "total": null,
-   "mlHome": null,
-   "mlAway": null,
-   "provider": null
-  },
-  {
-   "id": "401874419",
-   "date": "2026-12-26T20:30Z",
-   "name": "Illinois Fighting Illini at North Carolina Tar Heels",
-   "venue": "Bank of America Stadium",
-   "city": "Charlotte, NC",
-   "broadcast": [
-    "ABC"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "153",
-    "abbr": "UNC",
-    "name": "North Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-    "record": "6-6",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "away": {
-    "id": "356",
-    "abbr": "ILL",
-    "name": "Illinois",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-    "record": "6-6",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "spread": -8.5,
-   "spreadDetails": "UNC -8.5",
-   "total": 45.5,
-   "mlHome": -325,
-   "mlAway": 260,
-   "provider": "DraftKings"
-  },
-  {
-   "id": "401874420",
-   "date": "2026-12-26T22:30Z",
-   "name": "Marshall Thundering Herd at Central Michigan Chippewas",
-   "venue": "Hancock Whitney Stadium",
-   "city": "Mobile, AL",
-   "broadcast": [
-    "ESPN"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "2117",
-    "abbr": "CMU",
-    "name": "C Michigan",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-    "record": "6-6",
-    "rank": 99,
-    "last5": "3-2"
-   },
-   "away": {
-    "id": "276",
-    "abbr": "MRSH",
-    "name": "Marshall",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-    "record": "7-5",
-    "rank": 99,
-    "last5": "3-2"
-   },
-   "spread": 6.5,
-   "spreadDetails": "MRSH -6.5",
-   "total": 42.5,
-   "mlHome": 195,
-   "mlAway": -238,
-   "provider": null
-  },
-  {
-   "id": "401874422",
-   "date": "2026-12-27T00:30Z",
-   "name": "Minnesota Golden Gophers at UCF Knights",
-   "venue": "Mountain America Stadium",
-   "city": "Tempe, AZ",
-   "broadcast": [
-    "ABC"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "2116",
-    "abbr": "UCF",
-    "name": "UCF",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-    "record": "6-6",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "away": {
-    "id": "135",
-    "abbr": "MINN",
-    "name": "Minnesota",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-    "record": "6-6",
-    "rank": 99,
-    "last5": "1-4"
-   },
-   "spread": -3.5,
-   "spreadDetails": "UCF -3.5",
-   "total": 41.5,
-   "mlHome": -185,
-   "mlAway": 154,
-   "provider": null
-  },
-  {
-   "id": "401874423",
-   "date": "2026-12-28T19:00Z",
-   "name": "Army Black Knights at Virginia Tech Hokies",
-   "venue": "Navy-Marine Corps Memorial Stadium",
-   "city": "Annapolis, MD",
-   "broadcast": [
-    "ESPN"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "259",
-    "abbr": "VT",
-    "name": "Virginia Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-    "record": "6-6",
-    "rank": 99,
-    "last5": "1-4"
-   },
-   "away": {
-    "id": "349",
-    "abbr": "ARMY",
-    "name": "Army",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-    "record": "7-5",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "spread": -1.5,
-   "spreadDetails": "VT -1.5",
-   "total": 45.5,
-   "mlHome": -125,
-   "mlAway": 105,
-   "provider": null
-  },
-  {
-   "id": "401915453",
-   "date": "2026-12-28T22:00Z",
-   "name": "Duke Blue Devils at Arizona Wildcats",
-   "venue": "Snapdragon Stadium",
-   "city": "San Diego, CA",
-   "broadcast": [
-    "CW"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "12",
-    "abbr": "ARIZ",
-    "name": "Arizona",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-    "record": "9-3",
-    "rank": 16,
-    "last5": "3-2"
-   },
-   "away": {
-    "id": "150",
-    "abbr": "DUKE",
-    "name": "Duke",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-    "record": "7-5",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "spread": -6.5,
-   "spreadDetails": "ARIZ -6.5",
-   "total": 51.5,
-   "mlHome": -230,
-   "mlAway": 190,
-   "provider": null
-  },
-  {
-   "id": "401874424",
-   "date": "2026-12-29T19:00Z",
-   "name": "East Carolina Pirates at South Carolina Gamecocks",
-   "venue": "Protective Stadium",
-   "city": "Birmingham, AL",
-   "broadcast": [
-    "ESPN"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "2579",
-    "abbr": "SC",
-    "name": "South Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-    "record": "6-6",
-    "rank": 99,
-    "last5": "2-3"
-   },
-   "away": {
-    "id": "151",
-    "abbr": "ECU",
-    "name": "East Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-    "record": "7-5",
-    "rank": 99,
-    "last5": "4-1"
-   },
-   "spread": -15.5,
-   "spreadDetails": "SC -15.5",
-   "total": 46.5,
-   "mlHome": -650,
-   "mlAway": 470,
-   "provider": null
-  },
-  {
-   "id": "401874425",
-   "date": "2026-12-29T22:30Z",
-   "name": "Oklahoma State Cowboys at Clemson Tigers",
-   "venue": "Camping World Stadium",
-   "city": "Orlando, FL",
-   "broadcast": [
-    "ESPN"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "228",
-    "abbr": "CLEM",
-    "name": "Clemson",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-    "record": "8-4",
-    "rank": 99,
-    "last5": "4-1"
-   },
-   "away": {
-    "id": "197",
-    "abbr": "OKST",
-    "name": "Oklahoma St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-    "record": "8-4",
-    "rank": 99,
-    "last5": "3-2"
-   },
-   "spread": -2.5,
-   "spreadDetails": "CLEM -2.5",
-   "total": 51.5,
-   "mlHome": -135,
-   "mlAway": 114,
-   "provider": null
-  },
-  {
-   "id": "401874426",
-   "date": "2026-12-30T02:00Z",
-   "name": "Houston Cougars at Oregon Ducks",
-   "venue": "Alamodome",
-   "city": "San Antonio, TX",
-   "broadcast": [
-    "ESPN"
-   ],
-   "neutral": true,
-   "conf": false,
-   "home": {
-    "id": "2483",
-    "abbr": "ORE",
-    "name": "Oregon",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-    "record": "8-4",
-    "rank": 17,
-    "last5": "4-1"
-   },
-   "away": {
-    "id": "248",
-    "abbr": "HOU",
-    "name": "Houston",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-    "record": "9-3",
-    "rank": 18,
-    "last5": "3-2"
-   },
-   "spread": -3.0,
-   "spreadDetails": "ORE -3",
-   "total": 57.5,
-   "mlHome": -166,
-   "mlAway": 140,
-   "provider": null
-  },
-  {
    "id": "401874427",
    "date": "2026-12-30T16:30Z",
    "name": "Louisville Cardinals at Auburn Tigers",
@@ -388,12 +32,12 @@
     "rank": 99,
     "last5": "4-1"
    },
-   "spread": -7.5,
-   "spreadDetails": "AUB -7.5",
+   "spread": -14.5,
+   "spreadDetails": "AUB -14.5",
    "total": 50.5,
-   "mlHome": -270,
-   "mlAway": 220,
-   "provider": null
+   "mlHome": -575,
+   "mlAway": 425,
+   "provider": "DraftKings"
   },
   {
    "id": "401874428",
@@ -424,11 +68,11 @@
     "rank": 99,
     "last5": "4-1"
    },
-   "spread": -3.5,
-   "spreadDetails": "UK -3.5",
-   "total": 45.5,
-   "mlHome": -162,
-   "mlAway": 136,
+   "spread": -1.5,
+   "spreadDetails": "UK -1.5",
+   "total": 42.5,
+   "mlHome": -125,
+   "mlAway": 105,
    "provider": null
   },
   {
@@ -460,11 +104,11 @@
     "rank": 7,
     "last5": "4-1"
    },
-   "spread": 1.5,
-   "spreadDetails": "MIA -1.5",
-   "total": 59.5,
-   "mlHome": 100,
-   "mlAway": -120,
+   "spread": -1.5,
+   "spreadDetails": "UTAH -1.5",
+   "total": 61.5,
+   "mlHome": -112,
+   "mlAway": -108,
    "provider": null
   },
   {
@@ -496,11 +140,11 @@
     "rank": 19,
     "last5": "3-2"
    },
-   "spread": 3.0,
-   "spreadDetails": "FLA -3",
-   "total": 46.5,
-   "mlHome": 124,
-   "mlAway": -148,
+   "spread": 2.5,
+   "spreadDetails": "FLA -2.5",
+   "total": 47.5,
+   "mlHome": 114,
+   "mlAway": -135,
    "provider": null
   },
   {
@@ -532,11 +176,11 @@
     "rank": 99,
     "last5": "1-4"
    },
-   "spread": -6.0,
-   "spreadDetails": "UCLA -6",
+   "spread": -7.5,
+   "spreadDetails": "UCLA -7.5",
    "total": 49.5,
-   "mlHome": -218,
-   "mlAway": 180,
+   "mlHome": -298,
+   "mlAway": 240,
    "provider": null
   },
   {
@@ -568,11 +212,11 @@
     "rank": 12,
     "last5": "3-2"
    },
-   "spread": 1.5,
-   "spreadDetails": "USC -1.5",
-   "total": 63.5,
-   "mlHome": 102,
-   "mlAway": -122,
+   "spread": -3.5,
+   "spreadDetails": "MISS -3.5",
+   "total": 67.5,
+   "mlHome": -175,
+   "mlAway": 145,
    "provider": null
   },
   {
@@ -607,8 +251,8 @@
    "spread": -3.0,
    "spreadDetails": "MIZ -3",
    "total": 42.5,
-   "mlHome": -155,
-   "mlAway": 130,
+   "mlHome": -148,
+   "mlAway": 124,
    "provider": null
   },
   {
@@ -643,8 +287,8 @@
    "spread": -10.0,
    "spreadDetails": "ND -10",
    "total": 43.5,
-   "mlHome": -380,
-   "mlAway": 300,
+   "mlHome": -395,
+   "mlAway": 310,
    "provider": null
   },
   {
@@ -713,11 +357,11 @@
     "rank": 5,
     "last5": "4-1"
    },
-   "spread": 3.0,
-   "spreadDetails": "TEX -3",
-   "total": 50.5,
-   "mlHome": 140,
-   "mlAway": -166,
+   "spread": 3.5,
+   "spreadDetails": "TEX -3.5",
+   "total": 43.5,
+   "mlHome": 145,
+   "mlAway": -175,
    "provider": null
   },
   {
@@ -749,11 +393,11 @@
     "rank": 14,
     "last5": "4-1"
    },
-   "spread": 3.0,
-   "spreadDetails": "OU -3",
-   "total": 37.5,
-   "mlHome": 130,
-   "mlAway": -155,
+   "spread": 2.5,
+   "spreadDetails": "OU -2.5",
+   "total": 38.5,
+   "mlHome": 120,
+   "mlAway": -142,
    "provider": null
   },
   {
@@ -785,11 +429,11 @@
     "rank": 99,
     "last5": "3-2"
    },
-   "spread": 8.5,
-   "spreadDetails": "MEM -8.5",
+   "spread": 10.5,
+   "spreadDetails": "MEM -10.5",
    "total": 55.5,
-   "mlHome": 260,
-   "mlAway": -325,
+   "mlHome": 310,
+   "mlAway": -395,
    "provider": null
   },
   {
@@ -857,8 +501,8 @@
     "rank": 99,
     "last5": "3-2"
    },
-   "spread": -7.0,
-   "spreadDetails": "LSU -7",
+   "spread": -6.5,
+   "spreadDetails": "LSU -6.5",
    "total": 52.5,
    "mlHome": -278,
    "mlAway": 225,
@@ -971,448 +615,20 @@
  ],
  "matchups": [
   {
-   "gid": "401874419",
-   "game": "ILL @ UNC",
-   "date": "2026-12-26T20:30Z",
-   "spread": "UNC -8.5",
-   "total": 45.5,
-   "home": {
-    "abbr": "UNC",
-    "name": "North Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/153.png",
-    "record": "6-6",
-    "ml": -325,
-    "fair": 0.7335423197492164,
-    "off": 33,
-    "def": 38,
-    "ptsFor": 26.417,
-    "ptsAgainst": 22.333
-   },
-   "away": {
-    "abbr": "ILL",
-    "name": "Illinois",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/356.png",
-    "record": "6-6",
-    "ml": 260,
-    "fair": 0.26645768025078376,
-    "off": 34,
-    "def": 18,
-    "ptsFor": 25.333,
-    "ptsAgainst": 24.5
-   },
-   "winner": "UNC",
-   "winChance": 0.7335423197492164,
-   "pick": {
-    "abbr": "UNC",
-    "ml": -325,
-    "fair": 0.7335423197492164
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Over 27.5 points",
-     "yes_ask": 0.92,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC26ILLUNC-28",
-     "game": "KXNCAAFTOTAL-26DEC26ILLUNC",
-     "kickoff": "2026-12-26T20:30Z",
-     "espn_teams": [
-      "153",
-      "356"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": -8.5,
-    "homeOdds": -108.0,
-    "awayOdds": -112.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 1.6
-  },
-  {
-   "gid": "401874420",
-   "game": "MRSH @ CMU",
-   "date": "2026-12-26T22:30Z",
-   "spread": "MRSH -6.5",
-   "total": 42.5,
-   "home": {
-    "abbr": "CMU",
-    "name": "C Michigan",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2117.png",
-    "record": "6-6",
-    "ml": 195,
-    "fair": 0.3249687530045188,
-    "off": 25,
-    "def": 49,
-    "ptsFor": 20.333,
-    "ptsAgainst": 22.583
-   },
-   "away": {
-    "abbr": "MRSH",
-    "name": "Marshall",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/276.png",
-    "record": "7-5",
-    "ml": -238,
-    "fair": 0.6750312469954812,
-    "off": 35,
-    "def": 10,
-    "ptsFor": 22.667,
-    "ptsAgainst": 29.25
-   },
-   "winner": "MRSH",
-   "winChance": 0.6750312469954812,
-   "pick": {
-    "abbr": "MRSH",
-    "ml": -238,
-    "fair": 0.6750312469954812
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Over 27.5 points",
-     "yes_ask": 0.88,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC26MRSHCMU-28",
-     "game": "KXNCAAFTOTAL-26DEC26MRSHCMU",
-     "kickoff": "2026-12-26T22:30Z",
-     "espn_teams": [
-      "2117",
-      "276"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": 6.5,
-    "homeOdds": -102.0,
-    "awayOdds": -118.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 2.2
-  },
-  {
-   "gid": "401874422",
-   "game": "MINN @ UCF",
-   "date": "2026-12-27T00:30Z",
-   "spread": "UCF -3.5",
-   "total": 41.5,
-   "home": {
-    "abbr": "UCF",
-    "name": "UCF",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2116.png",
-    "record": "6-6",
-    "ml": -185,
-    "fair": 0.6224665518611737,
-    "off": 33,
-    "def": 22,
-    "ptsFor": 30.0,
-    "ptsAgainst": 27.0
-   },
-   "away": {
-    "abbr": "MINN",
-    "name": "Minnesota",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/135.png",
-    "record": "6-6",
-    "ml": 154,
-    "fair": 0.3775334481388264,
-    "off": 5,
-    "def": 38,
-    "ptsFor": 21.75,
-    "ptsAgainst": 23.75
-   },
-   "winner": "UCF",
-   "winChance": 0.6224665518611737,
-   "pick": {
-    "abbr": "UCF",
-    "ml": -185,
-    "fair": 0.6224665518611737
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Over 21.5 points",
-     "yes_ask": 0.95,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC26MINNUCF-22",
-     "game": "KXNCAAFTOTAL-26DEC26MINNUCF",
-     "kickoff": "2026-12-27T00:30Z",
-     "espn_teams": [
-      "2116",
-      "135"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": -3.5,
-    "homeOdds": -112.0,
-    "awayOdds": -108.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 2.5
-  },
-  {
-   "gid": "401874423",
-   "game": "ARMY @ VT",
-   "date": "2026-12-28T19:00Z",
-   "spread": "VT -1.5",
-   "total": 45.5,
-   "home": {
-    "abbr": "VT",
-    "name": "Virginia Tech",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/259.png",
-    "record": "6-6",
-    "ml": -125,
-    "fair": 0.5324675324675325,
-    "off": 40,
-    "def": 35,
-    "ptsFor": 30.25,
-    "ptsAgainst": 26.667
-   },
-   "away": {
-    "abbr": "ARMY",
-    "name": "Army",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/349.png",
-    "record": "7-5",
-    "ml": 105,
-    "fair": 0.4675324675324675,
-    "off": 47,
-    "def": 19,
-    "ptsFor": 29.833,
-    "ptsAgainst": 23.25
-   },
-   "winner": "VT",
-   "winChance": 0.5324675324675325,
-   "pick": {
-    "abbr": "VT",
-    "ml": -125,
-    "fair": 0.5324675324675325
-   },
-   "props": [],
-   "kalshi": [],
-   "spreadBet": {
-    "home": -1.5,
-    "homeOdds": -115.0,
-    "awayOdds": -105.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": -1.5
-  },
-  {
-   "gid": "401915453",
-   "game": "DUKE @ ARIZ",
-   "date": "2026-12-28T22:00Z",
-   "spread": "ARIZ -6.5",
-   "total": 51.5,
-   "home": {
-    "abbr": "ARIZ",
-    "name": "Arizona",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/12.png",
-    "record": "9-3",
-    "ml": -230,
-    "fair": 0.6690070210631895,
-    "off": 59,
-    "def": 47,
-    "ptsFor": 35.333,
-    "ptsAgainst": 22.333
-   },
-   "away": {
-    "abbr": "DUKE",
-    "name": "Duke",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/150.png",
-    "record": "7-5",
-    "ml": 190,
-    "fair": 0.33099297893681046,
-    "off": 41,
-    "def": 57,
-    "ptsFor": 28.25,
-    "ptsAgainst": 17.0
-   },
-   "winner": "ARIZ",
-   "winChance": 0.6690070210631895,
-   "pick": {
-    "abbr": "ARIZ",
-    "ml": -230,
-    "fair": 0.6690070210631895
-   },
-   "props": [],
-   "kalshi": [
-    {
-     "title": "Over 31.5 points",
-     "yes_ask": 0.94,
-     "kind": "total",
-     "ticker": "KXNCAAFTOTAL-26DEC28DUKEARIZ-32",
-     "game": "KXNCAAFTOTAL-26DEC28DUKEARIZ",
-     "kickoff": "2026-12-28T22:00Z",
-     "espn_teams": [
-      "12",
-      "150"
-     ]
-    }
-   ],
-   "spreadBet": {
-    "home": -6.5,
-    "homeOdds": -110.0,
-    "awayOdds": -110.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 0.9
-  },
-  {
-   "gid": "401874424",
-   "game": "ECU @ SC",
-   "date": "2026-12-29T19:00Z",
-   "spread": "SC -15.5",
-   "total": 46.5,
-   "home": {
-    "abbr": "SC",
-    "name": "South Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2579.png",
-    "record": "6-6",
-    "ml": -650,
-    "fair": 0.8316498316498315,
-    "off": 55,
-    "def": 32,
-    "ptsFor": 28.417,
-    "ptsAgainst": 25.0
-   },
-   "away": {
-    "abbr": "ECU",
-    "name": "East Carolina",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/151.png",
-    "record": "7-5",
-    "ml": 470,
-    "fair": 0.16835016835016833,
-    "off": 17,
-    "def": 63,
-    "ptsFor": 21.25,
-    "ptsAgainst": 22.833
-   },
-   "winner": "SC",
-   "winChance": 0.8316498316498315,
-   "pick": {
-    "abbr": "SC",
-    "ml": -650,
-    "fair": 0.8316498316498315
-   },
-   "props": [],
-   "kalshi": [],
-   "spreadBet": {
-    "home": -15.5,
-    "homeOdds": -108.0,
-    "awayOdds": -112.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 2.5
-  },
-  {
-   "gid": "401874425",
-   "game": "OKST @ CLEM",
-   "date": "2026-12-29T22:30Z",
-   "spread": "CLEM -2.5",
-   "total": 51.5,
-   "home": {
-    "abbr": "CLEM",
-    "name": "Clemson",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/228.png",
-    "record": "8-4",
-    "ml": -135,
-    "fair": 0.551441114716549,
-    "off": 12,
-    "def": 57,
-    "ptsFor": 20.917,
-    "ptsAgainst": 19.417
-   },
-   "away": {
-    "abbr": "OKST",
-    "name": "Oklahoma St",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/197.png",
-    "record": "8-4",
-    "ml": 114,
-    "fair": 0.448558885283451,
-    "off": 90,
-    "def": 21,
-    "ptsFor": 41.75,
-    "ptsAgainst": 30.917
-   },
-   "winner": "CLEM",
-   "winChance": 0.551441114716549,
-   "pick": {
-    "abbr": "CLEM",
-    "ml": -135,
-    "fair": 0.551441114716549
-   },
-   "props": [],
-   "kalshi": [],
-   "spreadBet": {
-    "home": -2.5,
-    "homeOdds": -108.0,
-    "awayOdds": -112.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": -4.7
-  },
-  {
-   "gid": "401874426",
-   "game": "HOU @ ORE",
-   "date": "2026-12-30T02:00Z",
-   "spread": "ORE -3",
-   "total": 57.5,
-   "home": {
-    "abbr": "ORE",
-    "name": "Oregon",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2483.png",
-    "record": "8-4",
-    "ml": -166,
-    "fair": 0.5996387718242023,
-    "off": 54,
-    "def": 60,
-    "ptsFor": 34.167,
-    "ptsAgainst": 20.5
-   },
-   "away": {
-    "abbr": "HOU",
-    "name": "Houston",
-    "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/248.png",
-    "record": "9-3",
-    "ml": 140,
-    "fair": 0.4003612281757977,
-    "off": 83,
-    "def": 18,
-    "ptsFor": 34.583,
-    "ptsAgainst": 24.333
-   },
-   "winner": "ORE",
-   "winChance": 0.5996387718242023,
-   "pick": {
-    "abbr": "ORE",
-    "ml": -166,
-    "fair": 0.5996387718242023
-   },
-   "props": [],
-   "kalshi": [],
-   "spreadBet": {
-    "home": -3.0,
-    "homeOdds": -118.0,
-    "awayOdds": -102.0,
-    "book": "DraftKings"
-   },
-   "ourMargin": 1.7
-  },
-  {
    "gid": "401874427",
    "game": "LOU @ AUB",
    "date": "2026-12-30T16:30Z",
-   "spread": "AUB -7.5",
+   "spread": "AUB -14.5",
    "total": 50.5,
    "home": {
     "abbr": "AUB",
     "name": "Auburn",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2.png",
     "record": "8-4",
-    "ml": -270,
-    "fair": 0.7001620745542949,
-    "off": 42,
-    "def": 42,
+    "ml": -575,
+    "fair": 0.817258883248731,
+    "off": 35,
+    "def": 35,
     "ptsFor": 29.083,
     "ptsAgainst": 23.833
    },
@@ -1421,26 +637,51 @@
     "name": "Louisville",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/97.png",
     "record": "8-4",
-    "ml": 220,
-    "fair": 0.299837925445705,
-    "off": 81,
-    "def": 50,
+    "ml": 425,
+    "fair": 0.18274111675126903,
+    "off": 79,
+    "def": 41,
     "ptsFor": 37.167,
     "ptsAgainst": 23.417
    },
    "winner": "AUB",
-   "winChance": 0.7001620745542949,
+   "winChance": 0.817258883248731,
    "pick": {
     "abbr": "AUB",
-    "ml": -270,
-    "fair": 0.7001620745542949
+    "ml": -575,
+    "fair": 0.817258883248731
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 30.5 points",
+     "yes_ask": 0.94,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-26DEC30LOUAUB-31",
+     "game": "KXNCAAFTOTAL-26DEC30LOUAUB",
+     "kickoff": "2026-12-30T16:30Z",
+     "espn_teams": [
+      "2",
+      "97"
+     ]
+    },
+    {
+     "title": "Auburn wins by over 1.5 points",
+     "yes_ask": 0.84,
+     "kind": "spread",
+     "ticker": "KXNCAAFSPREAD-26DEC30LOUAUB-AUB2",
+     "game": "KXNCAAFSPREAD-26DEC30LOUAUB",
+     "kickoff": "2026-12-30T16:30Z",
+     "espn_teams": [
+      "2",
+      "97"
+     ]
+    }
+   ],
    "spreadBet": {
-    "home": -7.5,
-    "homeOdds": -105.0,
-    "awayOdds": -115.0,
+    "home": -14.5,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
     "book": "DraftKings"
    },
    "ourMargin": -4.2
@@ -1449,17 +690,17 @@
    "gid": "401874428",
    "game": "PSU @ UK",
    "date": "2026-12-30T20:00Z",
-   "spread": "UK -3.5",
-   "total": 45.5,
+   "spread": "UK -1.5",
+   "total": 42.5,
    "home": {
     "abbr": "UK",
     "name": "Kentucky",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/96.png",
     "record": "8-4",
-    "ml": -162,
-    "fair": 0.593369754159424,
-    "off": 30,
-    "def": 39,
+    "ml": -125,
+    "fair": 0.5324675324675325,
+    "off": 22,
+    "def": 31,
     "ptsFor": 26.75,
     "ptsAgainst": 25.167
    },
@@ -1468,26 +709,39 @@
     "name": "Penn State",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/213.png",
     "record": "7-5",
-    "ml": 136,
-    "fair": 0.4066302458405761,
-    "off": 49,
-    "def": 58,
+    "ml": 105,
+    "fair": 0.4675324675324675,
+    "off": 43,
+    "def": 50,
     "ptsFor": 29.417,
     "ptsAgainst": 19.917
    },
    "winner": "UK",
-   "winChance": 0.593369754159424,
+   "winChance": 0.5324675324675325,
    "pick": {
     "abbr": "UK",
-    "ml": -162,
-    "fair": 0.593369754159424
+    "ml": -125,
+    "fair": 0.5324675324675325
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 25.5 points",
+     "yes_ask": 0.92,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-26DEC30PSUUK-26",
+     "game": "KXNCAAFTOTAL-26DEC30PSUUK",
+     "kickoff": "2026-12-30T20:00Z",
+     "espn_teams": [
+      "96",
+      "213"
+     ]
+    }
+   ],
    "spreadBet": {
-    "home": -3.5,
-    "homeOdds": -102.0,
-    "awayOdds": -118.0,
+    "home": -1.5,
+    "homeOdds": -115.0,
+    "awayOdds": -105.0,
     "book": "DraftKings"
    },
    "ourMargin": -4.0
@@ -1496,17 +750,17 @@
    "gid": "401874299",
    "game": "MIA @ UTAH",
    "date": "2026-12-31T00:30Z",
-   "spread": "MIA -1.5",
-   "total": 59.5,
+   "spread": "UTAH -1.5",
+   "total": 61.5,
    "home": {
     "abbr": "UTAH",
     "name": "Utah",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/254.png",
     "record": "13-0",
-    "ml": 100,
-    "fair": 0.4782608695652174,
-    "off": 85,
-    "def": 57,
+    "ml": -112,
+    "fair": 0.5043297540699688,
+    "off": 84,
+    "def": 48,
     "ptsFor": 38.692,
     "ptsAgainst": 20.308
    },
@@ -1515,19 +769,19 @@
     "name": "Miami",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2390.png",
     "record": "12-2",
-    "ml": -120,
-    "fair": 0.5217391304347826,
-    "off": 81,
-    "def": 65,
+    "ml": -108,
+    "fair": 0.4956702459300312,
+    "off": 80,
+    "def": 59,
     "ptsFor": 41.429,
     "ptsAgainst": 21.143
    },
-   "winner": "MIA",
-   "winChance": 0.5217391304347826,
+   "winner": "UTAH",
+   "winChance": 0.5043297540699688,
    "pick": {
-    "abbr": "MIA",
-    "ml": -120,
-    "fair": 0.5217391304347826
+    "abbr": "UTAH",
+    "ml": -112,
+    "fair": 0.5043297540699688
    },
    "props": [],
    "kalshi": [
@@ -1545,9 +799,9 @@
     }
    ],
    "spreadBet": {
-    "home": 1.5,
-    "homeOdds": -110.0,
-    "awayOdds": -110.0,
+    "home": -1.5,
+    "homeOdds": 100.0,
+    "awayOdds": -120.0,
     "book": "DraftKings"
    },
    "ourMargin": -1.0
@@ -1556,17 +810,17 @@
    "gid": "401874429",
    "game": "FLA @ NEB",
    "date": "2026-12-31T17:00Z",
-   "spread": "FLA -3",
-   "total": 46.5,
+   "spread": "FLA -2.5",
+   "total": 47.5,
    "home": {
     "abbr": "NEB",
     "name": "Nebraska",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/158.png",
     "record": "7-5",
-    "ml": 124,
-    "fair": 0.42794036443953615,
-    "off": 48,
-    "def": 72,
+    "ml": 114,
+    "fair": 0.448558885283451,
+    "off": 43,
+    "def": 63,
     "ptsFor": 28.417,
     "ptsAgainst": 17.333
    },
@@ -1575,26 +829,39 @@
     "name": "Florida",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/57.png",
     "record": "8-4",
-    "ml": -148,
-    "fair": 0.5720596355604638,
-    "off": 46,
-    "def": 45,
+    "ml": -135,
+    "fair": 0.551441114716549,
+    "off": 40,
+    "def": 36,
     "ptsFor": 31.083,
     "ptsAgainst": 24.917
    },
    "winner": "FLA",
-   "winChance": 0.5720596355604638,
+   "winChance": 0.551441114716549,
    "pick": {
     "abbr": "FLA",
-    "ml": -148,
-    "fair": 0.5720596355604638
+    "ml": -135,
+    "fair": 0.551441114716549
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 26.5 points",
+     "yes_ask": 0.95,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-26DEC31FLANEB-27",
+     "game": "KXNCAAFTOTAL-26DEC31FLANEB",
+     "kickoff": "2026-12-31T17:00Z",
+     "espn_teams": [
+      "158",
+      "57"
+     ]
+    }
+   ],
    "spreadBet": {
-    "home": 3.0,
-    "homeOdds": -120.0,
-    "awayOdds": 100.0,
+    "home": 2.5,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
     "book": "DraftKings"
    },
    "ourMargin": 2.5
@@ -1603,17 +870,17 @@
    "gid": "401874396",
    "game": "SMU @ UCLA",
    "date": "2026-12-31T19:00Z",
-   "spread": "UCLA -6",
+   "spread": "UCLA -7.5",
    "total": 49.5,
    "home": {
     "abbr": "UCLA",
     "name": "UCLA",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/26.png",
     "record": "10-3",
-    "ml": -218,
-    "fair": 0.6574752261956054,
-    "off": 46,
-    "def": 82,
+    "ml": -298,
+    "fair": 0.7179705215419501,
+    "off": 39,
+    "def": 75,
     "ptsFor": 28.538,
     "ptsAgainst": 18.077
    },
@@ -1622,26 +889,39 @@
     "name": "SMU",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2567.png",
     "record": "7-5",
-    "ml": 180,
-    "fair": 0.34252477380439467,
-    "off": 62,
-    "def": 29,
+    "ml": 240,
+    "fair": 0.2820294784580499,
+    "off": 58,
+    "def": 21,
     "ptsFor": 31.417,
     "ptsAgainst": 26.167
    },
    "winner": "UCLA",
-   "winChance": 0.6574752261956054,
+   "winChance": 0.7179705215419501,
    "pick": {
     "abbr": "UCLA",
-    "ml": -218,
-    "fair": 0.6574752261956054
+    "ml": -298,
+    "fair": 0.7179705215419501
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 29.5 points",
+     "yes_ask": 0.94,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-26DEC31SMUUCLA-30",
+     "game": "KXNCAAFTOTAL-26DEC31SMUUCLA",
+     "kickoff": "2026-12-31T19:00Z",
+     "espn_teams": [
+      "26",
+      "2567"
+     ]
+    }
+   ],
    "spreadBet": {
-    "home": -6.0,
-    "homeOdds": -110.0,
-    "awayOdds": -110.0,
+    "home": -7.5,
+    "homeOdds": -115.0,
+    "awayOdds": -105.0,
     "book": "DraftKings"
    },
    "ourMargin": 2.6
@@ -1650,17 +930,17 @@
    "gid": "401874430",
    "game": "USC @ MISS",
    "date": "2026-12-31T20:45Z",
-   "spread": "USC -1.5",
-   "total": 63.5,
+   "spread": "MISS -3.5",
+   "total": 67.5,
    "home": {
     "abbr": "MISS",
     "name": "Ole Miss",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/145.png",
     "record": "8-4",
-    "ml": 102,
-    "fair": 0.4739134147382802,
-    "off": 62,
-    "def": 33,
+    "ml": -175,
+    "fair": 0.6092362344582594,
+    "off": 56,
+    "def": 24,
     "ptsFor": 35.083,
     "ptsAgainst": 24.333
    },
@@ -1669,26 +949,39 @@
     "name": "USC",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/30.png",
     "record": "9-3",
-    "ml": -122,
-    "fair": 0.5260865852617197,
-    "off": 57,
-    "def": 37,
+    "ml": 145,
+    "fair": 0.39076376554174075,
+    "off": 51,
+    "def": 28,
     "ptsFor": 32.083,
     "ptsAgainst": 23.0
    },
-   "winner": "USC",
-   "winChance": 0.5260865852617197,
+   "winner": "MISS",
+   "winChance": 0.6092362344582594,
    "pick": {
-    "abbr": "USC",
-    "ml": -122,
-    "fair": 0.5260865852617197
+    "abbr": "MISS",
+    "ml": -175,
+    "fair": 0.6092362344582594
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 42.5 points",
+     "yes_ask": 0.95,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-26DEC31USCMISS-43",
+     "game": "KXNCAAFTOTAL-26DEC31USCMISS",
+     "kickoff": "2026-12-31T20:45Z",
+     "espn_teams": [
+      "145",
+      "30"
+     ]
+    }
+   ],
    "spreadBet": {
-    "home": 1.5,
-    "homeOdds": -112.0,
-    "awayOdds": -108.0,
+    "home": -3.5,
+    "homeOdds": -105.0,
+    "awayOdds": -115.0,
     "book": "DraftKings"
    },
    "ourMargin": 0.8
@@ -1704,10 +997,10 @@
     "name": "Missouri",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/142.png",
     "record": "7-5",
-    "ml": -155,
-    "fair": 0.5829926410466066,
-    "off": 47,
-    "def": 44,
+    "ml": -148,
+    "fair": 0.5720596355604638,
+    "off": 41,
+    "def": 35,
     "ptsFor": 29.333,
     "ptsAgainst": 23.083
    },
@@ -1716,26 +1009,26 @@
     "name": "Baylor",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/239.png",
     "record": "6-6",
-    "ml": 130,
-    "fair": 0.4170073589533933,
-    "off": 36,
-    "def": 59,
+    "ml": 124,
+    "fair": 0.42794036443953615,
+    "off": 28,
+    "def": 50,
     "ptsFor": 27.583,
     "ptsAgainst": 19.25
    },
    "winner": "MIZ",
-   "winChance": 0.5829926410466066,
+   "winChance": 0.5720596355604638,
    "pick": {
     "abbr": "MIZ",
-    "ml": -155,
-    "fair": 0.5829926410466066
+    "ml": -148,
+    "fair": 0.5720596355604638
    },
    "props": [],
    "kalshi": [],
    "spreadBet": {
     "home": -3.0,
-    "homeOdds": -108.0,
-    "awayOdds": -112.0,
+    "homeOdds": -102.0,
+    "awayOdds": -118.0,
     "book": "DraftKings"
    },
    "ourMargin": -1.0
@@ -1751,10 +1044,10 @@
     "name": "Notre Dame",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/87.png",
     "record": "11-1",
-    "ml": -380,
-    "fair": 0.7600000000000001,
-    "off": 79,
-    "def": 85,
+    "ml": -395,
+    "fair": 0.7659021045164341,
+    "off": 78,
+    "def": 80,
     "ptsFor": 39.25,
     "ptsAgainst": 13.167
    },
@@ -1763,25 +1056,25 @@
     "name": "Iowa",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2294.png",
     "record": "11-2",
-    "ml": 300,
-    "fair": 0.24000000000000005,
-    "off": 39,
-    "def": 80,
+    "ml": 310,
+    "fair": 0.23409789548356585,
+    "off": 33,
+    "def": 75,
     "ptsFor": 28.308,
     "ptsAgainst": 12.692
    },
    "winner": "ND",
-   "winChance": 0.7600000000000001,
+   "winChance": 0.7659021045164341,
    "pick": {
     "abbr": "ND",
-    "ml": -380,
-    "fair": 0.7600000000000001
+    "ml": -395,
+    "fair": 0.7659021045164341
    },
    "props": [],
    "kalshi": [
     {
      "title": "Over 23.5 points",
-     "yes_ask": 0.94,
+     "yes_ask": 0.95,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-27JAN01IOWAND-24",
      "game": "KXNCAAFTOTAL-27JAN01IOWAND",
@@ -1794,8 +1087,8 @@
    ],
    "spreadBet": {
     "home": -10.0,
-    "homeOdds": -108.0,
-    "awayOdds": -112.0,
+    "homeOdds": -115.0,
+    "awayOdds": -105.0,
     "book": "DraftKings"
    },
    "ourMargin": 5.2
@@ -1813,8 +1106,8 @@
     "record": "12-1",
     "ml": -900,
     "fair": 0.863013698630137,
-    "off": 88,
-    "def": 88,
+    "off": 86,
+    "def": 83,
     "ptsFor": 42.231,
     "ptsAgainst": 13.077
    },
@@ -1825,8 +1118,8 @@
     "record": "11-2",
     "ml": 600,
     "fair": 0.136986301369863,
-    "off": 56,
-    "def": 68,
+    "off": 51,
+    "def": 57,
     "ptsFor": 31.615,
     "ptsAgainst": 18.846
    },
@@ -1840,10 +1133,10 @@
    "props": [],
    "kalshi": [
     {
-     "title": "Over 32.5 points",
-     "yes_ask": 0.94,
+     "title": "Over 29.5 points",
+     "yes_ask": 0.95,
      "kind": "total",
-     "ticker": "KXNCAAFTOTAL-27JAN01BYUUGA-33",
+     "ticker": "KXNCAAFTOTAL-27JAN01BYUUGA-30",
      "game": "KXNCAAFTOTAL-27JAN01BYUUGA",
      "kickoff": "2027-01-01T21:00Z",
      "espn_teams": [
@@ -1876,17 +1169,17 @@
    "gid": "401874321",
    "game": "TEX @ WAKE",
    "date": "2027-01-02T01:00Z",
-   "spread": "TEX -3",
-   "total": 50.5,
+   "spread": "TEX -3.5",
+   "total": 43.5,
    "home": {
     "abbr": "WAKE",
     "name": "Wake Forest",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/154.png",
     "record": "12-1",
-    "ml": 140,
-    "fair": 0.4003612281757977,
-    "off": 88,
-    "def": 65,
+    "ml": 145,
+    "fair": 0.39076376554174075,
+    "off": 89,
+    "def": 54,
     "ptsFor": 42.615,
     "ptsAgainst": 16.692
    },
@@ -1895,25 +1188,25 @@
     "name": "Texas",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/251.png",
     "record": "11-3",
-    "ml": -166,
-    "fair": 0.5996387718242023,
-    "off": 29,
-    "def": 78,
+    "ml": -175,
+    "fair": 0.6092362344582594,
+    "off": 21,
+    "def": 71,
     "ptsFor": 30.286,
     "ptsAgainst": 17.071
    },
    "winner": "TEX",
-   "winChance": 0.5996387718242023,
+   "winChance": 0.6092362344582594,
    "pick": {
     "abbr": "TEX",
-    "ml": -166,
-    "fair": 0.5996387718242023
+    "ml": -175,
+    "fair": 0.6092362344582594
    },
    "props": [],
    "kalshi": [
     {
      "title": "Over 31.5 points",
-     "yes_ask": 0.9,
+     "yes_ask": 0.81,
      "kind": "total",
      "ticker": "KXNCAAFTOTAL-27JAN01TEXWAKE-32",
      "game": "KXNCAAFTOTAL-27JAN01TEXWAKE",
@@ -1925,9 +1218,9 @@
     }
    ],
    "spreadBet": {
-    "home": 3.0,
-    "homeOdds": -102.0,
-    "awayOdds": -118.0,
+    "home": 3.5,
+    "homeOdds": -115.0,
+    "awayOdds": -105.0,
     "book": "DraftKings"
    },
    "ourMargin": 6.4
@@ -1936,17 +1229,17 @@
    "gid": "401874432",
    "game": "OU @ WIS",
    "date": "2027-01-02T17:00Z",
-   "spread": "OU -3",
-   "total": 37.5,
+   "spread": "OU -2.5",
+   "total": 38.5,
    "home": {
     "abbr": "WIS",
     "name": "Wisconsin",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/275.png",
     "record": "8-4",
-    "ml": 130,
-    "fair": 0.4170073589533933,
-    "off": 28,
-    "def": 76,
+    "ml": 120,
+    "fair": 0.43650793650793646,
+    "off": 20,
+    "def": 72,
     "ptsFor": 25.917,
     "ptsAgainst": 15.5
    },
@@ -1955,26 +1248,26 @@
     "name": "Oklahoma",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/201.png",
     "record": "8-4",
-    "ml": -155,
-    "fair": 0.5829926410466066,
-    "off": 17,
-    "def": 67,
+    "ml": -142,
+    "fair": 0.5634920634920635,
+    "off": 8,
+    "def": 56,
     "ptsFor": 23.75,
     "ptsAgainst": 19.0
    },
    "winner": "OU",
-   "winChance": 0.5829926410466066,
+   "winChance": 0.5634920634920635,
    "pick": {
     "abbr": "OU",
-    "ml": -155,
-    "fair": 0.5829926410466066
+    "ml": -142,
+    "fair": 0.5634920634920635
    },
    "props": [],
    "kalshi": [],
    "spreadBet": {
-    "home": 3.0,
-    "homeOdds": -118.0,
-    "awayOdds": -102.0,
+    "home": 2.5,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
     "book": "DraftKings"
    },
    "ourMargin": 2.8
@@ -1983,17 +1276,17 @@
    "gid": "401874433",
    "game": "MEM @ LT",
    "date": "2027-01-02T20:30Z",
-   "spread": "MEM -8.5",
+   "spread": "MEM -10.5",
    "total": 55.5,
    "home": {
     "abbr": "LT",
     "name": "Louisiana Tech",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/2348.png",
     "record": "9-4",
-    "ml": 260,
-    "fair": 0.26645768025078376,
-    "off": 48,
-    "def": 56,
+    "ml": 310,
+    "fair": 0.23409789548356585,
+    "off": 44,
+    "def": 45,
     "ptsFor": 33.308,
     "ptsAgainst": 23.077
    },
@@ -2002,26 +1295,26 @@
     "name": "Memphis",
     "logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/235.png",
     "record": "8-4",
-    "ml": -325,
-    "fair": 0.7335423197492164,
+    "ml": -395,
+    "fair": 0.7659021045164341,
     "off": 93,
-    "def": 33,
+    "def": 26,
     "ptsFor": 37.917,
     "ptsAgainst": 27.167
    },
    "winner": "MEM",
-   "winChance": 0.7335423197492164,
+   "winChance": 0.7659021045164341,
    "pick": {
     "abbr": "MEM",
-    "ml": -325,
-    "fair": 0.7335423197492164
+    "ml": -395,
+    "fair": 0.7659021045164341
    },
    "props": [],
    "kalshi": [],
    "spreadBet": {
-    "home": 8.5,
-    "homeOdds": -112.0,
-    "awayOdds": -108.0,
+    "home": 10.5,
+    "homeOdds": -110.0,
+    "awayOdds": -110.0,
     "book": "DraftKings"
    },
    "ourMargin": -0.3
@@ -2039,8 +1332,8 @@
     "record": "10-3",
     "ml": -395,
     "fair": 0.7659021045164341,
-    "off": 26,
-    "def": 85,
+    "off": 19,
+    "def": 78,
     "ptsFor": 28.462,
     "ptsAgainst": 15.846
    },
@@ -2051,8 +1344,8 @@
     "record": "8-4",
     "ml": 310,
     "fair": 0.23409789548356585,
-    "off": 45,
-    "def": 29,
+    "off": 40,
+    "def": 21,
     "ptsFor": 29.0,
     "ptsAgainst": 24.25
    },
@@ -2064,11 +1357,24 @@
     "fair": 0.7659021045164341
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 24.5 points",
+     "yes_ask": 0.95,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-27JAN02OHIONDSU-25",
+     "game": "KXNCAAFTOTAL-27JAN02OHIONDSU",
+     "kickoff": "2027-01-02T21:30Z",
+     "espn_teams": [
+      "2449",
+      "195"
+     ]
+    }
+   ],
    "spreadBet": {
     "home": -10.0,
-    "homeOdds": -112.0,
-    "awayOdds": -108.0,
+    "homeOdds": -108.0,
+    "awayOdds": -112.0,
     "book": "DraftKings"
    },
    "ourMargin": 3.9
@@ -2077,7 +1383,7 @@
    "gid": "401874395",
    "game": "ISU @ LSU",
    "date": "2027-01-03T00:30Z",
-   "spread": "LSU -7",
+   "spread": "LSU -6.5",
    "total": 52.5,
    "home": {
     "abbr": "LSU",
@@ -2086,8 +1392,8 @@
     "record": "7-5",
     "ml": -278,
     "fair": 0.705033164260632,
-    "off": 68,
-    "def": 87,
+    "off": 65,
+    "def": 81,
     "ptsFor": 32.75,
     "ptsAgainst": 18.167
    },
@@ -2098,8 +1404,8 @@
     "record": "6-6",
     "ml": 225,
     "fair": 0.2949668357393679,
-    "off": 60,
-    "def": 8,
+    "off": 55,
+    "def": 6,
     "ptsFor": 29.917,
     "ptsAgainst": 28.417
    },
@@ -2111,11 +1417,24 @@
     "fair": 0.705033164260632
    },
    "props": [],
-   "kalshi": [],
+   "kalshi": [
+    {
+     "title": "Over 32.5 points",
+     "yes_ask": 0.93,
+     "kind": "total",
+     "ticker": "KXNCAAFTOTAL-27JAN02ISULSU-33",
+     "game": "KXNCAAFTOTAL-27JAN02ISULSU",
+     "kickoff": "2027-01-03T00:30Z",
+     "espn_teams": [
+      "99",
+      "66"
+     ]
+    }
+   ],
    "spreadBet": {
-    "home": -7.0,
-    "homeOdds": -110.0,
-    "awayOdds": -110.0,
+    "home": -6.5,
+    "homeOdds": -115.0,
+    "awayOdds": -105.0,
     "book": "DraftKings"
    },
    "ourMargin": 6.5
@@ -2261,10 +1580,10 @@
     "seed": 7,
     "score": "0"
    },
-   "mlHome": 100,
-   "mlAway": -120,
-   "spread": "MIA -1.5",
-   "fairHome": 0.4782608695652174,
+   "mlHome": -112,
+   "mlAway": -108,
+   "spread": "UTAH -1.5",
+   "fairHome": 0.5043297540699688,
    "done": false
   },
   {
@@ -2290,10 +1609,10 @@
     "seed": 11,
     "score": "0"
    },
-   "mlHome": -380,
-   "mlAway": 300,
+   "mlHome": -395,
+   "mlAway": 310,
    "spread": "ND -10",
-   "fairHome": 0.7600000000000001,
+   "fairHome": 0.7659021045164341,
    "done": false
   },
   {
@@ -2348,10 +1667,10 @@
     "seed": 5,
     "score": "0"
    },
-   "mlHome": 140,
-   "mlAway": -166,
-   "spread": "TEX -3",
-   "fairHome": 0.4003612281757977,
+   "mlHome": 145,
+   "mlAway": -175,
+   "spread": "TEX -3.5",
+   "fairHome": 0.39076376554174075,
    "done": false
   },
   {

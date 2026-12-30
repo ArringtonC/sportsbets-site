@@ -990,6 +990,9 @@ function matchupCards(list, stake, note) {
             return `<p><b>All ${m.kalshi.length} Kalshi props together:</b> $${stake} pays
               <span class="green">${money(stake / p)}</span> &middot; hits about ${pct(p)}</p>`;
           })() : ''}` : '<p class="dim">No props with enough history.</p>'}
+          ${m.playerProps?.length ? `<details><summary><b>All ${m.playerProps.length} player props</b> <span class="dim">by player, Kalshi price</span></summary>
+            <p class="dim">One line per stat: the easiest one priced 80¢ to 97¢. Likely to hit is not the same as a good bet: no prop rule we tested made money.</p>
+            <ul>${m.playerProps.map((r) => `<li>${tpick(m.gid + ':' + r.ticker, r.title, 1 / r.yes_ask, r.yes_ask, m.gid)}${esc(r.title)} <b class="green">${pct(r.yes_ask)}</b> <span class="dim">Kalshi ${Math.round(r.yes_ask * 100)}¢ &middot; $${stake} pays ${money(stake / r.yes_ask)}</span></li>`).join('')}</ul></details>` : ''}
         </div>
       </section>`;
     }).join('')}

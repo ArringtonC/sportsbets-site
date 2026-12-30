@@ -7,9 +7,9 @@
    "provider": "DraftKings",
    "kind": "player",
    "runners": 4,
-   "bookTotal": 1.045865564699414,
+   "bookTotal": 1.0762122366082763,
    "partial": false,
-   "houseCut": 0.043854168496881285,
+   "houseCut": 0.07081524816003026,
    "entries": [
     {
      "kind": "player",
@@ -17,9 +17,9 @@
      "sub": "LB NYJ",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685248.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
-     "odds": -2500,
-     "implied": 0.9615384615384616,
-     "fair": 0.9193709918299219
+     "odds": -1200,
+     "implied": 0.9230769230769231,
+     "fair": 0.8577090016984337
     },
     {
      "kind": "player",
@@ -27,19 +27,9 @@
      "sub": "LB WSH",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/5081807.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-     "odds": 1600,
-     "implied": 0.058823529411764705,
-     "fair": 0.05624387244135993
-    },
-    {
-     "kind": "player",
-     "name": "Jacob Rodriguez",
-     "sub": "LB MIA",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4566094.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
-     "odds": 7500,
-     "implied": 0.013157894736842105,
-     "fair": 0.012580866203988404
+     "odds": 650,
+     "implied": 0.13333333333333333,
+     "fair": 0.1238913002453293
     },
     {
      "kind": "player",
@@ -47,9 +37,265 @@
      "sub": "S CHI",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4954445.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "odds": 10000,
+     "implied": 0.009900990099009901,
+     "fair": 0.009199849028118512
+    },
+    {
+     "kind": "player",
+     "name": "Jacob Rodriguez",
+     "sub": "LB MIA",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4566094.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/mia.png",
+     "odds": 10000,
+     "implied": 0.009900990099009901,
+     "fair": 0.009199849028118512
+    }
+   ]
+  },
+  {
+   "id": 1215,
+   "name": "Most Regular Season Passing Yards",
+   "provider": "DraftKings",
+   "kind": "player",
+   "runners": 5,
+   "bookTotal": 1.1190700104493208,
+   "partial": false,
+   "houseCut": 0.10640085905037577,
+   "entries": [
+    {
+     "kind": "player",
+     "name": "Joe Burrow",
+     "sub": "QB CIN",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "odds": 140,
+     "implied": 0.4166666666666667,
+     "fair": 0.3723329753956768
+    },
+    {
+     "kind": "player",
+     "name": "Jordan Love",
+     "sub": "QB GB",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "odds": 190,
+     "implied": 0.3448275862068966,
+     "fair": 0.3081376348102153
+    },
+    {
+     "kind": "player",
+     "name": "Kirk Cousins",
+     "sub": "QB MIN",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/14880.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+     "odds": 500,
+     "implied": 0.16666666666666666,
+     "fair": 0.1489331901582707
+    },
+    {
+     "kind": "player",
+     "name": "Dak Prescott",
+     "sub": "QB DAL",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
+     "odds": 900,
+     "implied": 0.1,
+     "fair": 0.08935991409496243
+    },
+    {
+     "kind": "player",
+     "name": "Bryce Young",
+     "sub": "QB CAR",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "odds": 1000,
+     "implied": 0.09090909090909091,
+     "fair": 0.08123628554087493
+    }
+   ]
+  },
+  {
+   "id": 1208,
+   "name": "Regular Season MVP",
+   "provider": "DraftKings",
+   "kind": "player",
+   "runners": 7,
+   "bookTotal": 1.1209398345152413,
+   "partial": false,
+   "houseCut": 0.10789145928384514,
+   "entries": [
+    {
+     "kind": "player",
+     "name": "Brock Purdy",
+     "sub": "QB SF",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "odds": -245,
+     "implied": 0.7101449275362319,
+     "fair": 0.6335263550013274
+    },
+    {
+     "kind": "player",
+     "name": "Josh Allen",
+     "sub": "QB BUF",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
+     "odds": 340,
+     "implied": 0.22727272727272727,
+     "fair": 0.20275194107185338
+    },
+    {
+     "kind": "player",
+     "name": "Jaxon Smith-Njigba",
+     "sub": "WR SEA",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
+     "odds": 800,
+     "implied": 0.1111111111111111,
+     "fair": 0.09912317119068387
+    },
+    {
+     "kind": "player",
+     "name": "Jahmyr Gibbs",
+     "sub": "RB DET",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "odds": 2500,
+     "implied": 0.038461538461538464,
+     "fair": 0.03431186695062134
+    },
+    {
+     "kind": "player",
+     "name": "Joe Burrow",
+     "sub": "QB CIN",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "odds": 5000,
+     "implied": 0.0196078431372549,
+     "fair": 0.017492324327767744
+    },
+    {
+     "kind": "player",
+     "name": "Caleb Williams",
+     "sub": "QB CHI",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
      "odds": 8000,
      "implied": 0.012345679012345678,
-     "fair": 0.011804269524729861
+     "fair": 0.011013685687853762
+    },
+    {
+     "kind": "player",
+     "name": "Bryce Young",
+     "sub": "QB CAR",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "odds": 50000,
+     "implied": 0.001996007984031936,
+     "fair": 0.0017806557698925244
+    }
+   ]
+  },
+  {
+   "id": 1214,
+   "name": "Comeback Player of the Year",
+   "provider": "DraftKings",
+   "kind": "player",
+   "runners": 9,
+   "bookTotal": 1.156559653997629,
+   "partial": false,
+   "houseCut": 0.13536669159820958,
+   "entries": [
+    {
+     "kind": "player",
+     "name": "Patrick Mahomes",
+     "sub": "QB KC",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3139477.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+     "odds": -250,
+     "implied": 0.7142857142857143,
+     "fair": 0.6175952202869932
+    },
+    {
+     "kind": "player",
+     "name": "George Kittle",
+     "sub": "TE SF",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3040151.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "odds": 200,
+     "implied": 0.3333333333333333,
+     "fair": 0.2882111028005968
+    },
+    {
+     "kind": "player",
+     "name": "Fred Warner",
+     "sub": "LB SF",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3138826.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
+     "odds": 2800,
+     "implied": 0.034482758620689655,
+     "fair": 0.029814941669027255
+    },
+    {
+     "kind": "player",
+     "name": "Tank Dell",
+     "sub": "WR HOU",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4366031.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "odds": 4500,
+     "implied": 0.021739130434782608,
+     "fair": 0.018796376269604138
+    },
+    {
+     "kind": "player",
+     "name": "Micah Parsons",
+     "sub": "DE GB",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361423.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "odds": 7500,
+     "implied": 0.013157894736842105,
+     "fair": 0.011376754057918294
+    },
+    {
+     "kind": "player",
+     "name": "Jayden Daniels",
+     "sub": "QB WSH",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+     "odds": 7500,
+     "implied": 0.013157894736842105,
+     "fair": 0.011376754057918294
+    },
+    {
+     "kind": "player",
+     "name": "Malik Nabers",
+     "sub": "WR NYG",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
+     "odds": 7500,
+     "implied": 0.013157894736842105,
+     "fair": 0.011376754057918294
+    },
+    {
+     "kind": "player",
+     "name": "Anthony Richardson Sr.",
+     "sub": "QB IND",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429084.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/ind.png",
+     "odds": 15000,
+     "implied": 0.006622516556291391,
+     "fair": 0.005726048400011857
+    },
+    {
+     "kind": "player",
+     "name": "Travis Hunter",
+     "sub": "WR JAX",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "odds": 15000,
+     "implied": 0.006622516556291391,
+     "fair": 0.005726048400011857
     }
    ]
   },
@@ -58,40 +304,30 @@
    "name": "Offensive Player of the Year",
    "provider": "DraftKings",
    "kind": "player",
-   "runners": 10,
-   "bookTotal": 1.121124645521527,
+   "runners": 8,
+   "bookTotal": 1.180931140362954,
    "partial": false,
-   "houseCut": 0.10803851829087385,
+   "houseCut": 0.15321057611144517,
    "entries": [
-    {
-     "kind": "player",
-     "name": "Jahmyr Gibbs",
-     "sub": "RB DET",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": -165,
-     "implied": 0.6226415094339622,
-     "fair": 0.5553722433283238
-    },
     {
      "kind": "player",
      "name": "Jaxon Smith-Njigba",
      "sub": "WR SEA",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-     "odds": 125,
-     "implied": 0.4444444444444444,
-     "fair": 0.39642732520405605
+     "odds": -185,
+     "implied": 0.6491228070175439,
+     "fair": 0.5496703277873075
     },
     {
      "kind": "player",
-     "name": "Chuba Hubbard",
-     "sub": "RB CAR",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-     "odds": 8000,
-     "implied": 0.012345679012345678,
-     "fair": 0.011011870144557113
+     "name": "Jahmyr Gibbs",
+     "sub": "RB DET",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
+     "odds": 100,
+     "implied": 0.5,
+     "fair": 0.4233947119442774
     },
     {
      "kind": "player",
@@ -99,9 +335,19 @@
      "sub": "QB BUF",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.00883130179910026
+     "odds": 15000,
+     "implied": 0.006622516556291391,
+     "fair": 0.005607876979394403
+    },
+    {
+     "kind": "player",
+     "name": "Chuba Hubbard",
+     "sub": "RB CAR",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
+     "odds": 15000,
+     "implied": 0.006622516556291391,
+     "fair": 0.005607876979394403
     },
     {
      "kind": "player",
@@ -109,9 +355,9 @@
      "sub": "QB SF",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.00883130179910026
+     "odds": 15000,
+     "implied": 0.006622516556291391,
+     "fair": 0.005607876979394403
     },
     {
      "kind": "player",
@@ -121,7 +367,7 @@
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
      "odds": 15000,
      "implied": 0.006622516556291391,
-     "fair": 0.005907029680192888
+     "fair": 0.005607876979394403
     },
     {
      "kind": "player",
@@ -129,29 +375,9 @@
      "sub": "WR CIN",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4362628.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-     "odds": 20000,
-     "implied": 0.004975124378109453,
-     "fair": 0.004437619311985702
-    },
-    {
-     "kind": "player",
-     "name": "Caleb Williams",
-     "sub": "QB CHI",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "odds": 20000,
-     "implied": 0.004975124378109453,
-     "fair": 0.004437619311985702
-    },
-    {
-     "kind": "player",
-     "name": "Patrick Mahomes",
-     "sub": "QB KC",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3139477.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
      "odds": 30000,
      "implied": 0.0033222591362126247,
-     "fair": 0.0029633271817578943
+     "fair": 0.0028132538999619764
     },
     {
      "kind": "player",
@@ -161,385 +387,7 @@
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
      "odds": 50000,
      "implied": 0.001996007984031936,
-     "fair": 0.0017803622389403716
-    }
-   ]
-  },
-  {
-   "id": 1208,
-   "name": "Regular Season MVP",
-   "provider": "DraftKings",
-   "kind": "player",
-   "runners": 11,
-   "bookTotal": 1.1280562834977987,
-   "partial": false,
-   "houseCut": 0.11351940977690467,
-   "entries": [
-    {
-     "kind": "player",
-     "name": "Brock Purdy",
-     "sub": "QB SF",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361741.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": -1100,
-     "implied": 0.9166666666666666,
-     "fair": 0.812607207704504
-    },
-    {
-     "kind": "player",
-     "name": "Josh Allen",
-     "sub": "QB BUF",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3918298.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-     "odds": 1000,
-     "implied": 0.09090909090909091,
-     "fair": 0.08058914456573595
-    },
-    {
-     "kind": "player",
-     "name": "Jahmyr Gibbs",
-     "sub": "RB DET",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": 3000,
-     "implied": 0.03225806451612903,
-     "fair": 0.028596148071712752
-    },
-    {
-     "kind": "player",
-     "name": "Jaxon Smith-Njigba",
-     "sub": "WR SEA",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4430878.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-     "odds": 3500,
-     "implied": 0.027777777777777776,
-     "fair": 0.024624460839530425
-    },
-    {
-     "kind": "player",
-     "name": "Joe Burrow",
-     "sub": "QB CIN",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-     "odds": 3500,
-     "implied": 0.027777777777777776,
-     "fair": 0.024624460839530425
-    },
-    {
-     "kind": "player",
-     "name": "Caleb Williams",
-     "sub": "QB CHI",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4431611.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "odds": 6000,
-     "implied": 0.01639344262295082,
-     "fair": 0.014532468692181891
-    },
-    {
-     "kind": "player",
-     "name": "Jared Goff",
-     "sub": "QB DET",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": 20000,
-     "implied": 0.004975124378109453,
-     "fair": 0.0044103511951397775
-    },
-    {
-     "kind": "player",
-     "name": "Bryce Young",
-     "sub": "QB CAR",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-     "odds": 25000,
-     "implied": 0.00398406374501992,
-     "fair": 0.0035317951801716947
-    },
-    {
-     "kind": "player",
-     "name": "Jordan Love",
-     "sub": "QB GB",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-     "odds": 30000,
-     "implied": 0.0033222591362126247,
-     "fair": 0.0029451182399438383
-    },
-    {
-     "kind": "player",
-     "name": "Patrick Mahomes",
-     "sub": "QB KC",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3139477.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-     "odds": 50000,
-     "implied": 0.001996007984031936,
-     "fair": 0.0017694223357746413
-    },
-    {
-     "kind": "player",
-     "name": "Kirk Cousins",
-     "sub": "QB MIN",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/14880.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-     "odds": 50000,
-     "implied": 0.001996007984031936,
-     "fair": 0.0017694223357746413
-    }
-   ]
-  },
-  {
-   "id": 1216,
-   "name": "Most Regular Season Rushing Yards",
-   "provider": "DraftKings",
-   "kind": "player",
-   "runners": 4,
-   "bookTotal": 1.1506417308397507,
-   "partial": false,
-   "houseCut": 0.13091975269296963,
-   "entries": [
-    {
-     "kind": "player",
-     "name": "Jahmyr Gibbs",
-     "sub": "RB DET",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4429795.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": -170,
-     "implied": 0.6296296296296297,
-     "fair": 0.5471986742303524
-    },
-    {
-     "kind": "player",
-     "name": "James Cook III",
-     "sub": "RB BUF",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4379399.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-     "odds": 150,
-     "implied": 0.4,
-     "fair": 0.34763209892281216
-    },
-    {
-     "kind": "player",
-     "name": "Chuba Hubbard",
-     "sub": "RB CAR",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4241416.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-     "odds": 800,
-     "implied": 0.1111111111111111,
-     "fair": 0.09656447192300337
-    },
-    {
-     "kind": "player",
-     "name": "Bijan Robinson",
-     "sub": "RB ATL",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4430807.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/atl.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.008604754923831984
-    }
-   ]
-  },
-  {
-   "id": 1215,
-   "name": "Most Regular Season Passing Yards",
-   "provider": "DraftKings",
-   "kind": "player",
-   "runners": 8,
-   "bookTotal": 1.1914030954545174,
-   "partial": false,
-   "houseCut": 0.16065351532555616,
-   "entries": [
-    {
-     "kind": "player",
-     "name": "Joe Burrow",
-     "sub": "QB CIN",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915511.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-     "odds": -250,
-     "implied": 0.7142857142857143,
-     "fair": 0.5995332033388885
-    },
-    {
-     "kind": "player",
-     "name": "Jordan Love",
-     "sub": "QB GB",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4036378.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-     "odds": 500,
-     "implied": 0.16666666666666666,
-     "fair": 0.13989108077907397
-    },
-    {
-     "kind": "player",
-     "name": "Kirk Cousins",
-     "sub": "QB MIN",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/14880.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-     "odds": 800,
-     "implied": 0.1111111111111111,
-     "fair": 0.09326072051938264
-    },
-    {
-     "kind": "player",
-     "name": "Bryce Young",
-     "sub": "QB CAR",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685720.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-     "odds": 1400,
-     "implied": 0.06666666666666667,
-     "fair": 0.055956432311629584
-    },
-    {
-     "kind": "player",
-     "name": "Jared Goff",
-     "sub": "QB DET",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3046779.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": 1600,
-     "implied": 0.058823529411764705,
-     "fair": 0.04937332262790846
-    },
-    {
-     "kind": "player",
-     "name": "Dak Prescott",
-     "sub": "QB DAL",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/2577417.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/dal.png",
-     "odds": 2000,
-     "implied": 0.047619047619047616,
-     "fair": 0.03996888022259256
-    },
-    {
-     "kind": "player",
-     "name": "C.J. Stroud",
-     "sub": "QB HOU",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4432577.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-     "odds": 5000,
-     "implied": 0.0196078431372549,
-     "fair": 0.01645777420930282
-    },
-    {
-     "kind": "player",
-     "name": "Patrick Mahomes",
-     "sub": "QB KC",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3139477.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-     "odds": 15000,
-     "implied": 0.006622516556291391,
-     "fair": 0.005558585991221482
-    }
-   ]
-  },
-  {
-   "id": 1214,
-   "name": "Comeback Player of the Year",
-   "provider": "DraftKings",
-   "kind": "player",
-   "runners": 10,
-   "bookTotal": 1.1987161677648224,
-   "partial": false,
-   "houseCut": 0.16577416164775438,
-   "entries": [
-    {
-     "kind": "player",
-     "name": "George Kittle",
-     "sub": "TE SF",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3040151.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": -115,
-     "implied": 0.5348837209302325,
-     "fair": 0.4462138205139918
-    },
-    {
-     "kind": "player",
-     "name": "Patrick Mahomes",
-     "sub": "QB KC",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3139477.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-     "odds": -105,
-     "implied": 0.5121951219512195,
-     "fair": 0.4272864050096868
-    },
-    {
-     "kind": "player",
-     "name": "Fred Warner",
-     "sub": "LB SF",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3138826.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": 1800,
-     "implied": 0.05263157894736842,
-     "fair": 0.04390662307117082
-    },
-    {
-     "kind": "player",
-     "name": "Tank Dell",
-     "sub": "WR HOU",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4366031.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-     "odds": 2500,
-     "implied": 0.038461538461538464,
-     "fair": 0.032085609167394065
-    },
-    {
-     "kind": "player",
-     "name": "Travis Hunter",
-     "sub": "WR JAX",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-     "odds": 6500,
-     "implied": 0.015151515151515152,
-     "fair": 0.012639785429579478
-    },
-    {
-     "kind": "player",
-     "name": "J.J. McCarthy",
-     "sub": "QB NYG",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4433970.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-     "odds": 8000,
-     "implied": 0.012345679012345678,
-     "fair": 0.010299084424101797
-    },
-    {
-     "kind": "player",
-     "name": "Malik Nabers",
-     "sub": "WR NYG",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4595348.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.008259661765863818
-    },
-    {
-     "kind": "player",
-     "name": "Micah Parsons",
-     "sub": "DE GB",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4361423.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.008259661765863818
-    },
-    {
-     "kind": "player",
-     "name": "Jayden Daniels",
-     "sub": "QB WSH",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426348.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-     "odds": 15000,
-     "implied": 0.006622516556291391,
-     "fair": 0.005524674426173812
-    },
-    {
-     "kind": "player",
-     "name": "Zach Charbonnet",
-     "sub": "RB SEA",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4426385.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-     "odds": 15000,
-     "implied": 0.006622516556291391,
-     "fair": 0.005524674426173812
+     "fair": 0.001690198450875359
     }
    ]
   },
@@ -548,20 +396,30 @@
    "name": "Defensive Player of the Year",
    "provider": "DraftKings",
    "kind": "player",
-   "runners": 14,
-   "bookTotal": 1.2844418591697444,
+   "runners": 13,
+   "bookTotal": 1.2529977568233222,
    "partial": false,
-   "houseCut": 0.2214517201686388,
+   "houseCut": 0.20191397426339996,
    "entries": [
+    {
+     "kind": "player",
+     "name": "Jeffery Simmons",
+     "sub": "DT CHI",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4035369.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "odds": 100,
+     "implied": 0.5,
+     "fair": 0.3990430128683
+    },
     {
      "kind": "player",
      "name": "Fred Warner",
      "sub": "LB SF",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3138826.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": -110,
-     "implied": 0.5238095238095238,
-     "fair": 0.4078110037211892
+     "odds": 130,
+     "implied": 0.43478260869565216,
+     "fair": 0.34699392423330433
     },
     {
      "kind": "player",
@@ -569,19 +427,9 @@
      "sub": "CB CLE",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3915535.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-     "odds": 300,
-     "implied": 0.25,
-     "fair": 0.1946370699578403
-    },
-    {
-     "kind": "player",
-     "name": "Jeffery Simmons",
-     "sub": "DT CHI",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4035369.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "odds": 300,
-     "implied": 0.25,
-     "fair": 0.1946370699578403
+     "odds": 850,
+     "implied": 0.10526315789473684,
+     "fair": 0.08400905534069474
     },
     {
      "kind": "player",
@@ -589,29 +437,9 @@
      "sub": "LB PIT",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/3045282.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-     "odds": 1100,
-     "implied": 0.08333333333333333,
-     "fair": 0.0648790233192801
-    },
-    {
-     "kind": "player",
-     "name": "Will Anderson Jr.",
-     "sub": "DE HOU",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685724.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
-     "odds": 1400,
-     "implied": 0.06666666666666667,
-     "fair": 0.05190321865542408
-    },
-    {
-     "kind": "player",
-     "name": "Boye Mafe",
-     "sub": "DE CIN",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4240754.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-     "odds": 4500,
-     "implied": 0.021739130434782608,
-     "fair": 0.01692496260502959
+     "odds": 850,
+     "implied": 0.10526315789473684,
+     "fair": 0.08400905534069474
     },
     {
      "kind": "player",
@@ -621,17 +449,27 @@
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyj.png",
      "odds": 5000,
      "implied": 0.0196078431372549,
-     "fair": 0.015265652545712964
+     "fair": 0.015648745602678434
     },
     {
      "kind": "player",
-     "name": "Dallas Turner",
-     "sub": "LB MIN",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4565190.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-     "odds": 7500,
-     "implied": 0.013157894736842105,
-     "fair": 0.01024405631357054
+     "name": "Will Anderson Jr.",
+     "sub": "DE HOU",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685724.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/hou.png",
+     "odds": 5000,
+     "implied": 0.0196078431372549,
+     "fair": 0.015648745602678434
+    },
+    {
+     "kind": "player",
+     "name": "Boye Mafe",
+     "sub": "DE CIN",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4240754.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "odds": 8000,
+     "implied": 0.012345679012345678,
+     "fair": 0.009852913897982716
     },
     {
      "kind": "player",
@@ -641,17 +479,7 @@
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
      "odds": 10000,
      "implied": 0.009900990099009901,
-     "fair": 0.007708398810211497
-    },
-    {
-     "kind": "player",
-     "name": "Xavier McKinney",
-     "sub": "S GB",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4241470.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.007708398810211497
+     "fair": 0.007901841838976239
     },
     {
      "kind": "player",
@@ -661,7 +489,7 @@
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/no.png",
      "odds": 10000,
      "implied": 0.009900990099009901,
-     "fair": 0.007708398810211497
+     "fair": 0.007901841838976239
     },
     {
      "kind": "player",
@@ -671,7 +499,17 @@
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
      "odds": 10000,
      "implied": 0.009900990099009901,
-     "fair": 0.007708398810211497
+     "fair": 0.007901841838976239
+    },
+    {
+     "kind": "player",
+     "name": "Dallas Turner",
+     "sub": "LB MIN",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4565190.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+     "odds": 10000,
+     "implied": 0.009900990099009901,
+     "fair": 0.007901841838976239
     },
     {
      "kind": "player",
@@ -681,17 +519,17 @@
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
      "odds": 10000,
      "implied": 0.009900990099009901,
-     "fair": 0.007708398810211497
+     "fair": 0.007901841838976239
     },
     {
      "kind": "player",
-     "name": "Travis Hunter",
-     "sub": "WR JAX",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4685415.png",
-     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
+     "name": "Xavier McKinney",
+     "sub": "S GB",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4241470.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
      "odds": 15000,
      "implied": 0.006622516556291391,
-     "fair": 0.005155948873055372
+     "fair": 0.005285337918785431
     }
    ]
   },
@@ -700,8 +538,8 @@
    "name": "Offensive Rookie of the Year",
    "provider": "DraftKings",
    "kind": "player",
-   "runners": 5,
-   "bookTotal": 0.43484900454373554,
+   "runners": 6,
+   "bookTotal": 0.35752459785182217,
    "partial": true,
    "houseCut": null,
    "entries": [
@@ -711,9 +549,9 @@
      "sub": "QB LV",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4837248.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/lv.png",
-     "odds": 250,
-     "implied": 0.2857142857142857,
-     "fair": 0.2857142857142857
+     "odds": 225,
+     "implied": 0.3076923076923077,
+     "fair": 0.3076923076923077
     },
     {
      "kind": "player",
@@ -721,9 +559,9 @@
      "sub": "RB DEN",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4702555.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-     "odds": 1000,
-     "implied": 0.09090909090909091,
-     "fair": 0.09090909090909091
+     "odds": 5500,
+     "implied": 0.017857142857142856,
+     "fair": 0.017857142857142856
     },
     {
      "kind": "player",
@@ -731,9 +569,19 @@
      "sub": "WR CLE",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4870653.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-     "odds": 2000,
-     "implied": 0.047619047619047616,
-     "fair": 0.047619047619047616
+     "odds": 6000,
+     "implied": 0.01639344262295082,
+     "fair": 0.01639344262295082
+    },
+    {
+     "kind": "player",
+     "name": "Antonio Williams",
+     "sub": "WR WSH",
+     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/5081432.png",
+     "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
+     "odds": 15000,
+     "implied": 0.006622516556291391,
+     "fair": 0.006622516556291391
     },
     {
      "kind": "player",
@@ -741,9 +589,9 @@
      "sub": "RB SF",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/4696044.png",
      "teamLogo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": 15000,
-     "implied": 0.006622516556291391,
-     "fair": 0.006622516556291391
+     "odds": 20000,
+     "implied": 0.004975124378109453,
+     "fair": 0.004975124378109453
     },
     {
      "kind": "player",
@@ -762,8 +610,8 @@
    "name": "Coach of the Year",
    "provider": "DraftKings",
    "kind": "player",
-   "runners": 4,
-   "bookTotal": 0.05703516909225829,
+   "runners": 2,
+   "bookTotal": 0.22719734660033167,
    "partial": true,
    "houseCut": null,
    "entries": [
@@ -772,66 +620,18 @@
      "name": "Dan Campbell",
      "sub": "TE",
      "logo": "",
-     "odds": 3000,
-     "implied": 0.03225806451612903,
-     "fair": 0.03225806451612903
+     "odds": 350,
+     "implied": 0.2222222222222222,
+     "fair": 0.2222222222222222
     },
     {
      "kind": "player",
      "name": "Sean Payton",
      "sub": "-",
      "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/17567.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.009900990099009901
-    },
-    {
-     "kind": "player",
-     "name": "Dave Canales",
-     "sub": "-",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/17762.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.009900990099009901
-    },
-    {
-     "kind": "player",
-     "name": "Kevin O'Connell",
-     "sub": "-",
-     "logo": "https://a.espncdn.com/i/headshots/nfl/players/full/2146711.png",
      "odds": 20000,
      "implied": 0.004975124378109453,
      "fair": 0.004975124378109453
-    }
-   ]
-  },
-  {
-   "id": 2739,
-   "name": "AFC West Division Winner",
-   "provider": "DraftKings",
-   "kind": "team",
-   "runners": 2,
-   "bookTotal": 1.0416666666666665,
-   "partial": false,
-   "houseCut": 0.039999999999999813,
-   "entries": [
-    {
-     "kind": "team",
-     "name": "Denver Broncos",
-     "sub": "DEN",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-     "odds": -1100,
-     "implied": 0.9166666666666666,
-     "fair": 0.8800000000000001
-    },
-    {
-     "kind": "team",
-     "name": "Kansas City Chiefs",
-     "sub": "KC",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-     "odds": 700,
-     "implied": 0.125,
-     "fair": 0.12000000000000002
     }
    ]
   },
@@ -841,27 +641,57 @@
    "provider": "DraftKings",
    "kind": "team",
    "runners": 2,
-   "bookTotal": 1.0454106280193236,
+   "bookTotal": 1.0388418079096045,
    "partial": false,
-   "houseCut": 0.043438077634011085,
+   "houseCut": 0.03738953093133912,
    "entries": [
     {
      "kind": "team",
      "name": "New York Giants",
      "sub": "NYG",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-     "odds": -2200,
-     "implied": 0.9565217391304348,
-     "fair": 0.9149722735674677
+     "odds": -490,
+     "implied": 0.8305084745762712,
+     "fair": 0.7994561522773624
     },
     {
      "kind": "team",
      "name": "Washington Commanders",
      "sub": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-     "odds": 1025,
-     "implied": 0.08888888888888889,
-     "fair": 0.08502772643253236
+     "odds": 380,
+     "implied": 0.20833333333333334,
+     "fair": 0.2005438477226377
+    }
+   ]
+  },
+  {
+   "id": 2739,
+   "name": "AFC West Division Winner",
+   "provider": "DraftKings",
+   "kind": "team",
+   "runners": 2,
+   "bookTotal": 1.0416666666666667,
+   "partial": false,
+   "houseCut": 0.040000000000000036,
+   "entries": [
+    {
+     "kind": "team",
+     "name": "Denver Broncos",
+     "sub": "DEN",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+     "odds": -700,
+     "implied": 0.875,
+     "fair": 0.84
+    },
+    {
+     "kind": "team",
+     "name": "Kansas City Chiefs",
+     "sub": "KC",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
+     "odds": 500,
+     "implied": 0.16666666666666666,
+     "fair": 0.15999999999999998
     }
    ]
   },
@@ -871,36 +701,36 @@
    "provider": "DraftKings",
    "kind": "team",
    "runners": 3,
-   "bookTotal": 1.063063063063063,
+   "bookTotal": 1.0503576120274412,
    "partial": false,
-   "houseCut": 0.05932203389830515,
+   "houseCut": 0.04794330183435236,
    "entries": [
     {
      "kind": "team",
      "name": "Cincinnati Bengals",
      "sub": "CIN",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-     "odds": -270,
-     "implied": 0.7297297297297297,
-     "fair": 0.6864406779661016
+     "odds": -1600,
+     "implied": 0.9411764705882353,
+     "fair": 0.896053362979433
     },
     {
      "kind": "team",
      "name": "Cleveland Browns",
      "sub": "CLE",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-     "odds": 500,
-     "implied": 0.16666666666666666,
-     "fair": 0.15677966101694915
+     "odds": 1200,
+     "implied": 0.07692307692307693,
+     "fair": 0.07323513062812675
     },
     {
      "kind": "team",
      "name": "Pittsburgh Steelers",
      "sub": "PIT",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-     "odds": 500,
-     "implied": 0.16666666666666666,
-     "fair": 0.15677966101694915
+     "odds": 3000,
+     "implied": 0.03225806451612903,
+     "fair": 0.030711506392440246
     }
    ]
   },
@@ -909,37 +739,28 @@
    "name": "NFC North Division Winner",
    "provider": "DraftKings",
    "kind": "team",
-   "runners": 3,
-   "bookTotal": 1.0764336405905865,
+   "runners": 2,
+   "bookTotal": 1.052910052910053,
    "partial": false,
-   "houseCut": 0.07100636556532292,
+   "houseCut": 0.05025125628140714,
    "entries": [
     {
      "kind": "team",
      "name": "Chicago Bears",
      "sub": "CHI",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "odds": 105,
-     "implied": 0.4878048780487805,
-     "fair": 0.453167626553501
+     "odds": -215,
+     "implied": 0.6825396825396826,
+     "fair": 0.6482412060301507
     },
     {
      "kind": "team",
      "name": "Detroit Lions",
      "sub": "DET",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": 130,
-     "implied": 0.43478260869565216,
-     "fair": 0.40391027584116396
-    },
-    {
-     "kind": "team",
-     "name": "Minnesota Vikings",
-     "sub": "MIN",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-     "odds": 550,
-     "implied": 0.15384615384615385,
-     "fair": 0.14292209760533495
+     "odds": 170,
+     "implied": 0.37037037037037035,
+     "fair": 0.3517587939698492
     }
    ]
   },
@@ -948,55 +769,46 @@
    "name": "NFL - Team To Win Most Games (reg. season)",
    "provider": "DraftKings",
    "kind": "team",
-   "runners": 5,
-   "bookTotal": 1.1035527480649432,
+   "runners": 4,
+   "bookTotal": 1.0591384628658944,
    "partial": false,
-   "houseCut": 0.09383579375478046,
+   "houseCut": 0.05583638489142695,
    "entries": [
     {
      "kind": "team",
      "name": "San Francisco 49ers",
      "sub": "SF",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": -550,
-     "implied": 0.8461538461538461,
-     "fair": 0.7667543283613396
+     "odds": -170,
+     "implied": 0.6296296296296297,
+     "fair": 0.5944733872905831
     },
     {
      "kind": "team",
      "name": "Buffalo Bills",
      "sub": "BUF",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-     "odds": 400,
-     "implied": 0.2,
-     "fair": 0.18123284124904393
-    },
-    {
-     "kind": "team",
-     "name": "Denver Broncos",
-     "sub": "DEN",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-     "odds": 4000,
-     "implied": 0.024390243902439025,
-     "fair": 0.022101566005980965
+     "odds": 150,
+     "implied": 0.4,
+     "fair": 0.3776654460434292
     },
     {
      "kind": "team",
      "name": "Chicago Bears",
      "sub": "CHI",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "odds": 5500,
-     "implied": 0.017857142857142856,
-     "fair": 0.01618150368295035
+     "odds": 5000,
+     "implied": 0.0196078431372549,
+     "fair": 0.018513012060952412
     },
     {
      "kind": "team",
      "name": "Detroit Lions",
      "sub": "DET",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": 6500,
-     "implied": 0.015151515151515152,
-     "fair": 0.013729760700685146
+     "odds": 10000,
+     "implied": 0.009900990099009901,
+     "fair": 0.009348154605035377
     }
    ]
   },
@@ -1006,81 +818,81 @@
    "provider": "DraftKings",
    "kind": "team",
    "runners": 8,
-   "bookTotal": 1.122000009302041,
+   "bookTotal": 1.1203570279134956,
    "partial": false,
-   "houseCut": 0.1087344102411667,
+   "houseCut": 0.1074273869086565,
    "entries": [
     {
      "kind": "team",
      "name": "Buffalo Bills",
      "sub": "BUF",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-     "odds": 184,
-     "implied": 0.352112676056338,
-     "fair": 0.3138259118869131
+     "odds": 140,
+     "implied": 0.4166666666666667,
+     "fair": 0.37190525545472647
     },
     {
      "kind": "team",
      "name": "Jacksonville Jaguars",
      "sub": "JAX",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-     "odds": 360,
-     "implied": 0.21739130434782608,
-     "fair": 0.19375338907800724
+     "odds": 340,
+     "implied": 0.22727272727272727,
+     "fair": 0.20285741206621444
     },
     {
      "kind": "team",
      "name": "Kansas City Chiefs",
      "sub": "KC",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-     "odds": 500,
-     "implied": 0.16666666666666666,
-     "fair": 0.14854426495980552
-    },
-    {
-     "kind": "team",
-     "name": "Denver Broncos",
-     "sub": "DEN",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-     "odds": 500,
-     "implied": 0.16666666666666666,
-     "fair": 0.14854426495980552
+     "odds": 590,
+     "implied": 0.14492753623188406,
+     "fair": 0.12935834972338311
     },
     {
      "kind": "team",
      "name": "Cincinnati Bengals",
      "sub": "CIN",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-     "odds": 730,
-     "implied": 0.12048192771084337,
-     "fair": 0.10738139635648593
+     "odds": 680,
+     "implied": 0.1282051282051282,
+     "fair": 0.11443238629376197
+    },
+    {
+     "kind": "team",
+     "name": "Denver Broncos",
+     "sub": "DEN",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+     "odds": 770,
+     "implied": 0.11494252873563218,
+     "fair": 0.10259455322889005
     },
     {
      "kind": "team",
      "name": "New England Patriots",
      "sub": "NE",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
-     "odds": 1800,
-     "implied": 0.05263157894736842,
-     "fair": 0.04690871525046491
-    },
-    {
-     "kind": "team",
-     "name": "Pittsburgh Steelers",
-     "sub": "PIT",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-     "odds": 3800,
-     "implied": 0.02564102564102564,
-     "fair": 0.022852963839970084
+     "odds": 1700,
+     "implied": 0.05555555555555555,
+     "fair": 0.04958736739396352
     },
     {
      "kind": "team",
      "name": "Cleveland Browns",
      "sub": "CLE",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-     "odds": 4800,
-     "implied": 0.02040816326530612,
-     "fair": 0.018189093668547617
+     "odds": 6000,
+     "implied": 0.01639344262295082,
+     "fair": 0.014632337919530222
+    },
+    {
+     "kind": "team",
+     "name": "Pittsburgh Steelers",
+     "sub": "PIT",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
+     "odds": 6000,
+     "implied": 0.01639344262295082,
+     "fair": 0.014632337919530222
     }
    ]
   },
@@ -1090,99 +902,99 @@
    "provider": "DraftKings",
    "kind": "team",
    "runners": 10,
-   "bookTotal": 1.1350477672993424,
+   "bookTotal": 1.121256008852485,
    "partial": false,
-   "houseCut": 0.11897980965212251,
+   "houseCut": 0.10814301809323701,
    "entries": [
     {
      "kind": "team",
      "name": "San Francisco 49ers",
      "sub": "SF",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": 105,
-     "implied": 0.4878048780487805,
-     "fair": 0.42976594651115974
+     "odds": 115,
+     "implied": 0.46511627906976744,
+     "fair": 0.4148172008868665
     },
     {
      "kind": "team",
      "name": "Chicago Bears",
      "sub": "CHI",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "odds": 450,
-     "implied": 0.18181818181818182,
-     "fair": 0.16018548915415953
+     "odds": 400,
+     "implied": 0.2,
+     "fair": 0.1783713963813526
     },
     {
      "kind": "team",
      "name": "Seattle Seahawks",
      "sub": "SEA",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-     "odds": 700,
-     "implied": 0.125,
-     "fair": 0.11012752379348469
+     "odds": 600,
+     "implied": 0.14285714285714285,
+     "fair": 0.1274081402723947
     },
     {
      "kind": "team",
      "name": "Detroit Lions",
      "sub": "DET",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": 820,
-     "implied": 0.10869565217391304,
-     "fair": 0.09576306416824755
+     "odds": 680,
+     "implied": 0.1282051282051282,
+     "fair": 0.11434063870599524
     },
     {
      "kind": "team",
      "name": "Minnesota Vikings",
      "sub": "MIN",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-     "odds": 1000,
-     "implied": 0.09090909090909091,
-     "fair": 0.08009274457707977
+     "odds": 1400,
+     "implied": 0.06666666666666667,
+     "fair": 0.059457132127117535
     },
     {
      "kind": "team",
      "name": "Carolina Panthers",
      "sub": "CAR",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
-     "odds": 2100,
-     "implied": 0.045454545454545456,
-     "fair": 0.04004637228853988
+     "odds": 1500,
+     "implied": 0.0625,
+     "fair": 0.05574106136917269
     },
     {
      "kind": "team",
      "name": "New York Giants",
      "sub": "NYG",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-     "odds": 2700,
-     "implied": 0.03571428571428571,
-     "fair": 0.03146500679813848
-    },
-    {
-     "kind": "team",
-     "name": "Los Angeles Rams",
-     "sub": "LAR",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-     "odds": 2700,
-     "implied": 0.03571428571428571,
-     "fair": 0.03146500679813848
-    },
-    {
-     "kind": "team",
-     "name": "Green Bay Packers",
-     "sub": "GB",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-     "odds": 5000,
-     "implied": 0.0196078431372549,
-     "fair": 0.017274905693095637
+     "odds": 3000,
+     "implied": 0.03225806451612903,
+     "fair": 0.028769580061508482
     },
     {
      "kind": "team",
      "name": "Washington Commanders",
      "sub": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-     "odds": 23000,
-     "implied": 0.004329004329004329,
-     "fair": 0.0038139402179561796
+     "odds": 8600,
+     "implied": 0.011494252873563218,
+     "fair": 0.010251229677089229
+    },
+    {
+     "kind": "team",
+     "name": "Green Bay Packers",
+     "sub": "GB",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "odds": 13000,
+     "implied": 0.007633587786259542,
+     "fair": 0.006808068564173763
+    },
+    {
+     "kind": "team",
+     "name": "Los Angeles Rams",
+     "sub": "LAR",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+     "odds": 22000,
+     "implied": 0.004524886877828055,
+     "fair": 0.004035551954329245
     }
    ]
   },
@@ -1192,99 +1004,99 @@
    "provider": "DraftKings",
    "kind": "team",
    "runners": 18,
-   "bookTotal": 1.1859720367932436,
+   "bookTotal": 1.171240854814496,
    "partial": false,
-   "houseCut": 0.15680979907089077,
+   "houseCut": 0.14620464621823448,
    "entries": [
     {
      "kind": "team",
      "name": "San Francisco 49ers",
      "sub": "SF",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sf.png",
-     "odds": 240,
-     "implied": 0.29411764705882354,
-     "fair": 0.24799711792032625
+     "odds": 250,
+     "implied": 0.2857142857142857,
+     "fair": 0.243941529651933
     },
     {
      "kind": "team",
      "name": "Buffalo Bills",
      "sub": "BUF",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/buf.png",
-     "odds": 460,
-     "implied": 0.17857142857142858,
-     "fair": 0.15056967873734095
-    },
-    {
-     "kind": "team",
-     "name": "Chicago Bears",
-     "sub": "CHI",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
-     "odds": 850,
-     "implied": 0.10526315789473684,
-     "fair": 0.0887568632556957
+     "odds": 400,
+     "implied": 0.2,
+     "fair": 0.1707590707563531
     },
     {
      "kind": "team",
      "name": "Jacksonville Jaguars",
      "sub": "JAX",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/jax.png",
-     "odds": 850,
-     "implied": 0.10526315789473684,
-     "fair": 0.0887568632556957
+     "odds": 800,
+     "implied": 0.1111111111111111,
+     "fair": 0.09486615042019617
+    },
+    {
+     "kind": "team",
+     "name": "Chicago Bears",
+     "sub": "CHI",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/chi.png",
+     "odds": 830,
+     "implied": 0.10752688172043011,
+     "fair": 0.09180595201954468
     },
     {
      "kind": "team",
      "name": "Kansas City Chiefs",
      "sub": "KC",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/kc.png",
-     "odds": 1200,
-     "implied": 0.07692307692307693,
-     "fair": 0.06486078468685456
-    },
-    {
-     "kind": "team",
-     "name": "Cincinnati Bengals",
-     "sub": "CIN",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
-     "odds": 1400,
-     "implied": 0.06666666666666667,
-     "fair": 0.05621268006194061
+     "odds": 1050,
+     "implied": 0.08695652173913043,
+     "fair": 0.07424307424189265
     },
     {
      "kind": "team",
      "name": "Seattle Seahawks",
      "sub": "SEA",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/sea.png",
-     "odds": 1400,
-     "implied": 0.06666666666666667,
-     "fair": 0.05621268006194061
+     "odds": 1150,
+     "implied": 0.08,
+     "fair": 0.06830362830254125
     },
     {
      "kind": "team",
-     "name": "Denver Broncos",
-     "sub": "DEN",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
-     "odds": 1400,
-     "implied": 0.06666666666666667,
-     "fair": 0.05621268006194061
+     "name": "Cincinnati Bengals",
+     "sub": "CIN",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cin.png",
+     "odds": 1500,
+     "implied": 0.0625,
+     "fair": 0.053362209611360345
     },
     {
      "kind": "team",
      "name": "Detroit Lions",
      "sub": "DET",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/det.png",
-     "odds": 1700,
-     "implied": 0.05555555555555555,
-     "fair": 0.04684390005161718
+     "odds": 1500,
+     "implied": 0.0625,
+     "fair": 0.053362209611360345
+    },
+    {
+     "kind": "team",
+     "name": "Denver Broncos",
+     "sub": "DEN",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/den.png",
+     "odds": 1900,
+     "implied": 0.05,
+     "fair": 0.042689767689088276
     },
     {
      "kind": "team",
      "name": "Minnesota Vikings",
      "sub": "MIN",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
-     "odds": 2200,
-     "implied": 0.043478260869565216,
-     "fair": 0.036660443518656924
+     "odds": 3000,
+     "implied": 0.03225806451612903,
+     "fair": 0.027541785605863404
     },
     {
      "kind": "team",
@@ -1293,7 +1105,7 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/car.png",
      "odds": 3500,
      "implied": 0.027777777777777776,
-     "fair": 0.02342195002580859
+     "fair": 0.02371653760504904
     },
     {
      "kind": "team",
@@ -1302,61 +1114,61 @@
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/ne.png",
      "odds": 4000,
      "implied": 0.024390243902439025,
-     "fair": 0.020565614656807542
+     "fair": 0.020824276921506478
     },
     {
      "kind": "team",
      "name": "New York Giants",
      "sub": "NYG",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/nyg.png",
-     "odds": 4500,
-     "implied": 0.021739130434782608,
-     "fair": 0.018330221759328462
-    },
-    {
-     "kind": "team",
-     "name": "Los Angeles Rams",
-     "sub": "LAR",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
-     "odds": 5000,
-     "implied": 0.0196078431372549,
-     "fair": 0.016533141194688416
+     "odds": 6000,
+     "implied": 0.01639344262295082,
+     "fair": 0.01399664514396337
     },
     {
      "kind": "team",
      "name": "Pittsburgh Steelers",
      "sub": "PIT",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/pit.png",
-     "odds": 9000,
-     "implied": 0.01098901098901099,
-     "fair": 0.009265826383836367
+     "odds": 15000,
+     "implied": 0.006622516556291391,
+     "fair": 0.005654273866104407
     },
     {
      "kind": "team",
      "name": "Cleveland Browns",
      "sub": "CLE",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/cle.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.008348417830981279
-    },
-    {
-     "kind": "team",
-     "name": "Green Bay Packers",
-     "sub": "GB",
-     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
-     "odds": 10000,
-     "implied": 0.009900990099009901,
-     "fair": 0.008348417830981279
+     "odds": 17500,
+     "implied": 0.005681818181818182,
+     "fair": 0.0048511099646691225
     },
     {
      "kind": "team",
      "name": "Washington Commanders",
      "sub": "WSH",
      "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/wsh.png",
-     "odds": 40000,
-     "implied": 0.0024937655860349127,
-     "fair": 0.002102718705558876
+     "odds": 20000,
+     "implied": 0.004975124378109453,
+     "fair": 0.0042477380785162465
+    },
+    {
+     "kind": "team",
+     "name": "Green Bay Packers",
+     "sub": "GB",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/gb.png",
+     "odds": 25000,
+     "implied": 0.00398406374501992,
+     "fair": 0.0034015751146683885
+    },
+    {
+     "kind": "team",
+     "name": "Los Angeles Rams",
+     "sub": "LAR",
+     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+     "odds": 35000,
+     "implied": 0.002849002849002849,
+     "fair": 0.0024324653953896455
     }
    ]
   }
