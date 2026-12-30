@@ -497,6 +497,7 @@
 <nav>
   <div class="brand"><span class="mark">SB</span> Spoerts Bet</div>
   <button class="tab on" data-view="today">Today</button>
+  <button class="tab" data-view="dk">DK Props</button>
   <button class="tab" data-view="scores">Scores</button>
   <button class="tab" data-view="parlays">Parlays</button>
   <button class="tab" data-view="college">College FB</button>
@@ -531,6 +532,7 @@
 <div class="wrap solo" id="view-bots" hidden><main id="bots"></main></div>
 <div class="wrap todaywrap" id="view-nba" hidden><aside class="rail tslip"></aside><main id="nba"></main></div>
 <div class="wrap todaywrap" id="view-cbb" hidden><aside class="rail tslip"></aside><main id="cbb"></main></div>
+<div class="wrap solo" id="view-dk" hidden><main id="dk"></main></div>
 <div class="wrap solo" id="view-research" hidden><main id="research"></main></div>
 <div class="wrap solo" id="view-bands" hidden><main id="bands"></main></div>
 <div class="wrap solo" id="view-stats" hidden><main id="stats"></main></div>
@@ -1814,6 +1816,57 @@ async function renderGlance() {
     + tile('NFL', 'scores', nflGames);
 }
 
+// ------------------------------------------------------------ DraftKings player lines
+// Made by dk_props.py. More/Less is how DraftKings Pick6 words over/under.
+async function renderDk() {
+  const box = document.getElementById('dk');
+  const d = await fetch('data/dk_props.json').then((r) => r.json()).catch(() => null);
+  if (!d) {
+    box.innerHTML = '<div class="panel"><div class="msg">DraftKings lines did not load. Try again.</div></div>';
+    return;
+  }
+  const live = (list) => list.filter((r) => new Date(r.date) > new Date());   // a started game is no longer a pick
+  // Variety: one line per player, three per stat. Lines on one player win and lose together.
+  const best = (list) => {
+    const seen = {}, out = [];
+    for (const r of list) {
+      if (out.length === 10) break;
+      if (seen[r.player] || (seen[r.kind] || 0) >= 3) continue;
+      seen[r.player] = 1; seen[r.kind] = (seen[r.kind] || 0) + 1;
+      out.push(r);
+    }
+    return out;
+  };
+  const when = (r) => new Date(r.date).toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' });
+  const table = (list, nba) => `<table class="ladder bt"><thead><tr><th>Player</th><th>Pick</th><th>Chance</th>
+      ${nba ? '<th>DraftKings says</th>' : ''}<th>Kalshi says</th></tr></thead><tbody>
+    ${list.map((r) => `<tr><td class="l wraptd"><b>${esc(r.player)}</b> <span class="dim">${esc(r.team)} &middot; ${esc(r.game)} &middot; ${when(r)}</span>${r.status ? ` <span class="tag meh">${esc(r.status)}</span>` : ''}</td>
+      <td><b>${r.side} than ${r.line}</b> ${esc(r.kind)}</td><td><b class="green">${pct(r.chance)}</b></td>
+      ${nba ? `<td>${r.dk == null ? '–' : pct(r.dk)}</td>` : ''}<td>${r.kalshi == null ? '–' : pct(r.kalshi)}</td></tr>`).join('')}</tbody></table>`;
+  const league = (name, list, nba, note) => `<div class="panel"><h3>${name} <span class="sub">${list.length} lines with a chance</span></h3>
+    <div class="pbody"><p class="dim">${note}</p></div>
+    ${list.length ? `${table(best(list), nba)}
+      <details class="pbody"><summary><b>See all ${list.length} lines</b></summary>${table(list, nba)}</details>`
+    : '<div class="msg">No upcoming lines right now.</div>'}</div>`;
+  const need = (n, x) => pct((1 / x) ** (1 / n));
+  box.innerHTML = `
+    <div class="panel verdict"><h3>DraftKings props <span class="sub">updated ${new Date(d.asOf).toLocaleString([], { weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' })}</span></h3>
+      <div class="pbody">
+        <p class="big">The likeliest side of each DraftKings line.</p>
+        <p>These lines are from the DraftKings <b>sportsbook</b>. DraftKings Pick6 (the fantasy game) can show a different line.
+        <b>Only use a pick if Pick6 shows the same number.</b></p>
+        <p>Likely is not the same as a good bet. No prop rule we tested made money.
+        <button class="linkbtn" data-go="research">See the tests</button></p>
+      </div>
+      <table class="ladder bt"><thead><tr><th>If Pick6 pays</th><th>Each pick must hit</th></tr></thead><tbody>
+        ${[[2, 3], [3, 5], [3, 6], [4, 10], [6, 20]].map(([n, x]) => `<tr><td class="l">${x}x for ${n} picks</td><td><b>${need(n, x)}</b></td></tr>`).join('')}
+      </tbody></table>
+      <div class="pbody"><p class="dim">These payouts are examples. Pick6 payouts change, and an easy pick can pay less. Check the number in the app before you enter.</p></div>
+    </div>
+    ${league('NBA', live(d.nba), true, 'Chance is the average of DraftKings and Kalshi. If Kalshi has no price, it is DraftKings only.')}
+    ${league('NFL', live(d.nfl), false, 'We cannot see DraftKings prices for NFL lines. The chance comes from Kalshi at the same number.')}`;
+}
+
 // ------------------------------------------------------------ research
 // Everything we tested, pass or fail. The numbers come from the test scripts' own output files.
 async function renderResearch() {
@@ -3029,7 +3082,7 @@ document.getElementById('rail').addEventListener('input', (e) => {
   renderLadder();
 });
 
-const VIEWS = ['today', 'scores', 'parlays', 'college', 'nba', 'cbb', 'bots', 'research', 'bands', 'stats', 'matchup', 'futures', 'planner', 'history'];
+const VIEWS = ['today', 'dk', 'scores', 'parlays', 'college', 'nba', 'cbb', 'bots', 'research', 'bands', 'stats', 'matchup', 'futures', 'planner', 'history'];
 
 function setView(name) {
   state.view = name;
@@ -3042,7 +3095,7 @@ function setView(name) {
   }
   document.getElementById('weekbar').hidden =
     (name === 'history' || name === 'futures' || name === 'bands'
-     || name in BOARDS || name === 'research' || name === 'bots' || name === 'stats' || name === 'matchup'
+     || name in BOARDS || name === 'dk' || name === 'research' || name === 'bots' || name === 'stats' || name === 'matchup'
      || name === 'today');
   if (name === 'planner') renderPlanner();
   if (name === 'history') renderHistory();
@@ -3050,6 +3103,7 @@ function setView(name) {
   if (name === 'bands') renderBands();
   if (name in BOARDS) renderBoard(name);
   if (name === 'bots') renderBots();
+  if (name === 'dk') renderDk();
   if (name === 'research') renderResearch();
   document.querySelector('#weekbar .on')?.scrollIntoView({ block: 'nearest', inline: 'center' });
   if (name === 'stats') renderStats();

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-30T10:50",
+ "asOf": "2026-12-30T11:12",
  "checks": [
   {
    "area": "college",
@@ -60,6 +60,12 @@
    "name": "nba_fetch.py self-test",
    "status": "ok",
    "detail": "nba_fetch.py: all checks passed"
+  },
+  {
+   "area": "shared",
+   "name": "dk_props.py self-test",
+   "status": "ok",
+   "detail": "dk_props.py: all checks passed"
   },
   {
    "area": "cbb",
@@ -202,6 +208,12 @@
   {
    "area": "nfl",
    "name": "team stats",
+   "status": "ok",
+   "detail": "0.0 days old"
+  },
+  {
+   "area": "shared",
+   "name": "DraftKings props",
    "status": "ok",
    "detail": "0.0 days old"
   },
